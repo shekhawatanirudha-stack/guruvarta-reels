@@ -61,5 +61,26 @@
     "exam": "NEET (year unconfirmed)",
     "topic": "length of human diploid DNA, 6.6e9 bp x 0.34 nm",
     "answer": "2.2 m"
+  },
+  {
+    "date": "2026-12-05",
+    "subject": "chemistry",
+    "exam": "JEE Main 2019, 10 Jan Shift 2",
+    "topic": "sugar for 2 L of 0.1 M solution",
+    "answer": "68.4 g"
+  },
+  {
+    "date": "2026-12-05",
+    "subject": "maths",
+    "exam": "JEE Main 2019, 12 April Shift 1",
+    "topic": "choose 10 of 31 objects, 10 identical 21 distinct",
+    "answer": "2^20"
+  },
+  {
+    "date": "2026-12-05",
+    "subject": "biology",
+    "exam": "NEET 2013",
+    "topic": "thalassemia, carrier x carrier, affected child",
+    "answer": "25%"
   }
 ]

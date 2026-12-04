@@ -27,6 +27,6 @@ P2 = [
     (0.3, "5.  Packing: DNA wraps histones = nucleosomes.", 120, 40, PURPLE, "Kb", 8, {}),
     (0.3, "6.  Watch units: nm, µm, mm, m.", 120, 40, GREEN, "Kb", 8, {"box": GREEN}),
 ]
-NEXT_TXT = "Next:  PYQ #10, physics  →"
+NEXT_TXT = "Next:  tomorrow 9 am, physics  →"
 TAPE_TXT = "imagine it"
 EVFILE = "events.json"; PREFIX = "b"
