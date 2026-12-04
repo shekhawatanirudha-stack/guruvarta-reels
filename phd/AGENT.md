@@ -9,6 +9,9 @@ The owner asked for **4 reels a day, posted automatically without manual review*
 fields people search for most. Each reel is the 5-slide "Funded PhD Positions in [field]" design
 rendered as a 27-second 1080x1920 video (see `phd/examples/2026-12-05-chemistry/`).
 
+Every reel carries the owner's background track (`phd/assets/bg_audio.m4a`, his own audio), mixed in by
+`build.py`. Never post a reel without it.
+
 Videos are served by GitHub Pages from `docs/phd/videos/`:
 `https://shekhawatanirudha-stack.github.io/guruvarta-reels/phd/videos/<file>.mp4`
 
@@ -112,6 +115,9 @@ Reel, graduation SS_PERFORMANCE), `collaborators` (list of usernames), `first_co
 One run fires about 5 minutes before each slot. It posts the queue entry for that slot to **guruvarta_phd**
 only, with the Windsor.ai connector (`instagram`): find the account named `guruvarta_phd` with
 `get_connectors`; if it is not connected, post nothing and tell the owner to connect it in Windsor.ai.
+Before posting, check the video has an audio stream (`ffprobe -select_streams a`). If it does not, run
+`python3 phd/engine/add_audio.py docs/<entry.video>`, point the entry's `video` at the new `-a.mp4` file, commit,
+push, and wait until the Pages URL answers (up to 5 minutes) before posting.
 Action `create_video_post` with `video_url` (Pages URL), `caption`, `share_to_feed: true`,
 `is_ai_generated: true`, plus `trial_params: {"graduation_strategy": "SS_PERFORMANCE"}` when the entry has `"trial": true` and `collaborators` when it has them; then the first comment with `create_comment`. Mark the entry `"posted": true`
 with the media id and time, commit and push.

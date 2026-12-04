@@ -257,6 +257,22 @@ def encode(outdir, out_mp4, check_prefix):
     return N, t
 
 
+AUDIO = os.path.join(ROOT, "phd", "assets", "bg_audio.m4a")
+
+
+def add_audio(mp4, dur):
+    """Lay the owner's background track under the reel (from its start, faded in/out). Every reel must have it."""
+    if not os.path.exists(AUDIO): fail("phd/assets/bg_audio.m4a missing: every reel needs the background audio")
+    tmp = mp4 + ".tmp.mp4"
+    r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp4, "-stream_loop", "-1", "-i", AUDIO, "-map", "0:v", "-map", "1:a",
+                        "-af", f"volume=0.85,afade=t=in:st=0:d=0.4,afade=t=out:st={max(dur-1.8,0):.2f}:d=1.8",
+                        "-t", f"{dur:.2f}", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", tmp])
+    if r.returncode: fail("adding background audio failed")
+    os.replace(tmp, mp4)
+    probe = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a", "-show_entries", "stream=codec_name", "-of", "csv=p=0", mp4], capture_output=True, text=True)
+    if "aac" not in probe.stdout: fail("reel has no audio stream after mixing")
+
+
 # ---------------- caption ----------------
 def flag_emoji(code):
     code = "GB" if code == "UK" else code
@@ -302,6 +318,7 @@ def main():
     name = f"{post['date']}-{post['slot']}-{post['field_key']}.mp4"
     out = os.path.join(ROOT, "docs", "phd", "videos", name); os.makedirs(os.path.dirname(out), exist_ok=True)
     N, dur = encode(sdir, out, os.path.join(pdir, "check"))
+    add_audio(out, dur)
     cap = caption(post); open(os.path.join(pdir, "caption.txt"), "w").write(cap)
     for fn in os.listdir(sdir):
         if fn.endswith(".html"): os.remove(os.path.join(sdir, fn))
