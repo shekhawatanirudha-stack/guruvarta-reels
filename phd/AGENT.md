@@ -107,5 +107,5 @@ One run fires about 5 minutes before each slot. It posts the queue entry for tha
 only, with the Windsor.ai connector (`instagram`): find the account named `guruvarta_phd` with
 `get_connectors`; if it is not connected, post nothing and tell the owner to connect it in Windsor.ai.
 Action `create_video_post` with `video_url` (Pages URL), `caption`, `share_to_feed: true`,
-`is_ai_generated: true`; then the first comment with `create_comment`. Mark the entry `"posted": true`
+`is_ai_generated: true`, plus `trial_params: {"graduation_strategy": "SS_PERFORMANCE"}` when the entry has `"trial": true` and `collaborators` when it has them; then the first comment with `create_comment`. Mark the entry `"posted": true`
 with the media id and time, commit and push.
