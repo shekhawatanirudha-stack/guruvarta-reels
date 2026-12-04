@@ -26,7 +26,7 @@ Videos are served by GitHub Pages from `docs/phd/videos/`:
 Target date: the IST date of the run (builds run between 00:00 and 06:00 IST). If a slot's time has already
 passed when you finish, add the entry with `"skip": true` and a `"note"`.
 
-For each slot:
+First read `phd/insights/latest.md` and apply its "Do next" list. For each slot:
 
 1. **Research 6 positions** for the field with web search, then open every official page with web fetch.
    Each position must be:
@@ -83,6 +83,23 @@ Flags: ISO codes (`UK` for the United Kingdom); `phd/engine/art.py` draws them, 
 Optional: `"title1"`, `"title2"` override the slide 2/3 highlight text; `"country"` overrides the name.
 The design (paper background, accent colour per field, mascot in a black graduation cap, no emoji in the
 video) is fixed by the engine and the owner's brief: keep it.
+
+## Growth (nightly reviewer)
+
+A nightly reviewer run is the growth lead for guruvarta_phd. It reads the real Instagram numbers, writes
+`phd/insights/<date>.md` with a "Do next" list and copies it to `phd/insights/latest.md`, replies to
+comments, and emails the owner. **Builds read `phd/insights/latest.md` first and apply every "Do next" item**
+(hooks, first comments, which fields or subfields to favour, trial or collab flags, skipping weak slots).
+No follower target has been set by the owner yet; grow followers, saves, shares and comments.
+
+Levers: hook styles (first deadline, "salary shown", country count, "open to international students");
+subfield focus inside a field (e.g. chemistry: catalysis, organic, computational); trial reels (shown to
+non-followers first); collab posts with @guruvarta (the owner's main account; the owner accepts each invite in
+the app); first comments that invite answers; replying to every genuine comment; posting times; skipping weak
+slots. Never invent statistics or positions.
+
+Queue entry fields the posting run honours: `video`, `caption`, `posted`, `skip`, `trial` (post as a Trial
+Reel, graduation SS_PERFORMANCE), `collaborators` (list of usernames), `first_comment`.
 
 ## Posting runs
 
