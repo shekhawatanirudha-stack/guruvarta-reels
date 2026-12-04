@@ -10,6 +10,8 @@ def fit(s, x, px, f):
 def build():
     sched, t, y = [], 0.0, 900
     for i, (mn, s, x, px, c, f, gap, o) in enumerate(P1):
+        if isinstance(s, list):
+            o = dict(o, segs=s); s = "".join(a for a, _ in s)
         start = mn if i == 0 else t + mn
         dur = max(0.5, len(s.replace("$", "").replace("\\,", "").replace("^", "")) * CPS)
         y += gap + (0 if i == 0 else LH)

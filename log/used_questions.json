@@ -33,5 +33,33 @@
     "exam": "JEE Main 2019, 11 Jan Shift 1",
     "topic": "area between x^2=4y and x=4y-2",
     "answer": "9/8"
+  },
+  {
+    "date": "2026-12-05",
+    "subject": "physics",
+    "exam": "NEET 2020",
+    "topic": "ball thrown down 20 m/s from tower, hits ground 80 m/s",
+    "answer": "300 m"
+  },
+  {
+    "date": "2026-12-05",
+    "subject": "chemistry",
+    "exam": "NEET 2020",
+    "topic": "Faradays to deposit 20 g Ca from molten CaCl2",
+    "answer": "1 F"
+  },
+  {
+    "date": "2026-12-05",
+    "subject": "maths",
+    "exam": "JEE Main 2019, 12 April Shift 1",
+    "topic": "equilateral triangle from 3 vertices of a regular hexagon",
+    "answer": "1/10"
+  },
+  {
+    "date": "2026-12-05",
+    "subject": "biology",
+    "exam": "NEET (year unconfirmed)",
+    "topic": "length of human diploid DNA, 6.6e9 bp x 0.34 nm",
+    "answer": "2.2 m"
   }
 ]

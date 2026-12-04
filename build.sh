@@ -3,12 +3,12 @@
 # Renders a 1080x1920 notebook reel with sound. Needs python3 (matplotlib, numpy, pillow) and ffmpeg.
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")" && pwd)"
-SRC="$(cd "$1" && pwd)"; OUT="$2"
+mkdir -p "$(dirname "$2")"; SRC="$(cd "$1" && pwd)"; OUT="$(cd "$(dirname "$2")" && pwd)/$(basename "$2")"
 NAME="$(basename "$SRC")"
 mkdir -p "$ROOT/build/$NAME"; cd "$ROOT/build/$NAME"
 REEL="$ROOT/build/reel_${NAME}.py"
 cat "$ROOT/engine/head.py" "$SRC/script.py" "$ROOT/engine/schedule.py" "$ROOT/engine/notebook.py" \
-    "$SRC/panel.py" "$ROOT/engine/ending.py" > "$REEL"
+    "$ROOT/engine/hook.py" "$SRC/panel.py" "$ROOT/engine/ending.py" > "$REEL"
 INFO=$(python3 "$REEL" info 2>/dev/null)
 FRAMES=$(python3 -c "import json,sys;print(json.loads(sys.argv[1])['frames'])" "$INFO")
 HALF=$((FRAMES / 2))

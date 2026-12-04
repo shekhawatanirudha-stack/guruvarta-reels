@@ -94,7 +94,7 @@ def write_lines(t, sched, off=0.0, ymin=0):
             xo = 0.0
             for sub, col in o["segs"]:
                 ws = width("a" + sub + "a", d["px"], d["f"]) - 2 * width("a", d["px"], d["f"])
-                f_ = min(1, max(0, (wp * w - xo) / max(1, ws)))
+                f_ = 1 if wp >= .999 else min(1, max(0, (wp * w - xo) / max(1, ws)))
                 if f_ > 0 and sub.strip():
                     txt(d["x"] + xo, yy, sub, d["px"], col, fade, font=d["f"], wipe=f_, z=10)
                 xo += ws

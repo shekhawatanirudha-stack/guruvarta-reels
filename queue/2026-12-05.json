@@ -1,5 +1,52 @@
 [
-  {"slot": 1, "ist": "09:00", "subject": "biology", "exam": "NEET UG Re-Exam 2026", "video": null,
-   "caption": "Blood group O probability (already scheduled in Meta Business Suite)", "posted": true,
-   "note": "Covered by a reel scheduled manually in Meta Business Suite for 09:00 IST. Do not post another in this slot."}
+ {
+  "slot": 1,
+  "ist": "09:00",
+  "subject": "biology",
+  "exam": "NEET UG Re-Exam 2026",
+  "video": null,
+  "caption": "Blood group O probability (already scheduled in Meta Business Suite)",
+  "posted": true,
+  "note": "Covered by a reel scheduled manually in Meta Business Suite for 09:00 IST. Do not post another in this slot."
+ },
+ {
+  "slot": 5,
+  "ist": "16:00",
+  "subject": "physics",
+  "exam": "NEET 2020 (13 Sep)",
+  "video": "videos/2026-12-05-5-physics.mp4",
+  "caption": "Thrown down at 20 m/s, lands at 80 m/s. How tall is the tower?\n\nNEET 2020 PYQ #6. No time given, so use v² = u² + 2gh. Answer: 300 m.\n\nPause and solve before the pen does!\nFollow @guruvarta_classes for one PYQ a day: JEE, NEET and NEST.\n\n#neet #neet2027 #neetphysics #physics #kinematics #pyq #jeemain #motionundergravity #studygram #guruvarta",
+  "first_comment": "Which option did you pick before the pen got there? 340, 320, 300 or 360?",
+  "posted": false
+ },
+ {
+  "slot": 6,
+  "ist": "17:45",
+  "subject": "chemistry",
+  "exam": "NEET 2020",
+  "video": "videos/2026-12-05-6-chemistry.mp4",
+  "caption": "20 g of calcium from molten CaCl₂. How many Faradays? Most students say 2.\n\nNEET 2020 PYQ #7. Ca²⁺ + 2e⁻ = Ca, and 20 g is only 0.5 mol. Answer: 1 F.\n\nPause and solve before the pen does!\nFollow @guruvarta_classes for one PYQ a day: JEE, NEET and NEST.\n\n#neet #neetchemistry #electrochemistry #faradayslaw #chemistry #pyq #jeemain #neet2027 #studygram #guruvarta",
+  "first_comment": "Did you fall for 2 F? Tell me honestly below.",
+  "posted": false
+ },
+ {
+  "slot": 7,
+  "ist": "19:30",
+  "subject": "maths",
+  "exam": "JEE Main 2019 (12 April, Shift 1)",
+  "video": "videos/2026-12-05-7-maths.mp4",
+  "caption": "Pick 3 corners of a regular hexagon. What is the chance they make an equilateral triangle?\n\nJEE Main 2019 PYQ #8. 20 triangles in total, only ACE and BDF are equilateral. Answer: 1/10.\n\nPause and solve before the pen does!\nFollow @guruvarta_classes for one PYQ a day: JEE, NEET and NEST.\n\n#jeemain #jee2027 #jeemaths #probability #combinatorics #maths #pyq #iitjee #studygram #guruvarta",
+  "first_comment": "Quick follow-up: how many right-angled triangles can you make from the same hexagon? Answer in the comments.",
+  "posted": false
+ },
+ {
+  "slot": 8,
+  "ist": "21:15",
+  "subject": "biology",
+  "exam": "NEET (previous year)",
+  "video": "videos/2026-12-05-8-biology.mp4",
+  "caption": "Your DNA, stretched out, is longer than you. How long exactly?\n\nNEET PYQ #9. 6.6 × 10⁹ bp × 0.34 nm = 2.2 m, packed inside a nucleus of about 6 µm.\n\nPause and solve before the pen does!\nFollow @guruvarta_classes for one PYQ a day: JEE, NEET and NEST.\n\n#neet #neetbiology #molecularbasisofinheritance #dna #biology #pyq #neet2027 #ncertbiology #studygram #guruvarta",
+  "first_comment": "How long would the DNA of E. coli be? (4.6 × 10⁶ bp) Drop your answer.",
+  "posted": false
+ }
 ]
