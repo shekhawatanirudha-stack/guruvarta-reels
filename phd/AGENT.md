@@ -90,7 +90,13 @@ A nightly reviewer run is the growth lead for guruvarta_phd. It reads the real I
 `phd/insights/<date>.md` with a "Do next" list and copies it to `phd/insights/latest.md`, replies to
 comments, and emails the owner. **Builds read `phd/insights/latest.md` first and apply every "Do next" item**
 (hooks, first comments, which fields or subfields to favour, trial or collab flags, skipping weak slots).
-No follower target has been set by the owner yet; grow followers, saves, shares and comments.
+## GOAL: 10,000 followers on guruvarta_phd by 25 December 2026
+
+Everything serves this target (about 500 new followers a day). The reviewer owns the strategy and may change
+anything under `phd/` to hit it: the plan, captions, hooks, fields, slot use, and the video itself (engine
+`phd/engine/`: hook slide, timing, layout, colours, length), as long as the design stays recognisably
+Guruvarta and every fact stays verified. After any engine change, render one test still and check it before
+pushing; never push a broken engine (builds would fail).
 
 Levers: hook styles (first deadline, "salary shown", country count, "open to international students");
 subfield focus inside a field (e.g. chemistry: catalysis, organic, computational); trial reels (shown to
