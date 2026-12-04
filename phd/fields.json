@@ -1,0 +1,32 @@
+{
+ "slots": [
+  {"slot": 1, "ist": "09:30", "field_key": "ai_cs"},
+  {"slot": 2, "ist": "13:30", "field_key": "biology"},
+  {"slot": 3, "ist": "17:30", "field_key": "chemistry"},
+  {"slot": 4, "ist": "20:30", "rotate": {
+    "Mon": "physics", "Tue": "maths", "Wed": "engineering", "Thu": "economics",
+    "Fri": "psychology", "Sat": "literature", "Sun": "arts"}}
+ ],
+ "fields": {
+  "ai_cs":       {"name": "AI & Computer Science", "short": "AI & computer science", "accent": "#C3A6FF", "mascot": "chip",
+                  "techniques": "Python/C++, PyTorch, ML models, algorithms, data pipelines, GitHub"},
+  "biology":     {"name": "Biology", "short": "biology", "accent": "#7ED6B0", "mascot": "dna",
+                  "techniques": "PCR, cloning, cell culture, microscopy, CRISPR, sequencing data"},
+  "chemistry":   {"name": "Chemistry", "short": "chemistry", "accent": "#8FB8FF", "mascot": "flask",
+                  "techniques": "synthesis, NMR, HPLC/MS, XRD, electrochemistry, DFT"},
+  "physics":     {"name": "Physics", "short": "physics", "accent": "#FFB86B", "mascot": "atom",
+                  "techniques": "lab optics, cryogenics, simulations, Python/MATLAB, data analysis"},
+  "maths":       {"name": "Mathematics", "short": "mathematics", "accent": "#FF9EC7", "mascot": "pi",
+                  "techniques": "proofs, numerical methods, statistics, Python/Julia, LaTeX"},
+  "engineering": {"name": "Engineering", "short": "engineering", "accent": "#B8E986", "mascot": "gear",
+                  "techniques": "CAD, FEM/CFD, MATLAB/Simulink, prototyping, control systems"},
+  "economics":   {"name": "Economics", "short": "economics", "accent": "#F4C77B", "mascot": "chart",
+                  "techniques": "econometrics, Stata/R, causal inference, surveys, modelling"},
+  "psychology":  {"name": "Psychology & Neuroscience", "short": "psychology & neuroscience", "accent": "#FFA8A8", "mascot": "brain",
+                  "techniques": "experiment design, EEG/fMRI, R/SPSS, statistics, ethics approval"},
+  "literature":  {"name": "Literature & Languages", "short": "literature & languages", "accent": "#E6C9A8", "mascot": "book",
+                  "techniques": "close reading, archival research, corpus tools, languages, conference papers"},
+  "arts":        {"name": "Arts & Humanities", "short": "arts & humanities", "accent": "#A8E6E2", "mascot": "palette",
+                  "techniques": "archives, visual analysis, fieldwork, digital humanities, exhibitions"}
+ }
+}

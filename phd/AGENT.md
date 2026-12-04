@@ -1,0 +1,94 @@
+# Guruvarta PhD positions reels: instructions for the automated runs
+
+Owner: Dr. Anirudha Shekhawat. Instagram: **guruvarta_phd** ("Guruvarta / PhD Guidance", a group of 50+
+researchers posting PhD positions, advice and research papers daily). This pipeline is separate from the
+guruvarta_classes PYQ reels in the rest of this repo: never touch `queue/*.json` at the top level,
+`engine/`, `insights/` or `log/used_questions.json`.
+
+The owner asked for **4 reels a day, posted automatically without manual review**, covering the PhD
+fields people search for most. Each reel is the 5-slide "Funded PhD Positions in [field]" design
+rendered as a 27-second 1080x1920 video (see `phd/examples/2026-12-05-chemistry/`).
+
+Videos are served by GitHub Pages from `docs/phd/videos/`:
+`https://shekhawatanirudha-stack.github.io/guruvarta-reels/phd/videos/<file>.mp4`
+
+## Daily slots (India time, IST) and fields: `phd/fields.json`
+
+| Slot | IST | Field | Built by |
+|---|---|---|---|
+| 1 | 09:30 | AI & Computer Science | build P1 |
+| 2 | 13:30 | Biology | build P1 |
+| 3 | 17:30 | Chemistry | build P2 |
+| 4 | 20:30 | Mon Physics, Tue Mathematics, Wed Engineering, Thu Economics, Fri Psychology & Neuroscience, Sat Literature & Languages, Sun Arts & Humanities (weekday of the post date in IST) | build P2 |
+
+## Build runs (P1 = slots 1-2, P2 = slots 3-4)
+
+Target date: the IST date of the run (builds run between 00:00 and 06:00 IST). If a slot's time has already
+passed when you finish, add the entry with `"skip": true` and a `"note"`.
+
+For each slot:
+
+1. **Research 6 positions** for the field with web search, then open every official page with web fetch.
+   Each position must be:
+   - a **funded** PhD/doctoral position (salary, stipend or scholarship), real and **still open**: the
+     deadline is at least 3 days after the post date. "Open until filled" ads count only if the official
+     page is live today; give them the date the page names for review, else skip them.
+   - **mostly Europe**: at least 4 of 6 in Europe (UK and Switzerland count); at most 2 per country.
+   - clearly in the field (a chemistry reel shows chemistry projects).
+   - not in `log/phd_used_positions.json` from the last 30 days (match by URL or institution + topic).
+   - confirmed on an **official source**: the university or institute job page, or its official portal
+     (AcademicTransfer, jobs.ac.uk, Varbi, EURAXESS, a national job portal). An aggregator (phdfinder,
+     applykite, jobteaser, researchersjob) is only a lead: find the official page or drop the position.
+2. **Salary rule** (never break it): write the pay exactly as the official ad states it: monthly or yearly,
+   gross or tax-free, with its currency, e.g. `€3,204–4,051/month gross`, `£21,805/yr stipend`. A pay grade
+   only is written as the grade (`TV-L E13 · 65% · see ad`). No amount published: `see official ad`.
+   Never guess, average or convert.
+3. Sort the 6 by deadline (soonest first). Slide 2 shows the first 3, slide 3 the last 3. The engine writes
+   the titles ("Closing in the next 2 weeks", "More time: till 12 January") from the dates.
+4. Write `phd/posts/<date>-<slot>/post.json` (schema below), then run
+   `phd/engine/setup.sh` (once per run) and `python3 phd/engine/build.py phd/posts/<date>-<slot>/post.json`.
+   On an error, fix the data (shorter topic or name, sort order, missing field) and rerun. Open
+   `slides/slide2.png`, `slides/slide3.png` and `check_2s.png` once and fix anything wrong (wrong flag,
+   text cut off, nonsense). Do not change the engine unless it is broken.
+5. If you cannot find 6 positions that pass every rule, do NOT pad with weaker ones: add the queue entry with
+   `"skip": true` and a note saying why.
+6. Add to `queue/phd/<date>.json` (a JSON list; keep other entries; one entry per slot):
+   `{"slot": 1, "ist": "09:30", "field_key": "ai_cs", "video": "phd/videos/<file>.mp4",
+     "caption": <contents of caption.txt>, "first_comment": <text>, "posted": false}`.
+   First comment: invite answers, e.g. "Which country would you pick? Comment PhD + your subfield and we'll
+   look for positions for you." Vary it daily.
+7. Append each position to `log/phd_used_positions.json`
+   (`{"date","slot","field_key","inst","topic","deadline","link"}`).
+8. `git pull --rebase`, then add only `phd/`, `queue/phd/`, `docs/phd/` and `log/phd_used_positions.json`,
+   commit and push to main. Other runs push to this repo too: on a push conflict pull and retry.
+9. Finish with a short summary per slot: field, the 6 institutions with deadlines, anything skipped.
+
+### post.json schema
+
+```json
+{
+ "date": "2026-12-05", "slot": 3, "field_key": "chemistry",
+ "hook": "first caption line: specific and true, e.g. 6 funded chemistry PhDs in Europe, first deadline 10 December",
+ "hashtags": ["#PhDPositions", "#FundedPhD", "#ChemistryPhD", "#PhDinEurope", "#PhDLife", "#Guruvarta"],
+ "positions": [
+  {"flag": "NL", "city": "Amsterdam", "deadline": "2026-12-15", "deadline_note": "optional, e.g. 12:00 UK time",
+   "inst": "University of Amsterdam (HIMS)  (max 40 chars)",
+   "topic": "one line, max 115 chars", "salary": "as the ad states, max 34 chars",
+   "link_short": "short readable link, max 36 chars", "link_full": "https://official page",
+   "note": "optional, e.g. search \"computational chemistry\" or apply by email"}
+ ]
+}
+```
+Flags: ISO codes (`UK` for the United Kingdom); `phd/engine/art.py` draws them, unknown codes show the code.
+Optional: `"title1"`, `"title2"` override the slide 2/3 highlight text; `"country"` overrides the name.
+The design (paper background, accent colour per field, mascot in a black graduation cap, no emoji in the
+video) is fixed by the engine and the owner's brief: keep it.
+
+## Posting runs
+
+One run fires about 5 minutes before each slot. It posts the queue entry for that slot to **guruvarta_phd**
+only, with the Windsor.ai connector (`instagram`): find the account named `guruvarta_phd` with
+`get_connectors`; if it is not connected, post nothing and tell the owner to connect it in Windsor.ai.
+Action `create_video_post` with `video_url` (Pages URL), `caption`, `share_to_feed: true`,
+`is_ai_generated: true`; then the first comment with `create_comment`. Mark the entry `"posted": true`
+with the media id and time, commit and push.

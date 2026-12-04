@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-05", "slot": 3, "field_key": "chemistry",
+ "hook": "6 funded chemistry PhDs in Europe, and the first one closes on 10 December. Save this now.",
+ "hashtags": ["#PhDPositions", "#FundedPhD", "#ChemistryPhD", "#PhDinEurope", "#PhDLife", "#Guruvarta"],
+ "positions": [
+  {"flag": "BE", "city": "Antwerp", "deadline": "2026-12-10", "inst": "University of Antwerp",
+   "topic": "Atomistic modelling of seeded emulsion polymerisation with MD and machine-learning potentials",
+   "salary": "Scholarship · see official ad", "link_short": "uantwerpen.be/en/jobs",
+   "link_full": "https://www.uantwerpen.be/en/jobs/vacancies/academic-staff/", "note": "search \"computational chemistry\""},
+  {"flag": "NL", "city": "Amsterdam", "deadline": "2026-12-15", "inst": "University of Amsterdam (HIMS)",
+   "topic": "Computational nano-electrochemistry: double layers and charge transfer via DFT, AIMD and ML",
+   "salary": "€3,204–4,051/month gross", "link_short": "academictransfer.com/365387",
+   "link_full": "https://www.academictransfer.com/365387/"},
+  {"flag": "DE", "city": "Duisburg", "deadline": "2026-12-17", "inst": "University of Duisburg-Essen",
+   "topic": "Doped metal-oxide catalysts made by pulsed-laser defect engineering in liquid (CRC TRR 247)",
+   "salary": "TV-L E13 · 67% · see ad", "link_short": "apply by email · code 571-26",
+   "link_full": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208720291-S"},
+  {"flag": "SE", "city": "Uppsala", "deadline": "2026-12-31", "inst": "Uppsala University",
+   "topic": "Phosphorus-based photoswitches: new gears for light-driven molecular machines",
+   "salary": "Fixed salary · see official ad", "link_short": "uu.varbi.com · job 989226",
+   "link_full": "https://uu.varbi.com/en/what:job/jobID:989226/"},
+  {"flag": "UK", "city": "Oxford", "deadline": "2027-01-06", "inst": "University of Oxford", "deadline_note": "12:00 UK time",
+   "topic": "Dynamic processes in organic functional materials (synthetic & physical organic chemistry)",
+   "salary": "£21,805/yr stipend + home fees", "link_short": "jobs.ac.uk/job/DTF072",
+   "link_full": "https://www.jobs.ac.uk/job/DTF072/"},
+  {"flag": "DE", "city": "Göttingen", "deadline": "2027-01-12", "inst": "University of Göttingen", "deadline_note": "20:00 CET",
+   "topic": "Theoretical chemistry: reaction-pathway modelling and cheminformatics for chiral targets (2 posts)",
+   "salary": "TV-L E13 · 50% · see ad", "link_short": "uni-goettingen.de/en/709015.html",
+   "link_full": "https://uni-goettingen.de/en/709015.html"}
+ ]
+}
