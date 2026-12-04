@@ -1,0 +1,37 @@
+[
+  {
+    "date": "2026-12-04",
+    "subject": "physics",
+    "exam": "JEE Main 2022, 26 July Shift 1",
+    "topic": "monkey on rope, max tension 350 N",
+    "answer": "C: rope breaks while climbing up"
+  },
+  {
+    "date": "2026-12-04",
+    "subject": "physics",
+    "exam": "HC Verma Ch 5 (textbook)",
+    "topic": "15 kg monkey climbing rope, 1 m/s^2",
+    "answer": "165 N, sqrt(10) s"
+  },
+  {
+    "date": "2026-12-04",
+    "subject": "chemistry",
+    "exam": "JEE Advanced 2019 Paper 2",
+    "topic": "cyclic ether isomers of C4H8O",
+    "answer": "10"
+  },
+  {
+    "date": "2026-12-04",
+    "subject": "biology",
+    "exam": "NEET UG Re-Exam 2026, 21 June",
+    "topic": "blood group O from IAi x IBi",
+    "answer": "25%"
+  },
+  {
+    "date": "2026-12-04",
+    "subject": "maths",
+    "exam": "JEE Main 2019, 11 Jan Shift 1",
+    "topic": "area between x^2=4y and x=4y-2",
+    "answer": "9/8"
+  }
+]
