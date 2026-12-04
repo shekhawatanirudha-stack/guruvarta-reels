@@ -7,6 +7,37 @@ Videos are served publicly by GitHub Pages from `docs/videos/`:
 
 The owner asked for fully automatic posting: four reels a day, no manual review.
 
+## GOAL: 10,000 followers on guruvarta_classes by 25 December 2026
+
+Everything below serves this target (about 500 new followers a day from a near-zero start). The reviewer
+owns the strategy and may change anything in this repo to hit it; builds and posting runs follow the queue.
+
+Levers (use them, measure them, keep what works, drop what does not):
+1. **Series hook**: number every reel as a series ("PYQ #12 of 100" in the hook card and caption) so
+   viewers follow to keep up. Keep the count in `log/series.json`.
+2. **Collab posts with @guruvarta** (the owner's 7k-follower account): set `"collaborators": ["guruvarta"]`
+   on the strongest 2-3 reels a day; the reel then shows to both audiences. The owner must accept each invite
+   in the Instagram app, so list them in the nightly email.
+3. **Trial reels** (shown only to non-followers, auto-shared to followers if they perform): set
+   `"trial": true` on 2 of the 8 reels a day to reach new people; the reviewer adjusts the share.
+4. **First comment**: every post gets a first comment from the account that invites answers
+   ("Which option did you pick? A, B, C or D") to start the comment thread.
+5. **Reply to comments**: the reviewer replies to every new genuine comment with a short, correct,
+   friendly answer (no spam, no links, never argue), which lifts engagement and ranking.
+6. **Hooks**: test hook styles (trap question, "which one breaks?", surprising number, 3-second challenge,
+   "only 1 in 4 options is right"); never use invented statistics.
+7. **Volume and timing**: the reviewer may skip weak slots (`"skip": true`) to post fewer, better reels,
+   move subjects between slots, and propose extra slots or new times to the owner by email. Posting runs
+   exist for 8 slots; anything beyond needs the owner.
+8. **Formats**: shorter reels (30-45 s) if watch time is low; Hinglish versions if Indian viewers respond;
+   a weekly "formula sheet" carousel for saves (create_carousel_post with JPEG pages rendered by the engine).
+9. **Profile**: suggest bio, highlights and pinned-reel changes to the owner by email (the system cannot
+   edit the profile).
+
+Queue entry fields the posting run honours: `video`, `caption`, `posted`, `skip` (post nothing),
+`trial` (post as a Trial Reel with graduation SS_PERFORMANCE), `collaborators` (list of usernames),
+`first_comment` (text posted as the first comment right after publishing).
+
 ## Daily slots (India time, IST = UTC+5:30): 8 reels, 2 per subject, every 1 h 45 min
 
 | Slot | IST | Subject | Built by |
@@ -80,7 +111,10 @@ Maths: JEE Main, JEE Advanced, NEST. Biology: NEET, NEST.
    action `create_video_post`, params
    `{"video_url": <url>, "caption": <caption>, "share_to_feed": true, "is_ai_generated": true}`
    (always set is_ai_generated: Instagram only accepts the AI label when the post is created).
-5. Set `posted: true` with the returned media id, commit, push. Notify the owner with the permalink.
+   If the entry has `"skip": true`, post nothing. If `"trial": true`, add
+   `"trial_params": {"graduation_strategy": "SS_PERFORMANCE"}`. If `collaborators` is set, pass it.
+5. If `first_comment` is set, post it with `create_comment` on the new media id.
+6. Set `posted: true` with the returned media id, commit, push. Notify the owner with the permalink.
 
 ## C. Daily reviewer run (performance analysis)
 
@@ -99,5 +133,8 @@ Maths: JEE Main, JEE Advanced, NEST. Biology: NEET, NEST.
      respond to), each with the evidence behind it. Keep changes small enough to measure.
 4. If a template change is clearly justified (for example hooks need a bigger font), you may edit the
    engine or examples, but render one still to check nothing breaks before pushing.
-5. Commit and push, then give the owner a short summary: best and worst reel of the day, follower change,
+5. Track progress toward 10,000 followers by 25 Dec in `log/followers.json` (date, count, daily gain,
+   gain needed per day from now). Choose tomorrow's levers from that gap.
+6. Reply to new comments on recent reels (Windsor `reply_to_comment`), following lever 5.
+7. Commit and push, then give the owner a short summary: best and worst reel of the day, follower change,
    and the changes you made.
