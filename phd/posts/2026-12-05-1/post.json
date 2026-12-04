@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-05",
+ "slot": 1,
+ "field_key": "ai_cs",
+ "hook": "6 funded AI & computer science PhDs in Europe, and the first one closes on 13 December. Save this now.",
+ "hashtags": [
+  "#PhDPositions",
+  "#FundedPhD",
+  "#AIPhD",
+  "#ComputerSciencePhD",
+  "#MachineLearning",
+  "#PhDinEurope",
+  "#Guruvarta"
+ ],
+ "positions": [
+  {
+   "flag": "NL",
+   "city": "Eindhoven",
+   "deadline": "2026-12-13",
+   "inst": "Eindhoven University of Technology",
+   "topic": "Computer architecture for real-time AI at the edge: model compression and FPGA/GPU accelerators",
+   "salary": "€3,204–4,051/month",
+   "link_short": "academictransfer.com/365824",
+   "link_full": "https://www.academictransfer.com/nl/jobs/365824/phd-in-computer-architecture-for-real-time-ai-at-the-edge"
+  },
+  {
+   "flag": "DE",
+   "city": "Bamberg",
+   "deadline": "2026-12-20",
+   "inst": "University of Bamberg",
+   "topic": "Reliable, data-efficient neural networks for medical imaging: robustness, foundation models, segmentation",
+   "salary": "TV-L E13 · see ad",
+   "link_short": "uni-bamberg.de · xAI chair",
+   "link_full": "https://www.uni-bamberg.de/fileadmin/xai/open_positions/2026/xAI_jobposting_englisch_postdoc-phd_20261117.pdf",
+   "note": "PhD or postdoc ad; reviewed by 31 Dec"
+  },
+  {
+   "flag": "UK",
+   "city": "London",
+   "deadline": "2027-01-08",
+   "deadline_note": "12:00 GMT",
+   "inst": "University College London (UCL)",
+   "topic": "Efficient and adaptive AI under tight compute, memory, energy and data limits, with MediaTek Research",
+   "salary": "£26,022 stipend (2026/27)",
+   "link_short": "ucl.ac.uk/engineering",
+   "link_full": "https://www.ucl.ac.uk/engineering/4-year-fully-funded-studentship-efficient-and-adaptive-ai"
+  },
+  {
+   "flag": "AT",
+   "city": "Klosterneuburg",
+   "deadline": "2027-01-08",
+   "deadline_note": "15:00 CET",
+   "inst": "ISTA (Inst. of Science & Tech. Austria)",
+   "topic": "Fully funded ISTA PhD programme, 2027 intake: computer science is one of the research tracks",
+   "salary": "Salaried · see official ad",
+   "link_short": "phd.ista.ac.at",
+   "link_full": "https://phd.ista.ac.at/phd-application-admission/"
+  },
+  {
+   "flag": "NL",
+   "city": "Amsterdam",
+   "deadline": "2027-01-15",
+   "inst": "University of Amsterdam",
+   "topic": "AI for science (EVELYN): multimodal foundation models for environmental data, or mechanistic interpretability",
+   "salary": "€3,204–4,051/month",
+   "link_short": "academictransfer.com/365229",
+   "link_full": "https://www.academictransfer.com/nl/jobs/365229/two-phd-positions-in-ai-for-science-at-the-university-of-amsterdam"
+  },
+  {
+   "flag": "UK",
+   "city": "Durham",
+   "deadline": "2027-01-19",
+   "inst": "Durham University",
+   "topic": "Efficient physical AI for real robots: vision-language-action models, world models, edge AI",
+   "salary": "Tax-free stipend · see ad",
+   "link_short": "jobs.ac.uk/job/DTI242",
+   "link_full": "https://www.jobs.ac.uk/job/DTI242/",
+   "note": "UK Home fee status only; rolling review"
+  }
+ ],
+ "title1": "the next 5 weeks"
+}

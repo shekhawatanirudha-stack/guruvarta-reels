@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-05",
+ "slot": 2,
+ "field_key": "biology",
+ "hook": "6 funded biology PhDs in Europe, from CRISPR to bat viruses, and the first one closes on 13 December. Save this now.",
+ "hashtags": [
+  "#PhDPositions",
+  "#FundedPhD",
+  "#BiologyPhD",
+  "#PlantBiology",
+  "#Microbiology",
+  "#PhDinEurope",
+  "#Guruvarta"
+ ],
+ "positions": [
+  {
+   "flag": "SE",
+   "city": "Umeå",
+   "deadline": "2026-12-13",
+   "inst": "Swedish Univ. of Agricultural Sciences",
+   "topic": "Plant biology: linking stem nitrogen homeostasis to tree growth in aspen wood formation",
+   "salary": "Fixed salary · see official ad",
+   "link_short": "slu.se · doktorand i växtbiologi",
+   "link_full": "https://www.slu.se/en/about-slu/work-at-slu/jobs-and-vacancies/doktorand-i-vaxtbiologi"
+  },
+  {
+   "flag": "UK",
+   "city": "Essex",
+   "deadline": "2026-12-16",
+   "inst": "University of Essex",
+   "topic": "Virome dynamics in rehabilitated bats: longitudinal metagenomics to discover viruses (ARIES studentship)",
+   "salary": "£21,805/yr stipend (2026-27)",
+   "link_short": "jobs.ac.uk/job/DTG073",
+   "link_full": "https://www.jobs.ac.uk/job/DTG073/"
+  },
+  {
+   "flag": "IE",
+   "city": "Dublin",
+   "deadline": "2026-12-18",
+   "inst": "Trinity College Dublin",
+   "topic": "Botany: experimental taphonomy and early eukaryote evolution (4-year PhD)",
+   "salary": "€25,000/yr tax-free stipend",
+   "link_short": "tcd.ie/naturalscience",
+   "link_full": "https://www.tcd.ie/naturalscience/news-and-events/news-2026/botany-phd-studentship-available---eukaryote-evolution-lab-discipline-of-botany/"
+  },
+  {
+   "flag": "NL",
+   "city": "Wageningen",
+   "deadline": "2026-12-21",
+   "inst": "Wageningen University & Research",
+   "topic": "Real-time single-molecule tracking of type III CRISPR-Cas complexes in living bacteria",
+   "salary": "€3,204–4,051/month gross",
+   "link_short": "wur.nl/en/vacancy",
+   "link_full": "https://www.wur.nl/en/vacancy/phd-real-time-tracking-type-iii-crispr-cas-living-cells"
+  },
+  {
+   "flag": "DE",
+   "city": "Cologne",
+   "deadline": "2027-01-05",
+   "inst": "MPI for Plant Breeding Research",
+   "topic": "IMPRS plant sciences: projects on development, immunity, meiosis, epigenetics and plant microbiomes",
+   "salary": "TVöD 13 · 65% · see ad",
+   "link_short": "mpg.de/27064417/imprs-2027",
+   "link_full": "https://www.mpg.de/27064417/imprs-2027"
+  },
+  {
+   "flag": "UK",
+   "city": "Dundee",
+   "deadline": "2027-01-22",
+   "inst": "University of Dundee",
+   "topic": "Decoding plant temperature responses: how splicing and phosphorylation regulate PIF7",
+   "salary": "£22,797/yr tax-free stipend",
+   "link_short": "dundee.ac.uk/phds",
+   "link_full": "https://www.dundee.ac.uk/phds/opportunities/decoding-plant-temperature-responses-molecular-regulation-pif7",
+   "note": "UK Home fee status only"
+  }
+ ]
+}

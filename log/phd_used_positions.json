@@ -52,5 +52,113 @@
   "topic": "Theoretical chemistry: reaction-pathway modelling and cheminformatics for chiral targets (2 posts)",
   "deadline": "2027-01-12",
   "link": "https://uni-goettingen.de/en/709015.html"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": 1,
+  "field_key": "ai_cs",
+  "inst": "Eindhoven University of Technology",
+  "topic": "Computer architecture for real-time AI at the edge: model compression and FPGA/GPU accelerators",
+  "deadline": "2026-12-13",
+  "link": "https://www.academictransfer.com/nl/jobs/365824/phd-in-computer-architecture-for-real-time-ai-at-the-edge"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": 1,
+  "field_key": "ai_cs",
+  "inst": "University of Bamberg",
+  "topic": "Reliable, data-efficient neural networks for medical imaging: robustness, foundation models, segmentation",
+  "deadline": "2026-12-20",
+  "link": "https://www.uni-bamberg.de/fileadmin/xai/open_positions/2026/xAI_jobposting_englisch_postdoc-phd_20261117.pdf"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": 1,
+  "field_key": "ai_cs",
+  "inst": "University College London (UCL)",
+  "topic": "Efficient and adaptive AI under tight compute, memory, energy and data limits, with MediaTek Research",
+  "deadline": "2027-01-08",
+  "link": "https://www.ucl.ac.uk/engineering/4-year-fully-funded-studentship-efficient-and-adaptive-ai"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": 1,
+  "field_key": "ai_cs",
+  "inst": "ISTA (Inst. of Science & Tech. Austria)",
+  "topic": "Fully funded ISTA PhD programme, 2027 intake: computer science is one of the research tracks",
+  "deadline": "2027-01-08",
+  "link": "https://phd.ista.ac.at/phd-application-admission/"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": 1,
+  "field_key": "ai_cs",
+  "inst": "University of Amsterdam",
+  "topic": "AI for science (EVELYN): multimodal foundation models for environmental data, or mechanistic interpretability",
+  "deadline": "2027-01-15",
+  "link": "https://www.academictransfer.com/nl/jobs/365229/two-phd-positions-in-ai-for-science-at-the-university-of-amsterdam"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": 1,
+  "field_key": "ai_cs",
+  "inst": "Durham University",
+  "topic": "Efficient physical AI for real robots: vision-language-action models, world models, edge AI",
+  "deadline": "2027-01-19",
+  "link": "https://www.jobs.ac.uk/job/DTI242/"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "Swedish Univ. of Agricultural Sciences",
+  "topic": "Plant biology: linking stem nitrogen homeostasis to tree growth in aspen wood formation",
+  "deadline": "2026-12-13",
+  "link": "https://www.slu.se/en/about-slu/work-at-slu/jobs-and-vacancies/doktorand-i-vaxtbiologi"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "University of Essex",
+  "topic": "Virome dynamics in rehabilitated bats: longitudinal metagenomics to discover viruses (ARIES studentship)",
+  "deadline": "2026-12-16",
+  "link": "https://www.jobs.ac.uk/job/DTG073/"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "Trinity College Dublin",
+  "topic": "Botany: experimental taphonomy and early eukaryote evolution (4-year PhD)",
+  "deadline": "2026-12-18",
+  "link": "https://www.tcd.ie/naturalscience/news-and-events/news-2026/botany-phd-studentship-available---eukaryote-evolution-lab-discipline-of-botany/"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "Wageningen University & Research",
+  "topic": "Real-time single-molecule tracking of type III CRISPR-Cas complexes in living bacteria",
+  "deadline": "2026-12-21",
+  "link": "https://www.wur.nl/en/vacancy/phd-real-time-tracking-type-iii-crispr-cas-living-cells"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "MPI for Plant Breeding Research",
+  "topic": "IMPRS plant sciences: projects on development, immunity, meiosis, epigenetics and plant microbiomes",
+  "deadline": "2027-01-05",
+  "link": "https://www.mpg.de/27064417/imprs-2027"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "University of Dundee",
+  "topic": "Decoding plant temperature responses: how splicing and phosphorylation regulate PIF7",
+  "deadline": "2027-01-22",
+  "link": "https://www.dundee.ac.uk/phds/opportunities/decoding-plant-temperature-responses-molecular-regulation-pif7"
  }
 ]
