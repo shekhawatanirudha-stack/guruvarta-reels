@@ -1,1 +1,15 @@
-[{"date": "2026-12-04", "followers": 5, "note": "approximate, before automation"}]
+[
+ {
+  "date": "2026-12-04",
+  "followers": 5,
+  "note": "approximate, before automation"
+ },
+ {
+  "date": "2026-12-05",
+  "followers": 4,
+  "gain": -1,
+  "days_left_to_25_dec": 20,
+  "needed_per_day": 499.8,
+  "note": "first measured count (Windsor followers_count); 4 Dec value was approximate"
+ }
+]
