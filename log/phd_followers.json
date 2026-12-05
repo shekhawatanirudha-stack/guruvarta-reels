@@ -1,0 +1,12 @@
+[
+ {
+  "date": "2026-12-05",
+  "followers": 7163,
+  "gain_since_last_log": null,
+  "note": "First log entry. Instagram 'new followers (1 day)' for the previous 14 days: 21 Nov 2, 22 Nov 2, 23 Nov 2, 24 Nov 2, 25 Nov 0, 26 Nov 1, 27 Nov 0, 28 Nov 0, 29 Nov 1, 30 Nov 1, 1 Dec 1, 2 Dec 2, 3 Dec 2, 4 Dec 3 (gross follows, unfollows not subtracted).",
+  "target": 10000,
+  "target_date": "2026-12-25",
+  "days_left": 20,
+  "needed_per_day": 142
+ }
+]

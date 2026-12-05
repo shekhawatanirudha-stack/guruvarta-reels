@@ -171,15 +171,27 @@ def page(body, accent):
             f'.paper{{background-color:{PAPER};{dots}}}.paper-acc{{background-color:{accent};{dots}}}</style></head><body>{body}</body></html>')
 
 
+def hook_top(post):
+    """Bold hook banner above the card, visible from frame 0 (reviewer 2026-12-06: 82-92% of viewers skipped
+    in the first 3 s while the first frame was an empty background). Text between *stars* gets the accent colour.
+    Override with post["hook_top"] (max 60 chars); default: '6 funded <field> PhDs · first deadline <date>'."""
+    t = post.get("hook_top") or f"6 funded {post['field_short']} PhDs · *first deadline {dl_short(post['positions'][0]['_dl'])}*"
+    if len(t.replace("*", "")) > 60: fail("hook_top longer than 60 chars")
+    parts = t.split("*")
+    return "".join(f'<span style="color:{post["accent"]};white-space:nowrap">{e(s)}</span>' if i % 2 else e(s) for i, s in enumerate(parts))
+
+
 def bg_page(post):
-    ff = f"@font-face{{font-family:'Caveat';font-weight:700;src:url('file://{FONTS}/caveat/files/caveat-latin-700-normal.woff2')}}"
+    ff = (f"@font-face{{font-family:'Caveat';font-weight:700;src:url('file://{FONTS}/caveat/files/caveat-latin-700-normal.woff2')}}"
+          f"@font-face{{font-family:'Bricolage Grotesque';font-weight:800;src:url('file://{FONTS}/bricolage-grotesque/files/bricolage-grotesque-latin-800-normal.woff2')}}")
     return f'''<!doctype html><html><head><meta charset="utf-8"><style>{ff}body{{margin:0}}
 #r{{width:1080px;height:1920px;position:relative;background-color:{PAPER};background-image:radial-gradient(rgba(17,17,17,.16) 1.7px,transparent 1.8px);background-size:30px 30px;font-family:'Caveat';font-weight:700;color:#111}}
-.top{{position:absolute;left:60px;top:288px;display:flex;align-items:center;gap:18px}}.top img{{width:64px;height:64px;border-radius:16px;border:3px solid #111}}
-.top span{{font-size:54px;transform:rotate(-2deg);display:inline-block;white-space:nowrap}}
+.top{{position:absolute;left:60px;right:60px;top:282px;height:140px;display:flex;align-items:center;gap:22px;background:#111;color:#fff;border-radius:26px;padding:0 28px;box-sizing:border-box;box-shadow:7px 7px 0 {post["accent"]};transform:rotate(-1deg)}}
+.top img{{width:76px;height:76px;border-radius:18px;border:3px solid #fff;flex:none}}
+.top span{{font-family:'Bricolage Grotesque';font-weight:800;font-size:50px;line-height:1.04;letter-spacing:-.5px}}
 .bot{{position:absolute;left:0;right:0;top:1592px;text-align:center;font-size:50px}}
 .bot span{{display:inline-block;transform:rotate(-1.5deg);background:{post["accent"]};border:3px solid #111;border-radius:999px;padding:2px 26px;box-shadow:5px 5px 0 #111}}
-</style></head><body><div id="r"><div class="top"><img src="file://{LOGO}"><span>funded PhD positions · {e(post["field_short"])}</span></div>
+</style></head><body><div id="r"><div class="top"><img src="file://{LOGO}"><span id="hk">{hook_top(post)}</span></div>
 <div class="bot"><span>positions · advice · research papers, daily</span></div></div></body></html>'''
 
 
@@ -208,6 +220,8 @@ async def render_all(htmls, bg_html, outdir):
         pg2 = await b.new_page(viewport={"width": 1080, "height": 1920})
         fn = os.path.join(outdir, "bg.html"); open(fn, "w").write(bg_html)
         await pg2.goto("file://" + fn); await pg2.evaluate("document.fonts.ready"); await pg2.wait_for_timeout(250)
+        hk = await pg2.evaluate("document.getElementById('hk').getClientRects().length")
+        if hk > 2: problems.append("hook_top wraps to more than 2 lines: shorten it")
         await pg2.screenshot(path=os.path.join(outdir, "bg.png"))
         await b.close()
         return problems
@@ -229,7 +243,7 @@ def encode(outdir, out_mp4, check_prefix):
     eio = lambda u: 4 * u ** 3 if u < .5 else 1 - (-2 * u + 2) ** 3 / 2
     black = np.zeros((SH + 8, SW + 8, 3), np.uint8)
     def frame(tt):
-        f = bg.copy(); y = Y if tt >= RISE else int(round(Hh + 40 - (Hh + 40 - Y) * eo(tt / RISE)))
+        f = bg.copy(); y = Y  # card in place from frame 0 (the old 0.55 s rise left frame 0 empty)
         win = np.empty((SH, SW, 3), np.uint8)
         for kind, i, a, b in segs:
             if a <= tt < b or (kind == "hold" and i == 4 and tt >= a):
