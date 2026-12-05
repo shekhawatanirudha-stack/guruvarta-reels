@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-06",
+ "slot": 1,
+ "field_key": "ai_cs",
+ "hook": "Paid AI & computer science PhDs, salary and deadline for each. First one closes 17 December.",
+ "hashtags": [
+  "#PhDPositions",
+  "#FundedPhD",
+  "#AIPhD",
+  "#ComputerSciencePhD",
+  "#MachineLearning",
+  "#PhDinEurope",
+  "#Guruvarta"
+ ],
+ "positions": [
+  {
+   "flag": "NL",
+   "city": "Delft",
+   "deadline": "2026-12-17",
+   "inst": "Delft University of Technology (MAVLab)",
+   "topic": "Safe learning-based flight control for autonomous drones, tested on real aircraft",
+   "salary": "€3,204–4,051/month gross",
+   "link_short": "academictransfer.com/365705",
+   "link_full": "https://www.academictransfer.com/en/jobs/365705/phd-position-on-safe-experience-based-learning-for-autonomous-drone-flight-control"
+  },
+  {
+   "flag": "UK",
+   "city": "London",
+   "deadline": "2026-12-21",
+   "inst": "UCL Institute of Health Informatics",
+   "topic": "AI scribes and conversational agents that take patient histories in clinical consultations",
+   "salary": "£28,212/yr starting stipend",
+   "link_short": "jobs.ac.uk/job/DTO349",
+   "link_full": "https://www.jobs.ac.uk/job/DTO349/phd-studentship-3-5-year-phd-studentship-in-artificial-intelligence-for-eliciting-patient-histories",
+   "note": "Fees at UK Home rate only"
+  },
+  {
+   "flag": "DK",
+   "city": "Aarhus",
+   "deadline": "2027-01-04",
+   "deadline_note": "23:59 CET",
+   "inst": "Aarhus University (ECE, A3 Lab)",
+   "topic": "Physical AI for robot manipulation: tactile feedback for robot foundation models",
+   "salary": "Salary grades 4–8 · see ad",
+   "link_short": "phd.tech.au.dk",
+   "link_full": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/phd-in-physical-ai-for-adaptive-robot-manipulation"
+  },
+  {
+   "flag": "SE",
+   "city": "Stockholm",
+   "deadline": "2027-01-15",
+   "deadline_note": "midnight CET",
+   "inst": "KTH Royal Institute of Technology",
+   "topic": "Verifiable AI-generated systems: checking AI-written software and hardware for errors",
+   "salary": "KTH PhD salary scale · see ad",
+   "link_short": "kth.se/lediga-jobb/992801",
+   "link_full": "https://www.kth.se/lediga-jobb/992801?l=en"
+  },
+  {
+   "flag": "UK",
+   "city": "Guildford",
+   "deadline": "2027-01-17",
+   "inst": "University of Surrey",
+   "topic": "From AI debate to human-AI consensus: protocols for multi-agent collaboration",
+   "salary": "£21,805 UKRI stipend + Home fees",
+   "link_short": "surrey.ac.uk · studentships",
+   "link_full": "https://www.surrey.ac.uk/fees-and-funding/studentships/ai-debate-human-ai-consensus-communication-protocols-multi-agent-collaboration",
+   "note": "UK Home fee status only"
+  },
+  {
+   "flag": "FR",
+   "city": "Rennes",
+   "deadline": "2027-01-26",
+   "inst": "Inria Rennes (PIRAT team)",
+   "topic": "LLM-based synthetic network traffic to test intrusion detection systems",
+   "salary": "€2,300/month gross",
+   "link_short": "jobs.inria.fr · 2026-10752",
+   "link_full": "https://jobs.inria.fr/public/classic/en/offres/2026-10752"
+  }
+ ],
+ "title1": "the next 4 weeks"
+}

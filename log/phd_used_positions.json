@@ -160,5 +160,113 @@
   "topic": "Decoding plant temperature responses: how splicing and phosphorylation regulate PIF7",
   "deadline": "2027-01-22",
   "link": "https://www.dundee.ac.uk/phds/opportunities/decoding-plant-temperature-responses-molecular-regulation-pif7"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": 1,
+  "field_key": "ai_cs",
+  "inst": "Delft University of Technology (MAVLab)",
+  "topic": "Safe learning-based flight control for autonomous drones, tested on real aircraft",
+  "deadline": "2026-12-17",
+  "link": "https://www.academictransfer.com/en/jobs/365705/phd-position-on-safe-experience-based-learning-for-autonomous-drone-flight-control"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": 1,
+  "field_key": "ai_cs",
+  "inst": "UCL Institute of Health Informatics",
+  "topic": "AI scribes and conversational agents that take patient histories in clinical consultations",
+  "deadline": "2026-12-21",
+  "link": "https://www.jobs.ac.uk/job/DTO349/phd-studentship-3-5-year-phd-studentship-in-artificial-intelligence-for-eliciting-patient-histories"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": 1,
+  "field_key": "ai_cs",
+  "inst": "Aarhus University (ECE, A3 Lab)",
+  "topic": "Physical AI for robot manipulation: tactile feedback for robot foundation models",
+  "deadline": "2027-01-04",
+  "link": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/phd-in-physical-ai-for-adaptive-robot-manipulation"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": 1,
+  "field_key": "ai_cs",
+  "inst": "KTH Royal Institute of Technology",
+  "topic": "Verifiable AI-generated systems: checking AI-written software and hardware for errors",
+  "deadline": "2027-01-15",
+  "link": "https://www.kth.se/lediga-jobb/992801?l=en"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": 1,
+  "field_key": "ai_cs",
+  "inst": "University of Surrey",
+  "topic": "From AI debate to human-AI consensus: protocols for multi-agent collaboration",
+  "deadline": "2027-01-17",
+  "link": "https://www.surrey.ac.uk/fees-and-funding/studentships/ai-debate-human-ai-consensus-communication-protocols-multi-agent-collaboration"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": 1,
+  "field_key": "ai_cs",
+  "inst": "Inria Rennes (PIRAT team)",
+  "topic": "LLM-based synthetic network traffic to test intrusion detection systems",
+  "deadline": "2027-01-26",
+  "link": "https://jobs.inria.fr/public/classic/en/offres/2026-10752"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "Amsterdam UMC (VirION)",
+  "topic": "iPSC lung and liver models and CRISPR: how peroxisomes shape viral infection",
+  "deadline": "2026-12-16",
+  "link": "https://www.academictransfer.com/en/jobs/365631/msca-dn-phd-position-dc10-human-ipsc-models-for-virus-peroxisome-interactions"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "Swedish Univ. of Agricultural Sciences",
+  "topic": "Plant development: how auxin moves during Arabidopsis apical hook formation",
+  "deadline": "2027-01-04",
+  "link": "https://www.slu.se/en/about-slu/work-at-slu/jobs-and-vacancies/doktorand-i-biologi2/"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "MPI for Evolutionary Biology",
+  "topic": "IMPRS: evo-devo of colour patterns in lizards, plus 5 more projects",
+  "deadline": "2027-01-10",
+  "link": "https://www.evolbio.mpg.de/3024391/open-projects"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "University of Surrey (BBSRC One Health)",
+  "topic": "18 PhDs in infection biology: viruses, AMR and fungal pathogens",
+  "deadline": "2027-01-11",
+  "link": "https://www.surrey.ac.uk/fees-and-funding/studentships/bbsrc-wessex-one-health-woh-doctoral-landscape-award-phd-studentships-infection-biosciences"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "Uppsala University",
+  "topic": "Convergent evolution in buzz-pollinated flowers: bumblebee experiments, micro-CT",
+  "deadline": "2027-01-17",
+  "link": "https://uu.varbi.com/en/what:job/jobID:988704"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "IGBMC / IMCBio, Univ. of Strasbourg",
+  "topic": "Disease mechanisms and new therapies for neuromuscular disorders (project 2027-18)",
+  "deadline": "2027-01-24",
+  "link": "https://imcbio-phdprogram.unistra.fr/"
  }
 ]

@@ -1,0 +1,84 @@
+{
+ "date": "2026-12-06",
+ "slot": 2,
+ "field_key": "biology",
+ "hook": "Paid biology PhDs in Europe, from viruses to lizard colours. First one closes 16 December.",
+ "hook_top": "Want a *paid* PhD in biology? Here are 6 open now",
+ "hashtags": [
+  "#PhDPositions",
+  "#FundedPhD",
+  "#BiologyPhD",
+  "#Virology",
+  "#EvolutionaryBiology",
+  "#PhDinEurope",
+  "#Guruvarta"
+ ],
+ "positions": [
+  {
+   "flag": "NL",
+   "city": "Amsterdam",
+   "deadline": "2026-12-16",
+   "inst": "Amsterdam UMC (VirION)",
+   "topic": "iPSC lung and liver models and CRISPR: how peroxisomes shape viral infection",
+   "salary": "€3,217–4,077/month gross",
+   "link_short": "academictransfer.com/365631",
+   "link_full": "https://www.academictransfer.com/en/jobs/365631/msca-dn-phd-position-dc10-human-ipsc-models-for-virus-peroxisome-interactions"
+  },
+  {
+   "flag": "SE",
+   "city": "Umeå",
+   "deadline": "2027-01-04",
+   "inst": "Swedish Univ. of Agricultural Sciences",
+   "topic": "Plant development: how auxin moves during Arabidopsis apical hook formation",
+   "salary": "see official ad",
+   "link_short": "slu.se · doktorand-i-biologi2",
+   "link_full": "https://www.slu.se/en/about-slu/work-at-slu/jobs-and-vacancies/doktorand-i-biologi2/"
+  },
+  {
+   "flag": "DE",
+   "city": "Plön",
+   "deadline": "2027-01-10",
+   "inst": "MPI for Evolutionary Biology",
+   "topic": "IMPRS: evo-devo of colour patterns in lizards, plus 5 more projects",
+   "salary": "see official ad",
+   "link_short": "evolbio.mpg.de/3024391",
+   "link_full": "https://www.evolbio.mpg.de/3024391/open-projects",
+   "note": "apply by email"
+  },
+  {
+   "flag": "UK",
+   "city": "Guildford",
+   "deadline": "2027-01-11",
+   "deadline_note": "12:00 UK time",
+   "inst": "University of Surrey (BBSRC One Health)",
+   "topic": "18 PhDs in infection biology: viruses, AMR and fungal pathogens",
+   "salary": "£21,805/yr UKRI stipend",
+   "link_short": "surrey.ac.uk · studentships",
+   "link_full": "https://www.surrey.ac.uk/fees-and-funding/studentships/bbsrc-wessex-one-health-woh-doctoral-landscape-award-phd-studentships-infection-biosciences",
+   "note": "some places for international candidates"
+  },
+  {
+   "flag": "SE",
+   "city": "Uppsala",
+   "deadline": "2027-01-17",
+   "inst": "Uppsala University",
+   "topic": "Convergent evolution in buzz-pollinated flowers: bumblebee experiments, micro-CT",
+   "salary": "see official ad",
+   "link_short": "uu.varbi.com · jobID 988704",
+   "link_full": "https://uu.varbi.com/en/what:job/jobID:988704"
+  },
+  {
+   "flag": "FR",
+   "city": "Strasbourg",
+   "deadline": "2027-01-24",
+   "deadline_note": "18:00 Paris time",
+   "inst": "IGBMC / IMCBio, Univ. of Strasbourg",
+   "topic": "Disease mechanisms and new therapies for neuromuscular disorders (project 2027-18)",
+   "salary": "see official ad",
+   "link_short": "imcbio-phdprogram.unistra.fr",
+   "link_full": "https://imcbio-phdprogram.unistra.fr/",
+   "note": "register by 17 Jan, 18:00 Paris time"
+  }
+ ],
+ "title1": "the next 5 weeks"
+}
