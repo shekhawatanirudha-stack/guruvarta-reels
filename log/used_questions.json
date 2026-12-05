@@ -82,5 +82,33 @@
     "exam": "NEET 2013",
     "topic": "thalassemia, carrier x carrier, affected child",
     "answer": "25%"
+  },
+  {
+    "date": "2026-12-06",
+    "subject": "physics",
+    "exam": "AIPMT 2001",
+    "topic": "25 W and 100 W 220 V bulbs in series on 440 V, which fuses",
+    "answer": "only the 25 W bulb fuses"
+  },
+  {
+    "date": "2026-12-06",
+    "subject": "chemistry",
+    "exam": "NEET 2019 (5 May)",
+    "topic": "hydrogen spectrum series in visible region",
+    "answer": "Balmer series"
+  },
+  {
+    "date": "2026-12-06",
+    "subject": "maths",
+    "exam": "JEE Advanced 2016",
+    "topic": "plants T1 20%/T2 80%, 7% defective, P(T2 | not defective)",
+    "answer": "78/93"
+  },
+  {
+    "date": "2026-12-06",
+    "subject": "biology",
+    "exam": "NEET 2017",
+    "topic": "alveoli do not collapse after forceful expiration",
+    "answer": "Residual volume"
   }
 ]
