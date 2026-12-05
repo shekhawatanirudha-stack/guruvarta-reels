@@ -30,5 +30,13 @@
   "media_id": "18103072697552919",
   "posted_at": "2026-12-05T05:08+05:30",
   "replaced_media_id": "18074784566602925"
+ },
+ {
+  "slot": 4,
+  "ist": "20:30",
+  "field_key": "literature",
+  "posted": false,
+  "skip": true,
+  "note": "Build P2 (5 Dec): only 5 funded literature/languages PhDs could be confirmed on official pages with deadlines on or after 8 Dec (Lund x2 Varbi 20 Dec, Freiburg Romanisches Seminar 15 Dec, York AHRC DLA language & linguistics 20 Jan 2027, Edinburgh Kathleen Meek scholarship 2 Feb 2027). Other leads were closed, unverifiable (Copenhagen EnGeRom, Wuerzburg FOR 5864, JYU applied language studies: official pages not fetchable) or over the per-country cap. Not padded, per AGENT.md."
  }
 ]
