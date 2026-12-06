@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-07",
+ "slot": 3,
+ "field_key": "chemistry",
+ "hook": "Paid chemistry PhDs, salary and deadline for each: polymers to catalysis. First closes 18 December.",
+ "hashtags": [
+  "#PhDPositions",
+  "#FundedPhD",
+  "#ChemistryPhD",
+  "#PolymerChemistry",
+  "#Catalysis",
+  "#PhDinEurope",
+  "#Guruvarta"
+ ],
+ "positions": [
+  {
+   "flag": "AU",
+   "city": "Sydney",
+   "deadline": "2026-12-18",
+   "deadline_note": "expression of interest",
+   "inst": "Macquarie Univ. + Univ. of St Andrews",
+   "topic": "Catalysis: turning glycerol and other renewable alcohols into recyclable polymers",
+   "salary": "AU$40,900/yr (2027, tax exempt)",
+   "link_short": "mq.edu.au · catalysis-polymer",
+   "link_full": "https://www.mq.edu.au/research/phd-and-research-degrees/how-to-apply/scholarship-opportunities/scholarship-search/catalysis-polymer-chemistry-and-recycling",
+   "note": "joint PhD with St Andrews"
+  },
+  {
+   "flag": "SE",
+   "city": "Stockholm",
+   "deadline": "2026-12-31",
+   "deadline_note": "midnight CET",
+   "inst": "KTH Royal Institute of Technology",
+   "topic": "Biodegradable polymers by radical polymerization for slow-release use in farming",
+   "salary": "approx. SEK 35,423/month",
+   "link_short": "kth.se/lediga-jobb/994070",
+   "link_full": "https://www.kth.se/lediga-jobb/994070?l=en",
+   "note": "MSCA mobility rule applies"
+  },
+  {
+   "flag": "NL",
+   "city": "Leiden",
+   "deadline": "2026-12-31",
+   "inst": "Leiden University (LACDR)",
+   "topic": "Synthetic polymer and peptide chemistry to build antibody-mimicking macromolecules",
+   "salary": "€3,204–4,051/month gross",
+   "link_short": "academictransfer.com/365874",
+   "link_full": "https://www.academictransfer.com/en/jobs/365874/phd-candidate-in-synthetic-polymer-chemistry"
+  },
+  {
+   "flag": "UK",
+   "city": "York",
+   "deadline": "2027-01-04",
+   "deadline_note": "11.59pm GMT",
+   "inst": "University of York (Chemistry)",
+   "topic": "Funded chemistry PhD studentships for 2027/28 in any area of chemistry",
+   "salary": "£21,805 stipend (2026/27) + fees",
+   "link_short": "york.ac.uk · chemistry-studentships",
+   "link_full": "https://www.york.ac.uk/chemistry/study/postgraduate-research/funding/chemistry-studentships/",
+   "note": "some streams open to overseas students"
+  },
+  {
+   "flag": "UK",
+   "city": "Nottingham",
+   "deadline": "2027-01-08",
+   "inst": "Univ. of Nottingham (Resilient Chem CDT)",
+   "topic": "Sustainable chemicals manufacturing: renewable feedstocks, fertilisers, machine-learning discovery",
+   "salary": "£21,805 stipend (27/28) + fees",
+   "link_short": "reschem-nottingham-cdt.ac.uk/apply",
+   "link_full": "https://reschem-nottingham-cdt.ac.uk/apply/",
+   "note": "UK Home students only"
+  },
+  {
+   "flag": "NL",
+   "city": "Eindhoven",
+   "deadline": "2027-01-15",
+   "inst": "Eindhoven Univ. of Technology (TU/e)",
+   "topic": "Synthesis of sustainable PFAS-free polymers for high-performance applications",
+   "salary": "€3,204–4,051/month gross",
+   "link_short": "academictransfer.com/365300",
+   "link_full": "https://www.academictransfer.com/en/jobs/365300/phd-in-synthesis-of-sustainable-pfas-free-polymers-for-high-performance-applications"
+  }
+ ],
+ "title1": "the next 4 weeks"
+}

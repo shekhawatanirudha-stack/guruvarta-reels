@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-07",
+ "slot": 4,
+ "field_key": "physics",
+ "hook": "Paid physics PhDs in Europe, from attosecond lasers to gravitational waves. First closes 11 December.",
+ "hook_top": "Want a *paid* PhD in physics? Here are 6 open now",
+ "hashtags": [
+  "#PhDPositions",
+  "#FundedPhD",
+  "#PhysicsPhD",
+  "#QuantumPhysics",
+  "#Astrophysics",
+  "#PhDinEurope",
+  "#Guruvarta"
+ ],
+ "positions": [
+  {
+   "flag": "SE",
+   "city": "Lund",
+   "deadline": "2026-12-11",
+   "inst": "Lund University (Physics)",
+   "topic": "Attosecond physics: entangled states in photoionization with XUV pulses (MSCA network QU-ATTO)",
+   "salary": "see official ad",
+   "link_short": "lu.varbi.com · jobID 987970",
+   "link_full": "https://lu.varbi.com/en/what:job/jobID:987970/type:job/where:4/apply:1",
+   "note": "MSCA: no work in Sweden in last 5 years"
+  },
+  {
+   "flag": "DE",
+   "city": "Potsdam",
+   "deadline": "2027-01-04",
+   "deadline_note": "23:59 UTC+1",
+   "inst": "MPI for Gravitational Physics (AEI)",
+   "topic": "Gravitational waves: numerical relativity, data analysis and multi-messenger astrophysics",
+   "salary": "see official ad",
+   "link_short": "aei.mpg.de/1523929",
+   "link_full": "https://www.aei.mpg.de/1523929/phd-positions-in-gravity-at-the-extreme-2027",
+   "note": "reference letters due 11 Jan"
+  },
+  {
+   "flag": "SE",
+   "city": "Stockholm",
+   "deadline": "2027-01-07",
+   "deadline_note": "midnight CET",
+   "inst": "KTH Royal Institute of Technology",
+   "topic": "Space physics: Ganymede's aurora and atmosphere from Juno data and Hubble observations",
+   "salary": "KTH PhD salary scale · see ad",
+   "link_short": "kth.varbi.com · jobID 991840",
+   "link_full": "https://kth.varbi.com/en/what:job/jobID:991840/"
+  },
+  {
+   "flag": "FI",
+   "city": "Espoo",
+   "deadline": "2027-01-10",
+   "deadline_note": "23:59 Finnish time",
+   "inst": "Aalto University",
+   "topic": "Theory of interacting phases in 2D quantum materials (moiré graphene)",
+   "salary": "approx. €3,142/month gross",
+   "link_short": "aalto.fi · open-positions",
+   "link_full": "https://www.aalto.fi/en/open-positions/doctoral-researcher-in-theoretical-quantum-materials-0"
+  },
+  {
+   "flag": "UK",
+   "city": "Glasgow",
+   "deadline": "2027-01-31",
+   "inst": "Univ. of Strathclyde (Quantum Tech CDT)",
+   "topic": "Quantum sensing, computing, simulation and communications",
+   "salary": "£30,000/yr tax-free (Home)",
+   "link_short": "jobs.ac.uk/job/DTO967",
+   "link_full": "https://www.jobs.ac.uk/job/DTO967/",
+   "note": "international: fee waiver + stipend"
+  },
+  {
+   "flag": "NL",
+   "city": "Amsterdam",
+   "deadline": "2027-01-31",
+   "inst": "Vrije Universiteit Amsterdam",
+   "topic": "Single-molecule biophysics with microfluidics, automation and ML",
+   "salary": "€3,204–4,051/month gross",
+   "link_short": "academictransfer.com/366149",
+   "link_full": "https://www.academictransfer.com/en/jobs/366149/phd-position-in-high-throughput-single-molecule-biophysics/"
+  }
+ ],
+ "title1": "the next 5 weeks"
+}
