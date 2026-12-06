@@ -1,53 +1,61 @@
 [
-  {
-    "slot": 1,
-    "ist": "09:00",
-    "subject": "physics",
-    "exam": "AIPMT (NEET) 2001",
-    "video": "videos/2026-12-06-1-physics.mp4",
-    "caption": "25 W and 100 W bulbs in series on 440 V. Which one blows?\n\nAIPMT (NEET) 2001 PYQ #13 of 100. Answer in the video.\nFollow for #14 next.\n\n#NEET #currentelectricity #PYQ #Guruvarta",
-    "collaborators": [
-      "guruvarta"
-    ],
-    "first_comment": "Which bulb did you pick before the pen got there: the 25 W, the 100 W, both or neither?",
-    "hook": "which one breaks (stakes, short card t_end=1.0)",
-    "caption_style": "short",
-    "posted": false
-  },
-  {
-    "slot": 2,
-    "ist": "10:45",
-    "subject": "chemistry",
-    "exam": "NEET 2019 (5 May)",
-    "video": "videos/2026-12-06-2-chemistry.mp4",
-    "caption": "Hydrogen glows. Which series of lines can your eyes see?\n\nNEET 2019 PYQ #14 of 100. Answer in the video.\nFollow for #15 next.\n\n#NEET #atomicstructure #PYQ #Guruvarta",
-    "first_comment": "Lyman, Balmer, Paschen or Brackett? Comment your pick before the pen writes it.",
-    "hook": "which one (visible), default card 2.3 s",
-    "caption_style": "short",
-    "posted": false
-  },
-  {
-    "slot": 3,
-    "ist": "12:30",
-    "subject": "maths",
-    "exam": "JEE Advanced 2016",
-    "video": "videos/2026-12-06-3-maths.mp4",
-    "caption": "This computer works fine. Plant T1 or plant T2: which one made it?\n\nJEE Advanced 2016 PYQ #15 of 100.\nImagine 1000 computers, remove the defective ones, then count: 780 out of 930.\n\nComment your answer before the pen does!\nFollow @guruvarta_classes for one PYQ a day: JEE, NEET and NEST.\n\n#jeeadvanced #jee2027 #jeemaths #probability #bayestheorem #conditionalprobability #maths #pyq #iitjee #guruvarta",
-    "first_comment": "36/73, 47/79, 78/93 or 75/83: which one did you pick?",
-    "hook": "which one (stakes, short card t_end=1.0)",
-    "caption_style": "long",
-    "posted": false
-  },
-  {
-    "slot": 4,
-    "ist": "14:15",
-    "subject": "biology",
-    "exam": "NEET 2017",
-    "video": "videos/2026-12-06-4-biology.mp4",
-    "caption": "Breathe out as hard as you can. Are your lungs empty now?\n\nNEET 2017 PYQ #16 of 100.\nTV, IRV, ERV and RV: only one of them can never be breathed out.\n\nComment your answer before the pen does!\nFollow @guruvarta_classes for one PYQ a day: JEE, NEET and NEST.\n\n#neet #neetbiology #breathingandexchangeofgases #humanphysiology #lungvolumes #biology #pyq #neet2027 #ncertbiology #guruvarta",
-    "first_comment": "IRV, TV, ERV or RV: which one keeps your alveoli open? A, B, C or D?",
-    "hook": "yes/no stakes (lungs empty?), default card 2.3 s",
-    "caption_style": "long",
-    "posted": false
-  }
+ {
+  "slot": 1,
+  "ist": "09:00",
+  "subject": "physics",
+  "exam": "AIPMT (NEET) 2001",
+  "video": "videos/2026-12-06-1-physics.mp4",
+  "caption": "25 W and 100 W bulbs in series on 440 V. Which one blows?\n\nAIPMT (NEET) 2001 PYQ #13 of 100. Answer in the video.\nFollow for #14 next.\n\n#NEET #currentelectricity #PYQ #Guruvarta",
+  "collaborators": [
+   "guruvarta"
+  ],
+  "first_comment": "Which bulb did you pick before the pen got there: the 25 W, the 100 W, both or neither?",
+  "hook": "which one breaks (stakes, short card t_end=1.0)",
+  "caption_style": "short",
+  "posted": false,
+  "skip": true,
+  "note": "Not posted (usage limit); moved to 2026-12-07."
+ },
+ {
+  "slot": 2,
+  "ist": "10:45",
+  "subject": "chemistry",
+  "exam": "NEET 2019 (5 May)",
+  "video": "videos/2026-12-06-2-chemistry.mp4",
+  "caption": "Hydrogen glows. Which series of lines can your eyes see?\n\nNEET 2019 PYQ #14 of 100. Answer in the video.\nFollow for #15 next.\n\n#NEET #atomicstructure #PYQ #Guruvarta",
+  "first_comment": "Lyman, Balmer, Paschen or Brackett? Comment your pick before the pen writes it.",
+  "hook": "which one (visible), default card 2.3 s",
+  "caption_style": "short",
+  "posted": false,
+  "skip": true,
+  "note": "Not posted (usage limit); moved to 2026-12-07."
+ },
+ {
+  "slot": 3,
+  "ist": "12:30",
+  "subject": "maths",
+  "exam": "JEE Advanced 2016",
+  "video": "videos/2026-12-06-3-maths.mp4",
+  "caption": "This computer works fine. Plant T1 or plant T2: which one made it?\n\nJEE Advanced 2016 PYQ #15 of 100.\nImagine 1000 computers, remove the defective ones, then count: 780 out of 930.\n\nComment your answer before the pen does!\nFollow @guruvarta_classes for one PYQ a day: JEE, NEET and NEST.\n\n#jeeadvanced #jee2027 #jeemaths #probability #bayestheorem #conditionalprobability #maths #pyq #iitjee #guruvarta",
+  "first_comment": "36/73, 47/79, 78/93 or 75/83: which one did you pick?",
+  "hook": "which one (stakes, short card t_end=1.0)",
+  "caption_style": "long",
+  "posted": false,
+  "skip": true,
+  "note": "Not posted (usage limit); moved to 2026-12-07."
+ },
+ {
+  "slot": 4,
+  "ist": "14:15",
+  "subject": "biology",
+  "exam": "NEET 2017",
+  "video": "videos/2026-12-06-4-biology.mp4",
+  "caption": "Breathe out as hard as you can. Are your lungs empty now?\n\nNEET 2017 PYQ #16 of 100.\nTV, IRV, ERV and RV: only one of them can never be breathed out.\n\nComment your answer before the pen does!\nFollow @guruvarta_classes for one PYQ a day: JEE, NEET and NEST.\n\n#neet #neetbiology #breathingandexchangeofgases #humanphysiology #lungvolumes #biology #pyq #neet2027 #ncertbiology #guruvarta",
+  "first_comment": "IRV, TV, ERV or RV: which one keeps your alveoli open? A, B, C or D?",
+  "hook": "yes/no stakes (lungs empty?), default card 2.3 s",
+  "caption_style": "long",
+  "posted": false,
+  "skip": true,
+  "note": "Not posted (usage limit); moved to 2026-12-07."
+ }
 ]

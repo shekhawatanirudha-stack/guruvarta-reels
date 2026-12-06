@@ -9,7 +9,9 @@
   "collaborators": [
    "guruvarta"
   ],
-  "posted": false
+  "posted": false,
+  "skip": true,
+  "note": "Not posted (usage limit); moved to 2026-12-07."
  },
  {
   "slot": 2,
@@ -21,6 +23,8 @@
   "collaborators": [
    "guruvarta"
   ],
-  "posted": false
+  "posted": false,
+  "skip": true,
+  "note": "Not posted (usage limit); moved to 2026-12-07."
  }
 ]
