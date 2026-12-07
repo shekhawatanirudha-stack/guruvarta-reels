@@ -3,7 +3,8 @@
 
 Usage: python3 phd/engine/build.py phd/posts/<date>-<slot>/post.json
 Writes: docs/phd/videos/<date>-<slot>-<field_key>.mp4, <post dir>/caption.txt, <post dir>/slides/*.png,
-        <post dir>/check_*.png (zone-check frames). Prints a JSON summary. Exits non-zero on any problem.
+        <post dir>/check_*.png (zone-check frames),
+        docs/phd/carousels/<date>-<slot>-<field_key>/1-5.jpg (4:5 slides for carousel posts). Prints a JSON summary. Exits non-zero on any problem.
 """
 import sys, os, json, html, datetime, subprocess, asyncio, shutil
 sys.path.insert(0, os.path.dirname(__file__))
@@ -233,7 +234,7 @@ def encode(outdir, out_mp4, check_prefix):
     FPS, W, Hh, X, Y, SW, SH = 30, 1080, 1920, 60, 440, 880, 1100
     bg = np.array(Image.open(os.path.join(outdir, "bg.png")).convert("RGB"))
     sl = [np.array(Image.open(os.path.join(outdir, f"slide{i}.png")).convert("RGB").resize((SW, SH), Image.LANCZOS)) for i in range(1, 6)]
-    holds, TR, RISE = [3.5, 5.5, 5.5, 5.5, 4.5], 0.6, 0.55
+    holds, TR, RISE = [2.0, 6.0, 6.0, 5.5, 5.0], 0.6, 0.55  # 7 Dec: slide 1 cut to 2 s so the positions appear before the 3 s skip point (88-96% skipped in 3 s)
     segs, t = [], 0
     for i, h in enumerate(holds):
         segs.append(("hold", i, t, t + h)); t += h
@@ -260,7 +261,7 @@ def encode(outdir, out_mp4, check_prefix):
                           "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", "-movflags", "+faststart", out_mp4], stdin=subprocess.PIPE)
     for n in range(N):
         fr = frame(n / FPS); p.stdin.write(fr.tobytes())
-        if n in (int(2 * FPS), int(10 * FPS)):
+        if n in (int(1 * FPS), int(10 * FPS)):
             img = Image.fromarray(fr)
             from PIL import ImageDraw
             ov = Image.new("RGBA", img.size, (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
@@ -334,10 +335,16 @@ def main():
     N, dur = encode(sdir, out, os.path.join(pdir, "check"))
     add_audio(out, dur)
     cap = caption(post); open(os.path.join(pdir, "caption.txt"), "w").write(cap)
+    # 4:5 JPEGs of the 5 slides for carousel posts (create_carousel_post accepts collaborators; reels via the API do not)
+    from PIL import Image
+    cdir = os.path.join(ROOT, "docs", "phd", "carousels", name[:-4]); os.makedirs(cdir, exist_ok=True)
+    for i in range(1, 6):
+        Image.open(os.path.join(sdir, f"slide{i}.png")).convert("RGB").save(os.path.join(cdir, f"{i}.jpg"), "JPEG", quality=90)
     for fn in os.listdir(sdir):
         if fn.endswith(".html"): os.remove(os.path.join(sdir, fn))
     print(json.dumps({"ok": True, "video": f"phd/videos/{name}", "frames": N, "seconds": round(dur, 2), "caption_chars": len(cap),
-                      "checks": [f"check_2s.png", "check_10s.png"]}))
+                      "carousel": [f"phd/carousels/{name[:-4]}/{i}.jpg" for i in range(1, 6)],
+                      "checks": ["check_1s.png", "check_10s.png"]}))
 
 
 if __name__ == "__main__":

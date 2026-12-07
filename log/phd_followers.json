@@ -8,5 +8,16 @@
   "target_date": "2026-12-25",
   "days_left": 20,
   "needed_per_day": 142
+ },
+ {
+  "date": "2026-12-07",
+  "followers": 7155,
+  "gain_since_last_log": -8,
+  "days_since_last_log": 2,
+  "note": "Windsor followers_count at 23:15 IST (cached). Instagram 'new followers (1 day)', gross: 5 Dec 2, 6 Dec 0. Net -8 over 6-7 Dec, so unfollows exceed follows. 6 Dec: no reels posted (usage limit); 7 Dec: 4 reels.",
+  "target": 10000,
+  "target_date": "2026-12-25",
+  "days_left": 18,
+  "needed_per_day": 159
  }
 ]

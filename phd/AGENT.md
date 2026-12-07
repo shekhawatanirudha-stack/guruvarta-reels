@@ -51,7 +51,7 @@ First read `phd/insights/latest.md` and apply its "Do next" list. For each slot:
 4. Write `phd/posts/<date>-<slot>/post.json` (schema below), then run
    `phd/engine/setup.sh` (once per run) and `python3 phd/engine/build.py phd/posts/<date>-<slot>/post.json`.
    On an error, fix the data (shorter topic or name, sort order, missing field) and rerun. Open
-   `slides/slide2.png`, `slides/slide3.png` and `check_2s.png` once and fix anything wrong (wrong flag,
+   `slides/slide2.png`, `slides/slide3.png` and `check_1s.png` once and fix anything wrong (wrong flag,
    text cut off, nonsense). Do not change the engine unless it is broken.
 5. If you cannot find 6 positions that pass every rule, do NOT pad with weaker ones: add the queue entry with
    `"skip": true` and a note saying why.
@@ -97,7 +97,7 @@ comments, and emails the owner. **Builds read `phd/insights/latest.md` first and
 (hooks, first comments, which fields or subfields to favour, trial or collab flags, skipping weak slots).
 ## GOAL: 10,000 followers on guruvarta_phd by 25 December 2026
 
-Everything serves this target. The gain still needed per day is in `log/phd_followers.json` (142/day on 5 Dec). The reviewer owns the strategy and may change
+Everything serves this target. The gain still needed per day is in `log/phd_followers.json` (142/day on 5 Dec, 159/day on 7 Dec). The reviewer owns the strategy and may change
 anything under `phd/` to hit it: the plan, captions, hooks, fields, slot use, and the video itself (engine
 `phd/engine/`: hook slide, timing, layout, colours, length), as long as the design stays recognisably
 Guruvarta and every fact stays verified. After any engine change, render one test still and check it before
@@ -110,7 +110,13 @@ the app); first comments that invite answers; replying to every genuine comment;
 slots. Never invent statistics or positions.
 
 Queue entry fields the posting run honours: `video`, `caption`, `posted`, `skip`, `trial` (post as a Trial
-Reel, graduation SS_PERFORMANCE), `collaborators` (list of usernames), `first_comment`.
+Reel, graduation SS_PERFORMANCE), `collaborators` (list of usernames), `first_comment`, `format`, `images`.
+
+**Collabs only work on carousels.** Windsor `create_video_post` (reels) has no `collaborators` parameter;
+`create_carousel_post` does. `build.py` also writes the 5 slides as 4:5 JPEGs to
+`docs/phd/carousels/<date>-<slot>-<field_key>/1.jpg`..`5.jpg` (listed as `"carousel"` in its JSON output).
+A queue entry with `"format": "carousel"` carries `"images": ["phd/carousels/<name>/1.jpg", ... "5.jpg"]`
+and usually `"collaborators": ["guruvarta"]`; keep `video` too as the fallback.
 
 ## Posting runs
 
@@ -123,3 +129,7 @@ push, and wait until the Pages URL answers (up to 5 minutes) before posting.
 Action `create_video_post` with `video_url` (Pages URL), `caption`, `share_to_feed: true`,
 `is_ai_generated: true`, plus `trial_params: {"graduation_strategy": "SS_PERFORMANCE"}` when the entry has `"trial": true` and `collaborators` when it has them; then the first comment with `create_comment`. Mark the entry `"posted": true`
 with the media id and time, commit and push.
+If the entry has `"format": "carousel"`: use action `create_carousel_post` instead, with `image_urls` = the Pages
+URLs of `images` in order (`https://shekhawatanirudha-stack.github.io/guruvarta-reels/<image>`; check the first
+one answers before posting), `caption`, `collaborators` if set, `is_ai_generated: true` (no audio, no trial).
+If the carousel call fails, post the `video` as a normal reel instead and note it in the entry.
