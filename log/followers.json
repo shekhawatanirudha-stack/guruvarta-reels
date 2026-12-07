@@ -11,5 +11,14 @@
   "days_left_to_25_dec": 20,
   "needed_per_day": 499.8,
   "note": "first measured count (Windsor followers_count); 4 Dec value was approximate"
+ },
+ {
+  "date": "2026-12-07",
+  "followers": 7,
+  "gain": 3,
+  "gain_note": "+3 over 2 days since 5 Dec (no reviewer run on 6 Dec)",
+  "days_left_to_25_dec": 18,
+  "needed_per_day": 555.2,
+  "note": "Windsor followers_count, cache, read 22:50 IST"
  }
 ]

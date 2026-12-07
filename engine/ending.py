@@ -61,6 +61,7 @@ def frame(t):
                                        alpha=.92 * vis, zorder=5))
         ax.text(540, 124, TAPE_TXT, fontproperties=FP["C"], fontsize=44 * PX, color=BLACK, alpha=vis,
                 ha="center", va="center", rotation=-2, zorder=6)
+    if not flipped: hook_banner(t)
     spiral()
     if FLIP <= t < FLIP + .9:
         u = ease((t - FLIP) / .8); x = W * (1 - u)

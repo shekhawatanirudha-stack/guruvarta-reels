@@ -18,6 +18,8 @@ Levers (use them, measure them, keep what works, drop what does not):
 2. **Collab posts with @guruvarta** (the owner's 7k-follower account): set `"collaborators": ["guruvarta"]`
    on the strongest 2-3 reels a day; the reel then shows to both audiences. The owner must accept each invite
    in the Instagram app, so list them in the nightly email.
+   NOTE (7 Dec): Windsor create_video_post no longer accepts collaborators; only create_image_post and
+   create_carousel_post do. Do not set collaborators on reels until this changes.
 3. **Trial reels** (shown only to non-followers, auto-shared to followers if they perform): set
    `"trial": true` on 2 of the 8 reels a day to reach new people; the reviewer adjusts the share.
 4. **First comment**: every post gets a first comment from the account that invites answers
@@ -59,6 +61,8 @@ Maths: JEE Main, JEE Advanced, NEST. Biology: NEET, NEST.
 
 - Read `insights/latest.md` first. It is written daily by the reviewer from real Instagram numbers.
   Apply its "Do next" list to every reel you build; it overrides the defaults below when they conflict.
+- The engine draws the last hook_card line as a big banner in the empty notebook area for the first ~3 s
+  (`hook_banner` in engine/hook.py); keep that line short (under 22 characters). `BIG_HOOK = False` turns it off.
 - Hook in the first 2 seconds: the panel must open with a large, bold hook line drawn from the question
   itself (a surprising number, a "which one breaks?" choice, a common trap), readable without sound,
   before the notebook starts writing. Never use fake claims ("99% fail") or invented statistics.
