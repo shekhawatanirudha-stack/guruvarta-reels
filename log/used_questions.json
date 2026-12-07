@@ -110,5 +110,33 @@
     "exam": "NEET 2017",
     "topic": "alveoli do not collapse after forceful expiration",
     "answer": "Residual volume"
+  },
+  {
+    "date": "2026-12-08",
+    "subject": "physics",
+    "exam": "JEE Advanced 2017 Paper 2",
+    "topic": "rocket fired away from Sun, escape Sun-Earth system, Ms=3e5 Me, r=2.5e4 Re",
+    "answer": "B: 42 km/s"
+  },
+  {
+    "date": "2026-12-08",
+    "subject": "chemistry",
+    "exam": "JEE Advanced 2013 Paper 1",
+    "topic": "compound that does not liberate CO2 with aqueous NaHCO3",
+    "answer": "D: carbolic acid (phenol)"
+  },
+  {
+    "date": "2026-12-08",
+    "subject": "maths",
+    "exam": "JEE Main 2018, 8 April (offline)",
+    "topic": "bag 4 red 6 black, drawn ball returned with 2 more of same colour, P(second red)",
+    "answer": "2/5"
+  },
+  {
+    "date": "2026-12-08",
+    "subject": "biology",
+    "exam": "NEET 2020",
+    "topic": "headless cockroach lives for days: nervous system ventral, small part in head",
+    "answer": "small part in head, rest along ventral side"
   }
 ]
