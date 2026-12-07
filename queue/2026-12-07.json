@@ -64,8 +64,11 @@
   "first_comment": "IRV, TV, ERV or RV: which one keeps your alveoli open? A, B, C or D?",
   "hook": "yes/no stakes (lungs empty?), default card 2.3 s",
   "caption_style": "long",
-  "posted": false,
+  "posted": true,
   "moved_from": "2026-12-06",
-  "note": "Built for 6 Dec; not posted because every run on 6 Dec hit the usage limit. Moved to 7 Dec."
+  "note": "Built for 6 Dec; not posted because every run on 6 Dec hit the usage limit. Moved to 7 Dec.",
+  "media_id": "18203976742384727",
+  "posted_at": "2026-12-07T14:11:30+05:30",
+  "first_comment_id": "18139877786497762"
  }
 ]
