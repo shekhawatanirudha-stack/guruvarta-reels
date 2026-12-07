@@ -1,0 +1,84 @@
+{
+ "date": "2026-12-08",
+ "slot": 4,
+ "field_key": "maths",
+ "hook": "Paid maths PhDs in Europe, from number theory to water waves. First closes 7 January.",
+ "title1": "the next 5 weeks",
+ "hashtags": [
+  "#PhDPositions",
+  "#FundedPhD",
+  "#MathematicsPhD",
+  "#AppliedMathematics",
+  "#PureMath",
+  "#PhDinEurope",
+  "#Guruvarta"
+ ],
+ "positions": [
+  {
+   "flag": "SE",
+   "city": "Stockholm",
+   "deadline": "2027-01-07",
+   "deadline_note": "midnight CET",
+   "inst": "KTH Royal Inst. of Technology (Maths)",
+   "topic": "Numerical analysis: cut finite elements for stochastic PDEs in moving domains",
+   "salary": "KTH PhD salary agreement · see ad",
+   "link_short": "kth.se/lediga-jobb/992167",
+   "link_full": "https://www.kth.se/lediga-jobb/992167?l=en"
+  },
+  {
+   "flag": "AT",
+   "city": "Klosterneuburg",
+   "deadline": "2027-01-08",
+   "deadline_note": "15:00 CET",
+   "inst": "ISTA Graduate School (Mathematics)",
+   "topic": "Fully funded PhD near Vienna: Mathematics track with lab rotations",
+   "salary": "see official ad",
+   "link_short": "phd.ista.ac.at",
+   "link_full": "https://phd.ista.ac.at/phd-application-admission/",
+   "note": "multi-field programme: pick Mathematics"
+  },
+  {
+   "flag": "UK",
+   "city": "Birmingham",
+   "deadline": "2027-01-10",
+   "inst": "University of Birmingham (Mathematics)",
+   "topic": "Applied maths for formulated products: modelling and continuum mechanics",
+   "salary": "annual stipend of £21,805",
+   "link_short": "jobs.ac.uk/job/DTM191",
+   "link_full": "https://www.jobs.ac.uk/job/DTM191/",
+   "note": "UK/Home fee status"
+  },
+  {
+   "flag": "NL",
+   "city": "Utrecht",
+   "deadline": "2027-01-11",
+   "inst": "Utrecht University (Math. Institute)",
+   "topic": "Number theory (ERC): ranks of elliptic curves and class groups",
+   "salary": "€3,204–4,051/month gross",
+   "link_short": "academictransfer.com/366096",
+   "link_full": "https://www.academictransfer.com/nl/jobs/366096/phd-position-in-number-theory"
+  },
+  {
+   "flag": "NL",
+   "city": "Delft",
+   "deadline": "2027-01-15",
+   "inst": "TU Delft (Applied Mathematics, DIAM)",
+   "topic": "Analysis of PDEs: water waves, dispersive equations, wave breaking",
+   "salary": "€3,204–4,051/month gross",
+   "link_short": "academictransfer.com/365923",
+   "link_full": "https://www.academictransfer.com/nl/jobs/365923/phd-position-analysis-of-partial-differential-equations"
+  },
+  {
+   "flag": "UK",
+   "city": "Lancaster",
+   "deadline": "2027-01-31",
+   "deadline_note": "17:00 GMT",
+   "inst": "Lancaster University (MARS CDT)",
+   "topic": "4-year PhD in mathematics for AI in real-world systems",
+   "salary": "approx. £25,459 stipend (2027)",
+   "link_short": "lancaster.ac.uk · apply to MARS",
+   "link_full": "https://www.lancaster.ac.uk/mathematics-for-ai-in-real-world-systems/postgraduate/apply-to-mars/index.php",
+   "note": "UK fee status only"
+  }
+ ]
+}

@@ -484,5 +484,59 @@
   "topic": "Plant demography: how ageing and environment shape plant populations",
   "deadline": "2027-01-18",
   "link": "https://uu.varbi.com/en/what:job/jobID:985215/"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": 4,
+  "field_key": "maths",
+  "inst": "KTH Royal Inst. of Technology (Maths)",
+  "topic": "Numerical analysis: cut finite elements for stochastic PDEs in moving domains",
+  "deadline": "2027-01-07",
+  "link": "https://www.kth.se/lediga-jobb/992167?l=en"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": 4,
+  "field_key": "maths",
+  "inst": "ISTA Graduate School (Mathematics)",
+  "topic": "Fully funded PhD near Vienna: Mathematics track with lab rotations",
+  "deadline": "2027-01-08",
+  "link": "https://phd.ista.ac.at/phd-application-admission/"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": 4,
+  "field_key": "maths",
+  "inst": "University of Birmingham (Mathematics)",
+  "topic": "Applied maths for formulated products: modelling and continuum mechanics",
+  "deadline": "2027-01-10",
+  "link": "https://www.jobs.ac.uk/job/DTM191/"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": 4,
+  "field_key": "maths",
+  "inst": "Utrecht University (Math. Institute)",
+  "topic": "Number theory (ERC): ranks of elliptic curves and class groups",
+  "deadline": "2027-01-11",
+  "link": "https://www.academictransfer.com/nl/jobs/366096/phd-position-in-number-theory"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": 4,
+  "field_key": "maths",
+  "inst": "TU Delft (Applied Mathematics, DIAM)",
+  "topic": "Analysis of PDEs: water waves, dispersive equations, wave breaking",
+  "deadline": "2027-01-15",
+  "link": "https://www.academictransfer.com/nl/jobs/365923/phd-position-analysis-of-partial-differential-equations"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": 4,
+  "field_key": "maths",
+  "inst": "Lancaster University (MARS CDT)",
+  "topic": "4-year PhD in mathematics for AI in real-world systems",
+  "deadline": "2027-01-31",
+  "link": "https://www.lancaster.ac.uk/mathematics-for-ai-in-real-world-systems/postgraduate/apply-to-mars/index.php"
  }
 ]
