@@ -46,5 +46,53 @@
   "hook": "physical stakes choice (dead or alive?), BIG_HOOK off, default card 2.3 s",
   "caption_style": "short",
   "posted": false
+ },
+ {
+  "slot": 5,
+  "ist": "16:00",
+  "subject": "physics",
+  "exam": "NEET 2019 (5 May)",
+  "video": "videos/2026-12-08-5-physics.mp4",
+  "caption": "You weigh 200 N here. Dig half way to Earth's centre. Heavier or lighter?\n\nNEET 2019 PYQ #21 of 100. Answer in the video.\nFollow for #22 next.\n\n#NEET #gravitation #PYQ #Guruvarta",
+  "first_comment": "250 N, 100 N, 150 N or 200 N: what does the scale read half way down? Comment before the pen does.",
+  "hook": "you/your world surprise (your weight inside the Earth), BIG_HOOK on, default card 2.3 s",
+  "caption_style": "short",
+  "posted": false
+ },
+ {
+  "slot": 6,
+  "ist": "17:45",
+  "subject": "chemistry",
+  "exam": "NEET 2020 (13 September)",
+  "video": "videos/2026-12-08-6-chemistry.mp4",
+  "caption": "1 g of silver in one hand, 1 g of lithium in the other. Which has more atoms?\n\nNEET 2020 PYQ #22 of 100. Answer in the video.\nFollow for #23 next.\n\n#NEET #moleconcept #PYQ #Guruvarta",
+  "first_comment": "1 g of Mg, O2, Li or Ag: which one has the most atoms? Comment 1, 2, 3 or 4.",
+  "hook": "you/your hands surprise (1 g silver vs 1 g lithium), BIG_HOOK off, default card 2.3 s",
+  "caption_style": "short",
+  "posted": false
+ },
+ {
+  "slot": 7,
+  "ist": "19:30",
+  "subject": "maths",
+  "exam": "JEE Advanced 2013 Paper 1",
+  "video": "videos/2026-12-08-7-maths.mp4",
+  "caption": "4 students, 1 problem, two of them weak at it. Will it get solved?\n\nJEE Advanced 2013 PYQ #23 of 100. Answer in the video.\nFollow for #24 next.\n\n#JEEAdvanced #probability #PYQ #Guruvarta",
+  "first_comment": "235/256, 21/256, 3/256 or 253/256: which did you pick? A, B, C or D?",
+  "hook": "physical stakes choice (will it get solved?), BIG_HOOK on, default card 2.3 s",
+  "caption_style": "short",
+  "posted": false
+ },
+ {
+  "slot": 8,
+  "ist": "21:15",
+  "subject": "biology",
+  "exam": "NEST 2026",
+  "video": "videos/2026-12-08-8-biology.mp4",
+  "caption": "Double a cell's width. Same food, same air. 2x, 4x or 8x the oxygen?\n\nNEST 2026 PYQ #24 of 100. Answer in the video.\nFollow for #25 next.\n\n#NEST #cellbiology #PYQ #Guruvarta",
+  "first_comment": "8:1, 1:2, 2:1 or 4:1: how much more oxygen does the big cell use? A, B, C or D?",
+  "hook": "physical stakes choice (2x, 4x or 8x?), BIG_HOOK off, default card 2.3 s",
+  "caption_style": "short",
+  "posted": false
  }
 ]

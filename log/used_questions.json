@@ -1,142 +1,170 @@
 [
-  {
-    "date": "2026-12-04",
-    "subject": "physics",
-    "exam": "JEE Main 2022, 26 July Shift 1",
-    "topic": "monkey on rope, max tension 350 N",
-    "answer": "C: rope breaks while climbing up"
-  },
-  {
-    "date": "2026-12-04",
-    "subject": "physics",
-    "exam": "HC Verma Ch 5 (textbook)",
-    "topic": "15 kg monkey climbing rope, 1 m/s^2",
-    "answer": "165 N, sqrt(10) s"
-  },
-  {
-    "date": "2026-12-04",
-    "subject": "chemistry",
-    "exam": "JEE Advanced 2019 Paper 2",
-    "topic": "cyclic ether isomers of C4H8O",
-    "answer": "10"
-  },
-  {
-    "date": "2026-12-04",
-    "subject": "biology",
-    "exam": "NEET UG Re-Exam 2026, 21 June",
-    "topic": "blood group O from IAi x IBi",
-    "answer": "25%"
-  },
-  {
-    "date": "2026-12-04",
-    "subject": "maths",
-    "exam": "JEE Main 2019, 11 Jan Shift 1",
-    "topic": "area between x^2=4y and x=4y-2",
-    "answer": "9/8"
-  },
-  {
-    "date": "2026-12-05",
-    "subject": "physics",
-    "exam": "NEET 2020",
-    "topic": "ball thrown down 20 m/s from tower, hits ground 80 m/s",
-    "answer": "300 m"
-  },
-  {
-    "date": "2026-12-05",
-    "subject": "chemistry",
-    "exam": "NEET 2020",
-    "topic": "Faradays to deposit 20 g Ca from molten CaCl2",
-    "answer": "1 F"
-  },
-  {
-    "date": "2026-12-05",
-    "subject": "maths",
-    "exam": "JEE Main 2019, 12 April Shift 1",
-    "topic": "equilateral triangle from 3 vertices of a regular hexagon",
-    "answer": "1/10"
-  },
-  {
-    "date": "2026-12-05",
-    "subject": "biology",
-    "exam": "NEET (year unconfirmed)",
-    "topic": "length of human diploid DNA, 6.6e9 bp x 0.34 nm",
-    "answer": "2.2 m"
-  },
-  {
-    "date": "2026-12-05",
-    "subject": "chemistry",
-    "exam": "JEE Main 2019, 10 Jan Shift 2",
-    "topic": "sugar for 2 L of 0.1 M solution",
-    "answer": "68.4 g"
-  },
-  {
-    "date": "2026-12-05",
-    "subject": "maths",
-    "exam": "JEE Main 2019, 12 April Shift 1",
-    "topic": "choose 10 of 31 objects, 10 identical 21 distinct",
-    "answer": "2^20"
-  },
-  {
-    "date": "2026-12-05",
-    "subject": "biology",
-    "exam": "NEET 2013",
-    "topic": "thalassemia, carrier x carrier, affected child",
-    "answer": "25%"
-  },
-  {
-    "date": "2026-12-06",
-    "subject": "physics",
-    "exam": "AIPMT 2001",
-    "topic": "25 W and 100 W 220 V bulbs in series on 440 V, which fuses",
-    "answer": "only the 25 W bulb fuses"
-  },
-  {
-    "date": "2026-12-06",
-    "subject": "chemistry",
-    "exam": "NEET 2019 (5 May)",
-    "topic": "hydrogen spectrum series in visible region",
-    "answer": "Balmer series"
-  },
-  {
-    "date": "2026-12-06",
-    "subject": "maths",
-    "exam": "JEE Advanced 2016",
-    "topic": "plants T1 20%/T2 80%, 7% defective, P(T2 | not defective)",
-    "answer": "78/93"
-  },
-  {
-    "date": "2026-12-06",
-    "subject": "biology",
-    "exam": "NEET 2017",
-    "topic": "alveoli do not collapse after forceful expiration",
-    "answer": "Residual volume"
-  },
-  {
-    "date": "2026-12-08",
-    "subject": "physics",
-    "exam": "JEE Advanced 2017 Paper 2",
-    "topic": "rocket fired away from Sun, escape Sun-Earth system, Ms=3e5 Me, r=2.5e4 Re",
-    "answer": "B: 42 km/s"
-  },
-  {
-    "date": "2026-12-08",
-    "subject": "chemistry",
-    "exam": "JEE Advanced 2013 Paper 1",
-    "topic": "compound that does not liberate CO2 with aqueous NaHCO3",
-    "answer": "D: carbolic acid (phenol)"
-  },
-  {
-    "date": "2026-12-08",
-    "subject": "maths",
-    "exam": "JEE Main 2018, 8 April (offline)",
-    "topic": "bag 4 red 6 black, drawn ball returned with 2 more of same colour, P(second red)",
-    "answer": "2/5"
-  },
-  {
-    "date": "2026-12-08",
-    "subject": "biology",
-    "exam": "NEET 2020",
-    "topic": "headless cockroach lives for days: nervous system ventral, small part in head",
-    "answer": "small part in head, rest along ventral side"
-  }
+ {
+  "date": "2026-12-04",
+  "subject": "physics",
+  "exam": "JEE Main 2022, 26 July Shift 1",
+  "topic": "monkey on rope, max tension 350 N",
+  "answer": "C: rope breaks while climbing up"
+ },
+ {
+  "date": "2026-12-04",
+  "subject": "physics",
+  "exam": "HC Verma Ch 5 (textbook)",
+  "topic": "15 kg monkey climbing rope, 1 m/s^2",
+  "answer": "165 N, sqrt(10) s"
+ },
+ {
+  "date": "2026-12-04",
+  "subject": "chemistry",
+  "exam": "JEE Advanced 2019 Paper 2",
+  "topic": "cyclic ether isomers of C4H8O",
+  "answer": "10"
+ },
+ {
+  "date": "2026-12-04",
+  "subject": "biology",
+  "exam": "NEET UG Re-Exam 2026, 21 June",
+  "topic": "blood group O from IAi x IBi",
+  "answer": "25%"
+ },
+ {
+  "date": "2026-12-04",
+  "subject": "maths",
+  "exam": "JEE Main 2019, 11 Jan Shift 1",
+  "topic": "area between x^2=4y and x=4y-2",
+  "answer": "9/8"
+ },
+ {
+  "date": "2026-12-05",
+  "subject": "physics",
+  "exam": "NEET 2020",
+  "topic": "ball thrown down 20 m/s from tower, hits ground 80 m/s",
+  "answer": "300 m"
+ },
+ {
+  "date": "2026-12-05",
+  "subject": "chemistry",
+  "exam": "NEET 2020",
+  "topic": "Faradays to deposit 20 g Ca from molten CaCl2",
+  "answer": "1 F"
+ },
+ {
+  "date": "2026-12-05",
+  "subject": "maths",
+  "exam": "JEE Main 2019, 12 April Shift 1",
+  "topic": "equilateral triangle from 3 vertices of a regular hexagon",
+  "answer": "1/10"
+ },
+ {
+  "date": "2026-12-05",
+  "subject": "biology",
+  "exam": "NEET (year unconfirmed)",
+  "topic": "length of human diploid DNA, 6.6e9 bp x 0.34 nm",
+  "answer": "2.2 m"
+ },
+ {
+  "date": "2026-12-05",
+  "subject": "chemistry",
+  "exam": "JEE Main 2019, 10 Jan Shift 2",
+  "topic": "sugar for 2 L of 0.1 M solution",
+  "answer": "68.4 g"
+ },
+ {
+  "date": "2026-12-05",
+  "subject": "maths",
+  "exam": "JEE Main 2019, 12 April Shift 1",
+  "topic": "choose 10 of 31 objects, 10 identical 21 distinct",
+  "answer": "2^20"
+ },
+ {
+  "date": "2026-12-05",
+  "subject": "biology",
+  "exam": "NEET 2013",
+  "topic": "thalassemia, carrier x carrier, affected child",
+  "answer": "25%"
+ },
+ {
+  "date": "2026-12-06",
+  "subject": "physics",
+  "exam": "AIPMT 2001",
+  "topic": "25 W and 100 W 220 V bulbs in series on 440 V, which fuses",
+  "answer": "only the 25 W bulb fuses"
+ },
+ {
+  "date": "2026-12-06",
+  "subject": "chemistry",
+  "exam": "NEET 2019 (5 May)",
+  "topic": "hydrogen spectrum series in visible region",
+  "answer": "Balmer series"
+ },
+ {
+  "date": "2026-12-06",
+  "subject": "maths",
+  "exam": "JEE Advanced 2016",
+  "topic": "plants T1 20%/T2 80%, 7% defective, P(T2 | not defective)",
+  "answer": "78/93"
+ },
+ {
+  "date": "2026-12-06",
+  "subject": "biology",
+  "exam": "NEET 2017",
+  "topic": "alveoli do not collapse after forceful expiration",
+  "answer": "Residual volume"
+ },
+ {
+  "date": "2026-12-08",
+  "subject": "physics",
+  "exam": "JEE Advanced 2017 Paper 2",
+  "topic": "rocket fired away from Sun, escape Sun-Earth system, Ms=3e5 Me, r=2.5e4 Re",
+  "answer": "B: 42 km/s"
+ },
+ {
+  "date": "2026-12-08",
+  "subject": "chemistry",
+  "exam": "JEE Advanced 2013 Paper 1",
+  "topic": "compound that does not liberate CO2 with aqueous NaHCO3",
+  "answer": "D: carbolic acid (phenol)"
+ },
+ {
+  "date": "2026-12-08",
+  "subject": "maths",
+  "exam": "JEE Main 2018, 8 April (offline)",
+  "topic": "bag 4 red 6 black, drawn ball returned with 2 more of same colour, P(second red)",
+  "answer": "2/5"
+ },
+ {
+  "date": "2026-12-08",
+  "subject": "biology",
+  "exam": "NEET 2020",
+  "topic": "headless cockroach lives for days: nervous system ventral, small part in head",
+  "answer": "small part in head, rest along ventral side"
+ },
+ {
+  "date": "2026-12-08",
+  "subject": "physics",
+  "exam": "NEET 2019 (5 May)",
+  "topic": "body weighs 200 N on surface, weight half way down to earth's centre",
+  "answer": "B: 100 N"
+ },
+ {
+  "date": "2026-12-08",
+  "subject": "chemistry",
+  "exam": "NEET 2020 (13 Sep)",
+  "topic": "maximum number of atoms in 1 g of Mg, O2, Li, Ag",
+  "answer": "1 g of Li"
+ },
+ {
+  "date": "2026-12-08",
+  "subject": "maths",
+  "exam": "JEE Advanced 2013 Paper 1",
+  "topic": "four persons solve with prob 1/2,3/4,1/4,1/8, P(at least one solves)",
+  "answer": "A: 235/256"
+ },
+ {
+  "date": "2026-12-08",
+  "subject": "biology",
+  "exam": "NEST 2026",
+  "topic": "spherical cells X, Y diameters 10 and 20 um, O2 consumption ratio Y:X",
+  "answer": "A: 8:1"
+ }
 ]
