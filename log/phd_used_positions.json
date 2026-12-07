@@ -376,5 +376,113 @@
   "topic": "Single-molecule biophysics with microfluidics, automation and ML",
   "deadline": "2027-01-31",
   "link": "https://www.academictransfer.com/en/jobs/366149/phd-position-in-high-throughput-single-molecule-biophysics/"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": 1,
+  "field_key": "ai_cs",
+  "inst": "Tampere University (ELLIS Finland)",
+  "topic": "Deep learning theory: representation learning, optimisation, generalisation, generative models",
+  "deadline": "2026-12-15",
+  "link": "https://tuni.rekrytointi.com/paikat/?amp=&amp=&jgid=3&jid=3230&o=A_RJ"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": 1,
+  "field_key": "ai_cs",
+  "inst": "University of Cambridge (DPMMS)",
+  "topic": "AI for drug discovery: physics-guided representation learning to predict drug binding affinity",
+  "deadline": "2027-01-06",
+  "link": "https://www.cam.ac.uk/jobs/astrazeneca-funded-non-clinical-phd-studentship-fixed-term-physics-guided-representation-learning-lf51434"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": 1,
+  "field_key": "ai_cs",
+  "inst": "ETH Zurich (IDEAL lab, D-MAVT)",
+  "topic": "Machine learning for engineering design: self-supervised learning, industrial robotics, multi-agent AI",
+  "deadline": "2027-01-15",
+  "link": "https://jobs.ethz.ch/job/view/JOPG_ethz_AUmT7tc75KfdQZK3sA"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": 1,
+  "field_key": "ai_cs",
+  "inst": "University of Groningen (FSE)",
+  "topic": "Responsible AI: fairness, explainable AI and human oversight of AI systems",
+  "deadline": "2027-01-15",
+  "link": "https://werkenbij.rug.nl/vacature/phd-position-in-responsible-ai-2649/?lang=en"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": 1,
+  "field_key": "ai_cs",
+  "inst": "KTH Royal Institute of Technology (EECS)",
+  "topic": "Probabilistic ML: uncertainty, Bayesian robustness, sequential decisions",
+  "deadline": "2027-01-15",
+  "link": "https://www.kth.se/lediga-jobb/993487?l=en"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": 1,
+  "field_key": "ai_cs",
+  "inst": "University of Oxford (AIMS CDT)",
+  "topic": "Uncertainty in LLM code generation: when can AI-written code be trusted?",
+  "deadline": "2027-01-27",
+  "link": "https://aims.robots.ox.ac.uk/study/industry-studentships"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "Radboud University",
+  "topic": "Movement ecology: how freshwater shapes the year-round journeys of white-fronted geese (GPS tracking)",
+  "deadline": "2026-12-13",
+  "link": "https://www.ru.nl/en/working-at/job-opportunities/phd-position-movement-ecology"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "University of East Anglia (BIO)",
+  "topic": "How plants evolved to sense change: calcium signalling and CRISPR knockouts in the liverwort Marchantia",
+  "deadline": "2026-12-16",
+  "link": "https://www.jobs.ac.uk/job/DTJ482/phd-studentship-understanding-the-evolution-of-how-plants-perceive-changes-in"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "University of Exeter (Biosciences)",
+  "topic": "Beaver restoration as ecosystem engineering: effects on biodiversity and plant-pollinator networks",
+  "deadline": "2027-01-07",
+  "link": "https://www.jobs.ac.uk/job/DTQ425/phd-studentship-when-does-ecosystem-engineering-create-ecological-opportunity"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "ETH Zurich (D-BSSE)",
+  "topic": "Directed evolution of bridge recombinases for genome editing, plus ML models",
+  "deadline": "2027-01-15",
+  "link": "https://jobs.ethz.ch/job/view/JOPG_ethz_Th2PneBKF7aTIdxTjQ"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "IMPRS Genome Science, Univ. Göttingen",
+  "topic": "Call 2027: symbioses, chromatin, mitochondria, RNA modifications",
+  "deadline": "2027-01-15",
+  "link": "https://uni-goettingen.de/en/back+to+supervisors/558710.html"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "Uppsala University (Ecology & Genetics)",
+  "topic": "Plant demography: how ageing and environment shape plant populations",
+  "deadline": "2027-01-18",
+  "link": "https://uu.varbi.com/en/what:job/jobID:985215/"
  }
 ]

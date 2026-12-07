@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-08",
+ "slot": 1,
+ "field_key": "ai_cs",
+ "hook": "Up to €4,051/month gross: paid AI & machine learning PhDs. First closes 15 December.",
+ "hook_top": "Paid *€3,204–4,051/month*: 6 AI & CS PhDs open now",
+ "hashtags": [
+  "#PhDPositions",
+  "#FundedPhD",
+  "#AIPhD",
+  "#MachineLearning",
+  "#ComputerSciencePhD",
+  "#PhDinEurope",
+  "#Guruvarta"
+ ],
+ "positions": [
+  {
+   "flag": "FI",
+   "city": "Tampere",
+   "deadline": "2026-12-15",
+   "deadline_note": "23:59 EET",
+   "inst": "Tampere University (ELLIS Finland)",
+   "topic": "Deep learning theory: representation learning, optimisation, generalisation, generative models",
+   "salary": "approx. 2800 EUR/month",
+   "link_short": "tuni.rekrytointi.com · job 3230",
+   "link_full": "https://tuni.rekrytointi.com/paikat/?amp=&amp=&jgid=3&jid=3230&o=A_RJ"
+  },
+  {
+   "flag": "UK",
+   "city": "Cambridge",
+   "deadline": "2027-01-06",
+   "deadline_note": "23:59 UK time",
+   "inst": "University of Cambridge (DPMMS)",
+   "topic": "AI for drug discovery: physics-guided representation learning to predict drug binding affinity",
+   "salary": "see official ad",
+   "link_short": "cam.ac.uk/jobs · LF51434",
+   "link_full": "https://www.cam.ac.uk/jobs/astrazeneca-funded-non-clinical-phd-studentship-fixed-term-physics-guided-representation-learning-lf51434",
+   "note": "stipend + fees at UK Home rate"
+  },
+  {
+   "flag": "CH",
+   "city": "Zurich",
+   "deadline": "2027-01-15",
+   "inst": "ETH Zurich (IDEAL lab, D-MAVT)",
+   "topic": "Machine learning for engineering design: self-supervised learning, industrial robotics, multi-agent AI",
+   "salary": "see official ad",
+   "link_short": "jobs.ethz.ch · IDEAL lab PhD",
+   "link_full": "https://jobs.ethz.ch/job/view/JOPG_ethz_AUmT7tc75KfdQZK3sA"
+  },
+  {
+   "flag": "NL",
+   "city": "Groningen",
+   "deadline": "2027-01-15",
+   "deadline_note": "23:59 CET",
+   "inst": "University of Groningen (FSE)",
+   "topic": "Responsible AI: fairness, explainable AI and human oversight of AI systems",
+   "salary": "€3,204–4,051/month gross",
+   "link_short": "werkenbij.rug.nl · vacancy 2649",
+   "link_full": "https://werkenbij.rug.nl/vacature/phd-position-in-responsible-ai-2649/?lang=en"
+  },
+  {
+   "flag": "SE",
+   "city": "Stockholm",
+   "deadline": "2027-01-15",
+   "deadline_note": "midnight CET",
+   "inst": "KTH Royal Institute of Technology (EECS)",
+   "topic": "Probabilistic ML: uncertainty, Bayesian robustness, sequential decisions",
+   "salary": "KTH PhD salary agreement · see ad",
+   "link_short": "kth.se/lediga-jobb/993487",
+   "link_full": "https://www.kth.se/lediga-jobb/993487?l=en"
+  },
+  {
+   "flag": "UK",
+   "city": "Oxford",
+   "deadline": "2027-01-27",
+   "inst": "University of Oxford (AIMS CDT)",
+   "topic": "Uncertainty in LLM code generation: when can AI-written code be trusted?",
+   "salary": "see official ad",
+   "link_short": "aims.robots.ox.ac.uk/study",
+   "link_full": "https://aims.robots.ox.ac.uk/study/industry-studentships",
+   "note": "ref. AIMS-MATHWORKS-2027"
+  }
+ ],
+ "title1": "the next 6 weeks"
+}

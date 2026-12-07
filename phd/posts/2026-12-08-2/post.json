@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-08",
+ "slot": 2,
+ "field_key": "biology",
+ "hook": "Paid biology PhDs in Europe, from geese to gene editing. First closes 13 December.",
+ "hashtags": [
+  "#PhDPositions",
+  "#FundedPhD",
+  "#BiologyPhD",
+  "#Ecology",
+  "#MolecularBiology",
+  "#PhDinEurope",
+  "#Guruvarta"
+ ],
+ "positions": [
+  {
+   "flag": "NL",
+   "city": "Nijmegen",
+   "deadline": "2026-12-13",
+   "inst": "Radboud University",
+   "topic": "Movement ecology: how freshwater shapes the year-round journeys of white-fronted geese (GPS tracking)",
+   "salary": "€3,204–4,051/month gross",
+   "link_short": "ru.nl · PhD movement ecology",
+   "link_full": "https://www.ru.nl/en/working-at/job-opportunities/phd-position-movement-ecology"
+  },
+  {
+   "flag": "UK",
+   "city": "Norwich",
+   "deadline": "2026-12-16",
+   "inst": "University of East Anglia (BIO)",
+   "topic": "How plants evolved to sense change: calcium signalling and CRISPR knockouts in the liverwort Marchantia",
+   "salary": "£21,805 p.a. stipend (2026/27)",
+   "link_short": "jobs.ac.uk/job/DTJ482",
+   "link_full": "https://www.jobs.ac.uk/job/DTJ482/phd-studentship-understanding-the-evolution-of-how-plants-perceive-changes-in",
+   "note": "limited places for international applicants"
+  },
+  {
+   "flag": "UK",
+   "city": "SW England",
+   "deadline": "2027-01-07",
+   "inst": "University of Exeter (Biosciences)",
+   "topic": "Beaver restoration as ecosystem engineering: effects on biodiversity and plant-pollinator networks",
+   "salary": "see official ad",
+   "link_short": "jobs.ac.uk/job/DTQ425",
+   "link_full": "https://www.jobs.ac.uk/job/DTQ425/phd-studentship-when-does-ecosystem-engineering-create-ecological-opportunity",
+   "note": "Home fees + tax-free stipend for eligible students"
+  },
+  {
+   "flag": "CH",
+   "city": "Basel",
+   "deadline": "2027-01-15",
+   "deadline_note": "rolling review",
+   "inst": "ETH Zurich (D-BSSE)",
+   "topic": "Directed evolution of bridge recombinases for genome editing, plus ML models",
+   "salary": "see official ad",
+   "link_short": "jobs.ethz.ch · D-BSSE PhD",
+   "link_full": "https://jobs.ethz.ch/job/view/JOPG_ethz_Th2PneBKF7aTIdxTjQ"
+  },
+  {
+   "flag": "DE",
+   "city": "Göttingen",
+   "deadline": "2027-01-15",
+   "inst": "IMPRS Genome Science, Univ. Göttingen",
+   "topic": "Call 2027: symbioses, chromatin, mitochondria, RNA modifications",
+   "salary": "see official ad",
+   "link_short": "uni-goettingen.de · IMPRS-GS",
+   "link_full": "https://uni-goettingen.de/en/back+to+supervisors/558710.html",
+   "note": "pick up to 5 supervisors"
+  },
+  {
+   "flag": "SE",
+   "city": "Uppsala",
+   "deadline": "2027-01-18",
+   "inst": "Uppsala University (Ecology & Genetics)",
+   "topic": "Plant demography: how ageing and environment shape plant populations",
+   "salary": "PhD salary ladder · see ad",
+   "link_short": "uu.varbi.com · job 985215",
+   "link_full": "https://uu.varbi.com/en/what:job/jobID:985215/"
+  }
+ ],
+ "title1": "the next 5 weeks"
+}
