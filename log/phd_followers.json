@@ -19,5 +19,17 @@
   "target_date": "2026-12-25",
   "days_left": 18,
   "needed_per_day": 159
+ },
+ {
+  "date": "2026-12-08",
+  "followers": null,
+  "gain_since_last_log": null,
+  "last_known_followers": 7155,
+  "last_known_date": "2026-12-07",
+  "note": "No reading: Windsor.ai Instagram token for guruvarta_phd invalidated (password change / security reset) since about 20:25 IST; get_data refused the account. needed_per_day uses the last known count (7,155).",
+  "target": 10000,
+  "target_date": "2026-12-25",
+  "days_left": 17,
+  "needed_per_day": 168
  }
 ]
