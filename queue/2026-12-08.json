@@ -99,7 +99,10 @@
     "first_comment": "235/256, 21/256, 3/256 or 253/256: which did you pick? A, B, C or D?",
     "hook": "physical stakes choice (will it get solved?), BIG_HOOK on, default card 2.3 s",
     "caption_style": "short",
-    "posted": false
+    "posted": true,
+    "media_id": "18120344768600486",
+    "first_comment_id": "18184860973430111",
+    "posted_at": "2026-12-08T19:27:59+05:30"
   },
   {
     "slot": 8,
