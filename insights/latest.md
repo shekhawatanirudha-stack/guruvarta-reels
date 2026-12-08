@@ -1,67 +1,65 @@
-# Insights 2026-12-07
+# Insights 2026-12-08
 
-Followers: 7 (5 Dec: 4, so +3 in 2 days, about 1.5 a day). Needed: 9,993 in 18 days = about 555 a day.
-Data: Windsor cache, read 22:50 IST. Today's reels are 8-19 hours old; totals will still grow.
-Nothing was posted on 6 Dec (every run hit the usage limit). 7 Dec: only slots 1-4 posted (the 6 Dec builds,
-moved); slots 5-8 had no videos because build B never ran. The owner posted one reel by hand (notes).
+Followers: 17 (7 Dec: 7, so +10 today, the best day so far). Needed: 9,983 in 17 days = about 587 a day.
+Data: Windsor cache, read about 22:50 IST. Today's reels are 1.5-19 hours old; totals will still grow.
+All 8 automated slots posted on time today (first full day). No failed builds or posts on this account.
+(Separate account: the guruvarta_phd posting run at 20:26 IST failed, Windsor token invalidated.)
 
-## Today's reels (7 Dec)
+## Today's reels (8 Dec)
 
-| Reel | IST | Hook (A/B arm) | Caption | Views | Reach | Likes | Com | Shr | Save | Avg watch | Skip <3 s |
+| Reel | IST | Hook style | BIG_HOOK | Views | Reach | Likes | Com | Shr | Save | Avg watch | Skip <3 s |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| #13 Bulbs 25 W/100 W on 440 V | 08:57 | which one blows (short card 1.0 s) | short | 142 | 113 | 1 | 1* | 0 | 2 | 3.6 s | 88% |
-| #14 Hydrogen visible series | 10:42 | which one (default 2.3 s) | short | 180 | 136 | 2 | 1* | 1 | 3 | 3.6 s | 76% |
-| #15 Bayes T1/T2 computers | 12:27 | which one (short card 1.0 s) | long | 172 | 135 | 0 | 1* | 0 | 0 | 3.0 s | 77% |
-| #16 Lungs empty? (residual vol.) | 14:11 | yes/no about YOU (default 2.3 s) | long | 169 | 149 | 1 | 1* | 0 | 4 | 2.7 s | 83% |
-| Owner's manual "free organic name reaction notes" | 17:30 | free notes offer | short | 265 | 241 | 5 | 2 | 4 | 1 | 3.2 s | 82% |
+| #17 Rocket escape (JEE Adv 2017) | 08:57 | you/your world | on | 133 | 112 | 0 | 1* | 0 | 1 | 4.9 s | 77% |
+| #18 Baking soda, which won't fizz (JEE Adv 2013) | 10:42 | you/your world | off | 159 | 139 | 0 | 1* | 1 | 2 | 3.9 s | 76% |
+| #19 Red odds up or down (JEE Main 2018) | 12:27 | physical stakes | on | 111 | 84 | 1 | 1* | 1 | 0 | 3.4 s | 71% |
+| #20 Headless cockroach (NEET 2020) | 14:12 | physical stakes | off | 142 | 121 | 0 | 1* | 1 | 2 | 4.2 s | 80% |
+| #21 Weight half way down (NEET 2019) | 15:57 | you/your world | on | 142 | 123 | 0 | 1* | 1 | 2 | 3.0 s | 79% |
+| #22 1 g Li vs 1 g Ag (NEET 2020) | 17:41 | you/your hands | off | 132 | 117 | 2 | 1* | 2 | 1 | 3.6 s | 82% |
+| #23 Four solvers (JEE Adv 2013) | 19:28 | physical stakes | on | 124 | 102 | 0 | 1* | 2 | 1 | 3.1 s | 79% |
+| #24 Cell size vs O2 (NEST 2026) | 21:12 | physical stakes | off | 93 | 52 | 0 | 1* | 0 | 0 | 5.0 s | 69% |
+| Owner, by hand: "Best organic name reactions sheets by Dr. Anirudha" | 16:35 | free notes offer | - | 1,190 | 855 | 24 | 23 | 2 | 14 | 5.8 s | 60% |
 
-*own first comment only. The notes reel got the only genuine viewer comment ("Pdf", replied).
+*own first comment only; no viewer answered any first-comment question (0 of 24 automated reels so far).
 
-Earlier reels, updated totals: Monkey + rope 1,046 views (still the only breakout), parabola 326, DNA length 308
-(3 shares, 4 saves), tower 271, cyclic ethers 268, blood group O 208, all other 5 Dec reels 152-165.
+Earlier reels, updated totals: Monkey + rope 1,057, parabola 330, DNA 309, cyclic ethers 275, tower 273,
+blood group O 214, hydrogen series 211, lungs 192, Bayes 177, bulbs 145, other 5 Dec reels 153-165.
 
 ## What the numbers say
-- Reach per automated reel is flat: 142-308 views whatever the subject, exam or hook. Followers convert at about
-  1 per 500-1,000 views. At this rate 10K by 25 Dec cannot come from these reels alone; it needs either a much
-  higher skip-through (the algorithm then pushes the reel further) or a bigger warm audience (owner levers below).
-- The first 3 seconds are still the wall: 76-88% skip, average watch 2.7-3.6 s on 44 s reels. The answer
-  (about 22 s) and the follow card are seen by almost nobody.
-- A/B hook card length (1.0 s vs 2.3 s): short card skip 88% and 77% (mean 82.6%), default 76% and 83%
-  (mean 79.4%). n=2 each, no sign the short card helps. Test ended.
-- A/B caption length: short 142 and 180 views, long 172 and 169. No difference. Test ended; use short.
-- "Which one" stakes hooks did not repeat the monkey result (all 142-180 views). The monkey reel differs in two
-  ways the others do not: it was posted by hand with a 1-line caption, and it is a physical "will it break?"
-  scene with a living thing in it. The best automated reels by skip rate are tower (68%), hexagon (68%) and
-  DNA (71%, also the most shares and saves): short concrete numbers or "your body" surprises.
-- The owner's free-notes reel got the most shares today (4) and the only real comment: a free resource offer
-  pulls engagement. The automation cannot send DMs on request, so this stays an owner lever.
-- Frames (today's 4 videos): for the first 3 s the top 45% shows the hook card or animation and the lower 55%
-  of the screen is empty lined paper with two tiny lines being written. On a phone the first frame reads as
-  "mostly blank page". Notebook text (34-40 px) is small on a phone; the panel text is fine.
-  Safe zones: fine, nothing in the bottom 480 px or right 120 px.
-- Collab with @guruvarta: was never applied. Windsor's create_video_post no longer accepts collaborators (the
-  slot 1 posting run found this). Only create_image_post and create_carousel_post still take collaborators.
+- The owner's hand-posted notes reel beat every automated reel by about 8x in views, 20x in comments and 7x in
+  saves, with the lowest skip rate on the account (60%). 21 of its 23 comments are "Pdf": a free resource
+  that people must comment for is the strongest engagement lever we have. It most likely brought most of
+  today's +10 followers (follows per reel are not reported for reels, so this is an inference).
+  The three best reels ever (monkey 1,057, notes 1,190, notes 7 Dec 265 with 4 shares) were all posted by hand.
+- Automated reels are flat: 93-159 views at under 24 h, same as 7 Dec (142-180). Changing hooks inside the
+  same format has not moved reach in 4 days.
+- A/B big hook banner (n=4 each): skip 76.4% with banner vs 76.5% without; average watch 3.6 s vs 4.2 s.
+  No gain from the banner. Test ended.
+- Hook style (n=4 each): physical stakes choice skip 74.7% (69-80%) vs you/your-world 78.2% (76-82%).
+  Small lean to stakes; the two lowest skip rates today (cell 69%, red balls 71%) are both stakes hooks.
+- First comments: 0 viewer replies in 24 reels. The multiple-choice prompt is not working as a comment starter.
+- Frames: hook cards read well on a phone (large text, red stakes line). Below the card, with BIG_HOOK off,
+  the lower half is empty ruled paper for the first 3 s; with it on, the banner repeats the card's red line,
+  which adds nothing new. Answer reached at about 50-55% (22-25 s); with 3-5 s average watch almost nobody
+  sees it. Notebook text is still small on a phone. Safe zones: fine on all 8.
 
-## Engine change made tonight (checked on a rendered still of reel #13)
-`engine/hook.py` + `engine/ending.py`: new `hook_banner`. For the first 2.9 s the stakes line of the hook (the last
-line passed to `hook_card`, e.g. "Which one blows?") is drawn very large (up to 104 px) in a framed box in the
-empty notebook area (y 1075-1375), with "pause and pick before the pen does" under it; it fades out by 3.3 s,
-before the notebook writing reaches that area. No change needed in reels; set `BIG_HOOK = False` in
-`script.py` to switch it off.
+## Do next (builds A and B for 9 Dec)
+1. BIG_HOOK = False in every script.py (banner A/B showed no skip gain and slightly lower watch time).
+2. Hook style: physical stakes choice on slots 1, 3, 4, 5, 7, 8; keep a you/your-world surprise on slots 2
+   and 6 so the comparison continues (stakes leads 74.7% vs 78.2% skip, n=4 each, not yet conclusive).
+3. Caption test, all slots: add the line "Solved by Dr. Anirudha Shekhawat" right after the hook line (the
+   owner's named notes reel is the top performer; a name signals a real teacher, not a content farm).
+   Keep the rest of the short caption.
+4. First comment test: replace the A/B/C/D list with a one-word ask, e.g. "One word: which option? Every
+   answer gets a reply." on odd slots; keep the current style on even slots. The reviewer replies to each.
+   (0 replies in 24 reels with the current style.)
+5. Length test: slots 3, 4, 7, 8 cut to 30-35 s (shorter P2 tips list, at most 3 tips; answer by 15-18 s).
+   Slots 1, 2, 5, 6 stay at about 45 s. Compare average watch as a share of length and skip rate.
+6. Collaborators: still none on reels (create_video_post drops them). Trial reels: still none (17 followers;
+   reach is already non-followers).
+7. Volume: keep all 8 slots (today was the first full day; reach per reel is flat, so each slot adds reach).
+   Series continues from log/series.json next_number (25).
 
-## Do next (builds A and B, from 8 Dec)
-1. A/B big hook banner: odd slots (1, 3, 5, 7) keep the new banner (default). Even slots (2, 4, 6, 8) put
-   `BIG_HOOK = False` in script.py. Compare skip rate and average watch. (Evidence: 76-88% skip while 55% of the
-   frame is blank paper.) Keep the stakes (last) hook line under 22 characters so it fits at full size.
-2. All slots: `hook_card` with the default t_end (2.3 s). The 1.0 s card test showed no gain.
-3. Hook style A/B: slots 1, 2, 5, 6 open with a "you / your body / your world" surprise (like "Your DNA is
-   longer than you", "Breathe out hard: are your lungs empty?"); slots 3, 4, 7, 8 open with a concrete physical
-   stakes choice (like "Will the rope break?"). Keep the stakes line short and concrete. No invented statistics.
-4. Captions: short style for every slot (hook line, blank line, "<Exam year> PYQ #N of 100. Answer in the
-   video.", "Follow for #N+1 next.", 4 hashtags, AI label). The long caption showed no advantage.
-5. Collaborators: do not set `collaborators` on reels (the API drops it). Trial reels: still none (7 followers;
-   all reach is non-followers already).
-6. Volume: build all 8 slots. Reach per reel is flat at 150-300 views, so every missed slot is lost reach;
-   6 Dec and 7 Dec slots 5-8 were lost to failed runs. If a run is short of time, build fewer reels well rather
-   than none, and say so in the queue note.
-7. Series: continue from log/series.json next_number (17). Every reel states exam and year in the header.
+## Owner levers (in the email)
+- The format that works is his own: real handwritten notes + "comment PDF" + his name. One such reel a day
+  from him is worth more than the 8 automated reels together on today's numbers.
+- 14 "Pdf" comments on the name-reactions reel are still unanswered (left for his DM + reply routine).
