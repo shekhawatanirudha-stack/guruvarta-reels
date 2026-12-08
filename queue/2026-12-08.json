@@ -84,7 +84,10 @@
     "first_comment": "1 g of Mg, O2, Li or Ag: which one has the most atoms? Comment 1, 2, 3 or 4.",
     "hook": "you/your hands surprise (1 g silver vs 1 g lithium), BIG_HOOK off, default card 2.3 s",
     "caption_style": "short",
-    "posted": false
+    "posted": true,
+    "media_id": "18343634590278038",
+    "first_comment_id": "18137760595820940",
+    "posted_at": "2026-12-08T17:41:39+05:30"
   },
   {
     "slot": 7,
