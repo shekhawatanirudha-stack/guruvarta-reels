@@ -166,5 +166,33 @@
   "exam": "NEST 2026",
   "topic": "spherical cells X, Y diameters 10 and 20 um, O2 consumption ratio Y:X",
   "answer": "A: 8:1"
+ },
+ {
+  "date": "2026-12-09",
+  "subject": "physics",
+  "exam": "NEST 2024 Session 1",
+  "topic": "point light source at bottom of 5 m pool, n=1.33, illuminated area seen from above",
+  "answer": "B: 100 m^2 (pi r^2 = 102)"
+ },
+ {
+  "date": "2026-12-09",
+  "subject": "chemistry",
+  "exam": "NEST 2024 Session 1",
+  "topic": "highest second ionization energy among Cr, Mn, Cu, Zn",
+  "answer": "C: Cu"
+ },
+ {
+  "date": "2026-12-09",
+  "subject": "maths",
+  "exam": "JEE Advanced 2016 Paper 1",
+  "topic": "debate club 6 girls 4 boys, team of 4 with captain, at most one boy",
+  "answer": "A: 380"
+ },
+ {
+  "date": "2026-12-09",
+  "subject": "biology",
+  "exam": "NEST 2025",
+  "topic": "malaria: form X in mosquito salivary gland and toxin Y from burst RBCs",
+  "answer": "A: sporozoite and haemozoin"
  }
 ]

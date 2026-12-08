@@ -1,0 +1,54 @@
+[
+  {
+    "slot": 1,
+    "ist": "09:00",
+    "subject": "physics",
+    "exam": "NEST 2024 Session 1",
+    "video": "videos/2026-12-09-1-physics.mp4",
+    "caption": "A lamp on the floor of a 5 m deep pool. Lit area: 30 or 120 m²?\nSolved by Dr. Anirudha Shekhawat\n\nNEST 2024 PYQ #25 of 100. Answer in the video.\nFollow for #26 next.\n\n#NEST #NEST2024 #physics #opticsphysics #totalinternalreflection #PYQ #JEE #NEET #Guruvarta",
+    "first_comment": "One word: which option? Every answer gets a reply.",
+    "hook": "physical stakes choice (lit area 30 or 120 m²?), BIG_HOOK off, default card 2.3 s",
+    "caption_style": "short + name line",
+    "length": "45 s",
+    "posted": false
+  },
+  {
+    "slot": 2,
+    "ist": "10:45",
+    "subject": "chemistry",
+    "exam": "NEST 2024 Session 1",
+    "video": "videos/2026-12-09-2-chemistry.mp4",
+    "caption": "Copper in your charger, zinc in your sunscreen. Who guards electron #2?\nSolved by Dr. Anirudha Shekhawat\n\nNEST 2024 PYQ #26 of 100. Answer in the video.\nFollow for #27 next.\n\n#NEST #NEST2024 #chemistry #inorganicchemistry #ionizationenergy #PYQ #JEEMain #NEET #Guruvarta",
+    "first_comment": "Cr, Mn, Cu or Zn: which one holds its second electron tightest? A, B, C or D?",
+    "hook": "you/your world surprise (charger copper vs sunscreen zinc), BIG_HOOK off, default card 2.3 s",
+    "caption_style": "short + name line",
+    "length": "42 s",
+    "posted": false
+  },
+  {
+    "slot": 3,
+    "ist": "12:30",
+    "subject": "maths",
+    "exam": "JEE Advanced 2016 Paper 1",
+    "video": "videos/2026-12-09-3-maths.mp4",
+    "caption": "6 girls, 4 boys, a team of 4 and a captain. At most 1 boy: 95 or 380?\nSolved by Dr. Anirudha Shekhawat\n\nJEE Advanced 2016 PYQ #27 of 100. Answer in the video.\nFollow for #28 next.\n\n#JEEAdvanced #JEE #maths #permutationandcombination #PYQ #JEEMain #IITJEE #Guruvarta",
+    "first_comment": "One word: which option? Every answer gets a reply.",
+    "hook": "physical stakes choice (95 or 380?), BIG_HOOK off, default card 2.3 s",
+    "caption_style": "short + name line",
+    "length": "32 s (short test, answer at 14.7 s)",
+    "posted": false
+  },
+  {
+    "slot": 4,
+    "ist": "14:15",
+    "subject": "biology",
+    "exam": "NEST 2025",
+    "video": "videos/2026-12-09-4-biology.mp4",
+    "caption": "A mosquito bites you. Days later, high fever. What did it inject?\nSolved by Dr. Anirudha Shekhawat\n\nNEST 2025 PYQ #28 of 100. Answer in the video.\nFollow for #29 next.\n\n#NEST #NEST2025 #biology #NEETbiology #malaria #PYQ #NEET #Guruvarta",
+    "first_comment": "Sporozoite, trophozoite or merozoite: which one enters with the bite? A, B, C or D?",
+    "hook": "physical stakes choice (what did it inject?), BIG_HOOK off, default card 2.3 s",
+    "caption_style": "short + name line",
+    "length": "34 s (short test, answer at 16.6 s)",
+    "posted": false
+  }
+]
