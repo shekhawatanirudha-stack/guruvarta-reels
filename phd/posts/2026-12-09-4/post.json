@@ -1,0 +1,83 @@
+{
+ "date": "2026-12-09",
+ "slot": 4,
+ "field_key": "engineering",
+ "hook": "6 funded engineering PhDs in Europe, fuel cells to satellites. First closes 31 Dec.",
+ "title1": "the next 5 weeks",
+ "hashtags": [
+  "#PhDPositions",
+  "#FundedPhD",
+  "#EngineeringPhD",
+  "#MechanicalEngineering",
+  "#ElectricalEngineering",
+  "#PhDinEurope",
+  "#Guruvarta"
+ ],
+ "positions": [
+  {
+   "flag": "NL",
+   "city": "Enschede",
+   "deadline": "2026-12-31",
+   "inst": "University of Twente (Power Electronics)",
+   "topic": "Ultra-high-current GaN power supplies for AI processors on satellites (MSCA network)",
+   "salary": "€3,204–4,051/month gross",
+   "link_short": "academictransfer.com · job 365679",
+   "link_full": "https://www.academictransfer.com/365679/",
+   "note": "MSCA mobility rule applies"
+  },
+  {
+   "flag": "SE",
+   "city": "Stockholm",
+   "deadline": "2027-01-08",
+   "deadline_note": "midnight CET",
+   "inst": "KTH (Engineering Mechanics)",
+   "topic": "CFD for multiphase flows: models, numerical methods and HPC software (MINBUBBLE)",
+   "salary": "KTH PhD salary agreement · see ad",
+   "link_short": "kth.se/lediga-jobb/992001",
+   "link_full": "https://www.kth.se/lediga-jobb/992001?l=en"
+  },
+  {
+   "flag": "DK",
+   "city": "Kgs. Lyngby",
+   "deadline": "2027-01-10",
+   "inst": "DTU Construct",
+   "topic": "Thermal management of EV batteries and chargers for ultra-fast charging (MSCA TRAIN-FAST)",
+   "salary": "see official ad",
+   "link_short": "jobs.ac.uk/job/DTS637",
+   "link_full": "https://www.jobs.ac.uk/job/DTS637/"
+  },
+  {
+   "flag": "NL",
+   "city": "Delft",
+   "deadline": "2027-01-15",
+   "inst": "TU Delft (Materials Sci. & Eng.)",
+   "topic": "Molten-salt nuclear reactors: how irradiation and corrosion together degrade materials",
+   "salary": "€3,204–4,051/month gross",
+   "link_short": "academictransfer.com · job 365960",
+   "link_full": "https://www.academictransfer.com/en/jobs/365960/phd-position-coupled-irradiation-corrosion-mechanisms-in-molten-salts/",
+   "note": "shared with DIFFER, Eindhoven"
+  },
+  {
+   "flag": "DE",
+   "city": "Munich",
+   "deadline": "2027-01-15",
+   "inst": "TU Munich (Sustainable Mobile Drives)",
+   "topic": "PEM fuel cells: bipolar plate design and simulation, stack experiments, degradation",
+   "salary": "TV-L E13 · full-time · see ad",
+   "link_short": "jobs.tum.de/stellen/55",
+   "link_full": "https://jobs.tum.de/stellen/55-doktorand-pem-brennstoffzelle-mwd",
+   "note": "ad in German"
+  },
+  {
+   "flag": "DE",
+   "city": "Garching",
+   "deadline": "2027-01-31",
+   "inst": "TU Munich (Automotive Technology)",
+   "topic": "Autonomous vehicles: multi-stack handling and a hybrid safety architecture",
+   "salary": "TV-L E13 · 100% · see ad",
+   "link_short": "jobs.tum.de/stellen/24",
+   "link_full": "https://jobs.tum.de/stellen/24-multi-stack-handling-hybride-sicherheitsarchitektur-mwd",
+   "note": "ad in German"
+  }
+ ]
+}

@@ -646,5 +646,113 @@
   "topic": "Cellular biophysics and structural biology: cryo-EM, super-resolution imaging, NMR",
   "deadline": "2027-01-25",
   "link": "https://imprs-cbp.mpg.de/call-for-applications"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": 3,
+  "field_key": "chemistry",
+  "inst": "Uppsala University (Ångström Chemistry)",
+  "topic": "Molecular biomimetics: what makes [FeFe] hydrogenase enzymes catalyse in one direction",
+  "deadline": "2026-12-14",
+  "link": "https://uu.varbi.com/en/what:job/jobID:989233"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": 3,
+  "field_key": "chemistry",
+  "inst": "Leiden University (LIC)",
+  "topic": "Computational chemistry: multi-scale molecular design of soft electronic materials",
+  "deadline": "2026-12-15",
+  "link": "https://www.academictransfer.com/en/jobs/365500/phd-position-developing-a-genuine-multi-scale-rational-design-strategy-for-soft-electronics"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": 3,
+  "field_key": "chemistry",
+  "inst": "Bielefeld University (Chemistry)",
+  "topic": "Organic chemistry and biocatalysis: discovering and evolving new enzyme functions",
+  "deadline": "2026-12-24",
+  "link": "https://jobs.uni-bielefeld.de/job/view/5253/wissenschaftliche-r-mitarbeiter-in-m-w-d-doktorand-innenstelle-in-organischer-chemie-und-biokatalyse?page_lang=de"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": 3,
+  "field_key": "chemistry",
+  "inst": "University of Oxford (Chemistry)",
+  "topic": "Polymerisation catalysis: new catalysts and mechanisms for CO2 copolymerisation",
+  "deadline": "2027-01-06",
+  "link": "https://www.jobs.ac.uk/job/DTM695/"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": 3,
+  "field_key": "chemistry",
+  "inst": "Univ. of Groningen (Stratingh Inst.)",
+  "topic": "Photopharmacology: drugs whose activity is switched on by light of a chosen wavelength",
+  "deadline": "2027-01-11",
+  "link": "https://www.academictransfer.com/nl/jobs/366044/phd-position-in-developing-selectively-activatable-drugs-through-molecular-photopharmacology"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": 3,
+  "field_key": "chemistry",
+  "inst": "University of Manchester (Chemistry)",
+  "topic": "Photocatalytic cross-coupling: activating alcohols as sulfur salts (EPSRC)",
+  "deadline": "2027-02-18",
+  "link": "https://www.jobs.ac.uk/job/DTR748/"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": 4,
+  "field_key": "engineering",
+  "inst": "University of Twente (Power Electronics)",
+  "topic": "Ultra-high-current GaN power supplies for AI processors on satellites (MSCA network)",
+  "deadline": "2026-12-31",
+  "link": "https://www.academictransfer.com/365679/"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": 4,
+  "field_key": "engineering",
+  "inst": "KTH (Engineering Mechanics)",
+  "topic": "CFD for multiphase flows: models, numerical methods and HPC software (MINBUBBLE)",
+  "deadline": "2027-01-08",
+  "link": "https://www.kth.se/lediga-jobb/992001?l=en"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": 4,
+  "field_key": "engineering",
+  "inst": "DTU Construct",
+  "topic": "Thermal management of EV batteries and chargers for ultra-fast charging (MSCA TRAIN-FAST)",
+  "deadline": "2027-01-10",
+  "link": "https://www.jobs.ac.uk/job/DTS637/"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": 4,
+  "field_key": "engineering",
+  "inst": "TU Delft (Materials Sci. & Eng.)",
+  "topic": "Molten-salt nuclear reactors: how irradiation and corrosion together degrade materials",
+  "deadline": "2027-01-15",
+  "link": "https://www.academictransfer.com/en/jobs/365960/phd-position-coupled-irradiation-corrosion-mechanisms-in-molten-salts/"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": 4,
+  "field_key": "engineering",
+  "inst": "TU Munich (Sustainable Mobile Drives)",
+  "topic": "PEM fuel cells: bipolar plate design and simulation, stack experiments, degradation",
+  "deadline": "2027-01-15",
+  "link": "https://jobs.tum.de/stellen/55-doktorand-pem-brennstoffzelle-mwd"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": 4,
+  "field_key": "engineering",
+  "inst": "TU Munich (Automotive Technology)",
+  "topic": "Autonomous vehicles: multi-stack handling and a hybrid safety architecture",
+  "deadline": "2027-01-31",
+  "link": "https://jobs.tum.de/stellen/24-multi-stack-handling-hybride-sicherheitsarchitektur-mwd"
  }
 ]
