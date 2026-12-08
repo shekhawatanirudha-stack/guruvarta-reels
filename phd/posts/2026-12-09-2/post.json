@@ -1,0 +1,83 @@
+{
+ "date": "2026-12-09",
+ "slot": 2,
+ "field_key": "biology",
+ "hook": "Paid biology PhDs in Europe, from porpoises to sepsis. First closes 25 December.",
+ "hashtags": [
+  "#PhDPositions",
+  "#FundedPhD",
+  "#BiologyPhD",
+  "#Ecology",
+  "#MolecularBiology",
+  "#PhDinEurope",
+  "#Guruvarta"
+ ],
+ "positions": [
+  {
+   "flag": "SE",
+   "city": "Lund",
+   "deadline": "2026-12-25",
+   "inst": "Lund University (Biology)",
+   "topic": "Harbour porpoise ecology: distribution, habitat use and responses to human disturbance, with drone methods",
+   "salary": "see official ad",
+   "link_short": "lu.varbi.com · job 997435",
+   "link_full": "https://lu.varbi.com/en/what:job/jobID:997435/"
+  },
+  {
+   "flag": "BE",
+   "city": "Ghent",
+   "deadline": "2027-01-03",
+   "deadline_note": "23:59",
+   "inst": "Ghent University (CMET & LAMP)",
+   "topic": "INSAIGHT: how water and root microbiomes shape plant health in hydroponic and aquaponic farming",
+   "salary": "see official ad",
+   "link_short": "ugent.be · doctoral fellow 134",
+   "link_full": "https://www.ugent.be/en/work/scientific/doctoral-fellow-134",
+   "note": "apply by email, subject INSAIGHT"
+  },
+  {
+   "flag": "NL",
+   "city": "Amsterdam",
+   "deadline": "2027-01-07",
+   "inst": "University of Amsterdam (IBED)",
+   "topic": "Seabird behaviour around North Sea offshore wind farms: avoidance and habituation across scales",
+   "salary": "€3,204–4,051/month gross",
+   "link_short": "academictransfer.com · job 366026",
+   "link_full": "https://www.academictransfer.com/en/jobs/366026/phd-in-seabird-behaviour-in-and-around-offshore-wind-farms"
+  },
+  {
+   "flag": "NL",
+   "city": "Groningen",
+   "deadline": "2027-01-12",
+   "deadline_note": "23:59 CET",
+   "inst": "Univ. of Groningen (Mol. Immunology)",
+   "topic": "Immunometabolism in sepsis: how metabolites switch off immune cells",
+   "salary": "€3,204–4,051/month gross",
+   "link_short": "werkenbij.rug.nl · vacancy 2657",
+   "link_full": "https://werkenbij.rug.nl/vacature/phd-position-in-immunometabolism-and-immune-dysfunction-in-sepsis-2657/?lang=en",
+   "note": "MSCA mobility rule applies"
+  },
+  {
+   "flag": "UK",
+   "city": "Leicester",
+   "deadline": "2027-01-17",
+   "inst": "Univ. of Leicester (Mol. & Cell Bio)",
+   "topic": "Three projects in one studentship: sulfur signalling, protein kinase G, AI protein science",
+   "salary": "£21,805 per year stipend",
+   "link_short": "le.ac.uk · CLS 3 projects",
+   "link_full": "https://le.ac.uk/study/research-degrees/funded-opportunities/cls-3-projects",
+   "note": "international students pay the fee difference"
+  },
+  {
+   "flag": "DE",
+   "city": "Frankfurt",
+   "deadline": "2027-01-25",
+   "inst": "IMPRS Cellular Biophysics (MPI)",
+   "topic": "Cellular biophysics and structural biology: cryo-EM, super-resolution imaging, NMR",
+   "salary": "see official ad",
+   "link_short": "imprs-cbp.mpg.de · call 2027",
+   "link_full": "https://imprs-cbp.mpg.de/call-for-applications"
+  }
+ ],
+ "title1": "the next 30 days"
+}

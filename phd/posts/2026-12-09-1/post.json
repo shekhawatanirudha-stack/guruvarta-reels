@@ -1,0 +1,84 @@
+{
+ "date": "2026-12-09",
+ "slot": 1,
+ "field_key": "ai_cs",
+ "hook": "Up to €4,077/month gross: 6 paid AI & ML PhDs in Europe. First closes 13 December.",
+ "hook_top": "Paid up to *€4,077/month gross*: 6 AI & CS PhDs",
+ "hashtags": [
+  "#PhDPositions",
+  "#FundedPhD",
+  "#AIPhD",
+  "#MachineLearning",
+  "#ComputerSciencePhD",
+  "#PhDinEurope",
+  "#Guruvarta"
+ ],
+ "positions": [
+  {
+   "flag": "NL",
+   "city": "Leiden",
+   "deadline": "2026-12-13",
+   "deadline_note": "23:59 CET",
+   "inst": "Leiden University (LIACS)",
+   "topic": "Responsible AI for online safety: detecting AI-driven manipulation, social bots and scams early",
+   "salary": "€3,204–4,051/month gross",
+   "link_short": "academictransfer.com · job 365307",
+   "link_full": "https://www.academictransfer.com/nl/jobs/365307/phd-candidate-on-responsible-ai-for-online-safety-10-fte/"
+  },
+  {
+   "flag": "FR",
+   "city": "Sophia Antipolis",
+   "deadline": "2027-01-04",
+   "inst": "Inria Côte d'Azur (STARS team)",
+   "topic": "Foundation models and video tracking of insects to study plant–insect interactions and pollination",
+   "salary": "€2,300/month gross",
+   "link_short": "jobs.inria.fr · offer 2026-10791",
+   "link_full": "https://jobs.inria.fr/public/classic/en/offres/2026-10791"
+  },
+  {
+   "flag": "NL",
+   "city": "Groningen",
+   "deadline": "2027-01-06",
+   "inst": "UMC Groningen (UMCG)",
+   "topic": "Safe semi-autonomous AI in radiology: catching AI performance drops on prostate MRI",
+   "salary": "€3,217–4,077/month gross",
+   "link_short": "academictransfer.com · job 365856",
+   "link_full": "https://www.academictransfer.com/en/jobs/365856/phd-position-safe-deployment-of-semi-autonomous-ai-in-radiology/"
+  },
+  {
+   "flag": "DE",
+   "city": "Heidelberg",
+   "deadline": "2027-01-07",
+   "deadline_note": "23:59 AoE",
+   "inst": "Heidelberg University (RTG 3270)",
+   "topic": "Generative AI in the sciences: 10 PhDs applying generative models to physics, molecules, bioimaging, genomics",
+   "salary": "TV-L E13 · 75–100% · see ad",
+   "link_short": "rtg3270.uni-heidelberg.de/join",
+   "link_full": "https://rtg3270.uni-heidelberg.de/join/",
+   "note": "with EMBL and DKFZ"
+  },
+  {
+   "flag": "CH",
+   "city": "Basel",
+   "deadline": "2027-01-15",
+   "deadline_note": "rolling review",
+   "inst": "ETH Zurich (D-BSSE)",
+   "topic": "AI agents that reconstruct a tumour's evolution and adapt cancer treatment as it changes",
+   "salary": "see official ad",
+   "link_short": "jobs.ethz.ch · D-BSSE AI PhD",
+   "link_full": "https://jobs.ethz.ch/job/view/JOPG_ethz_u5aGbU2vplocHqdwkW"
+  },
+  {
+   "flag": "FR",
+   "city": "Palaiseau",
+   "deadline": "2027-02-28",
+   "inst": "Inria Saclay (PETSCRAFT team)",
+   "topic": "LLM-based AI agents that plan and make decisions using as little personal data as possible",
+   "salary": "€2,300/month gross",
+   "link_short": "jobs.inria.fr · offer 2026-10766",
+   "link_full": "https://jobs.inria.fr/public/classic/en/offres/2026-10766",
+   "note": "third year in Montréal"
+  }
+ ],
+ "title1": "the next 30 days"
+}

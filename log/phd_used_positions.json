@@ -538,5 +538,113 @@
   "topic": "4-year PhD in mathematics for AI in real-world systems",
   "deadline": "2027-01-31",
   "link": "https://www.lancaster.ac.uk/mathematics-for-ai-in-real-world-systems/postgraduate/apply-to-mars/index.php"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": 1,
+  "field_key": "ai_cs",
+  "inst": "Leiden University (LIACS)",
+  "topic": "Responsible AI for online safety: detecting AI-driven manipulation, social bots and scams early",
+  "deadline": "2026-12-13",
+  "link": "https://www.academictransfer.com/nl/jobs/365307/phd-candidate-on-responsible-ai-for-online-safety-10-fte/"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": 1,
+  "field_key": "ai_cs",
+  "inst": "Inria Côte d'Azur (STARS team)",
+  "topic": "Foundation models and video tracking of insects to study plant–insect interactions and pollination",
+  "deadline": "2027-01-04",
+  "link": "https://jobs.inria.fr/public/classic/en/offres/2026-10791"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": 1,
+  "field_key": "ai_cs",
+  "inst": "UMC Groningen (UMCG)",
+  "topic": "Safe semi-autonomous AI in radiology: catching AI performance drops on prostate MRI",
+  "deadline": "2027-01-06",
+  "link": "https://www.academictransfer.com/en/jobs/365856/phd-position-safe-deployment-of-semi-autonomous-ai-in-radiology/"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": 1,
+  "field_key": "ai_cs",
+  "inst": "Heidelberg University (RTG 3270)",
+  "topic": "Generative AI in the sciences: 10 PhDs applying generative models to physics, molecules, bioimaging, genomics",
+  "deadline": "2027-01-07",
+  "link": "https://rtg3270.uni-heidelberg.de/join/"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": 1,
+  "field_key": "ai_cs",
+  "inst": "ETH Zurich (D-BSSE)",
+  "topic": "AI agents that reconstruct a tumour's evolution and adapt cancer treatment as it changes",
+  "deadline": "2027-01-15",
+  "link": "https://jobs.ethz.ch/job/view/JOPG_ethz_u5aGbU2vplocHqdwkW"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": 1,
+  "field_key": "ai_cs",
+  "inst": "Inria Saclay (PETSCRAFT team)",
+  "topic": "LLM-based AI agents that plan and make decisions using as little personal data as possible",
+  "deadline": "2027-02-28",
+  "link": "https://jobs.inria.fr/public/classic/en/offres/2026-10766"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "Lund University (Biology)",
+  "topic": "Harbour porpoise ecology: distribution, habitat use and responses to human disturbance, with drone methods",
+  "deadline": "2026-12-25",
+  "link": "https://lu.varbi.com/en/what:job/jobID:997435/"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "Ghent University (CMET & LAMP)",
+  "topic": "INSAIGHT: how water and root microbiomes shape plant health in hydroponic and aquaponic farming",
+  "deadline": "2027-01-03",
+  "link": "https://www.ugent.be/en/work/scientific/doctoral-fellow-134"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "University of Amsterdam (IBED)",
+  "topic": "Seabird behaviour around North Sea offshore wind farms: avoidance and habituation across scales",
+  "deadline": "2027-01-07",
+  "link": "https://www.academictransfer.com/en/jobs/366026/phd-in-seabird-behaviour-in-and-around-offshore-wind-farms"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "Univ. of Groningen (Mol. Immunology)",
+  "topic": "Immunometabolism in sepsis: how metabolites switch off immune cells",
+  "deadline": "2027-01-12",
+  "link": "https://werkenbij.rug.nl/vacature/phd-position-in-immunometabolism-and-immune-dysfunction-in-sepsis-2657/?lang=en"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "Univ. of Leicester (Mol. & Cell Bio)",
+  "topic": "Three projects in one studentship: sulfur signalling, protein kinase G, AI protein science",
+  "deadline": "2027-01-17",
+  "link": "https://le.ac.uk/study/research-degrees/funded-opportunities/cls-3-projects"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "IMPRS Cellular Biophysics (MPI)",
+  "topic": "Cellular biophysics and structural biology: cryo-EM, super-resolution imaging, NMR",
+  "deadline": "2027-01-25",
+  "link": "https://imprs-cbp.mpg.de/call-for-applications"
  }
 ]
