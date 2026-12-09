@@ -31,5 +31,18 @@
   "target_date": "2026-12-25",
   "days_left": 17,
   "needed_per_day": 168
+ },
+ {
+  "date": "2026-12-09",
+  "followers": 7609,
+  "gain_since_last_log": 454,
+  "last_known_followers": 7155,
+  "last_known_date": "2026-12-07",
+  "days_since_last_log": 2,
+  "note": "Windsor followers_count 23:30 IST (cached). Instagram 'new followers (1 day)', gross: 7 Dec 2, 8 Dec 356, 9 Dec 0 so far (day not complete). The jump came from the owner's own reel '2 Research Papers That Helped Me Write My PhD Thesis at 25' (8 Dec 14:00 IST): 60,429 views, 47,962 reach, 1,465 comments (comment-PDF funnel), 3,410 saves, 1,297 shares. Account reach 8 Dec 39,723, 9 Dec 12,141.",
+  "target": 10000,
+  "target_date": "2026-12-25",
+  "days_left": 16,
+  "needed_per_day": 150
  }
 ]

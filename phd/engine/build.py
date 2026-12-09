@@ -96,12 +96,12 @@ def pos_card(p, A, k, soonest):
     return f'''<div style="{CARD};padding:24px 30px;position:relative;display:flex;flex-direction:column;gap:6px">
 <div style="position:absolute;top:-18px;right:26px;transform:rotate({rot}deg);background:{bg};color:{col};border:3px solid #111;border-radius:14px;padding:8px 18px;box-shadow:4px 4px 0 #111;display:flex;flex-direction:column;align-items:center;line-height:1">
 <span style="{I};font-weight:700;font-size:15px;letter-spacing:1.5px">DEADLINE</span><span style="{H};font-size:34px">{dl_label(p["_dl"])}</span></div>
-<div style="display:flex;align-items:center;gap:12px">{flag(p["flag"],54,36,str(k))}<span style="{I};font-weight:700;font-size:22px">{e(p["country"])} · {e(p["city"])}</span></div>
+<div style="display:flex;align-items:center;gap:12px">{flag(p["flag"],54,36,str(k))}<span style="{I};font-weight:700;font-size:24px">{e(p["country"])} · {e(p["city"])}</span></div>
 <div class="inst" style="{H};font-size:40px;line-height:1.08;margin-top:6px;padding-right:150px">{e(p["inst"])}</div>
-<div style="{I};font-weight:500;font-size:21px;line-height:1.35;color:{GREY}">{e(p["topic"])}</div>
+<div style="{I};font-weight:500;font-size:24px;line-height:1.3;color:#3A3A3A">{e(p["topic"])}</div>
 <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:10px">
-<div style="display:flex;align-items:center;gap:10px;background:{A};border:2.5px solid #111;border-radius:999px;padding:8px 18px;{I};font-weight:700;font-size:20px">{icon("wallet",24)}{e(p["salary"])}</div>
-<div style="display:flex;align-items:center;gap:10px;background:#F2EEE3;border:2.5px solid #111;border-radius:999px;padding:8px 18px;{I};font-weight:600;font-size:19px">{icon("link",22)}{e(p["link_short"])}</div></div></div>'''
+<div style="display:flex;align-items:center;gap:10px;background:{A};border:2.5px solid #111;border-radius:999px;padding:8px 18px;{I};font-weight:800;font-size:24px">{icon("wallet",26)}{e(p["salary"])}</div>
+<div style="display:flex;align-items:center;gap:10px;background:#F2EEE3;border:2.5px solid #111;border-radius:999px;padding:8px 18px;{I};font-weight:600;font-size:21px">{icon("link",22)}{e(p["link_short"])}</div></div></div>'''
 
 
 def positions_slide(n, post, logo, cards, pre, hl, hl_col, offset):
@@ -109,7 +109,7 @@ def positions_slide(n, post, logo, cards, pre, hl, hl_col, offset):
     return f'''<div class="paper" style="{ROOTSTYLE}">{header(n, logo)}
 <div style="position:absolute;top:140px;right:56px;transform:rotate(8deg)">{doodle(post["mascot"], A)}</div>
 <h2 style="margin:34px 0 0 0;{H};font-size:76px;line-height:1.02;letter-spacing:-1px;width:780px">{e(pre)}<br/><span style="background:{hl_col};border:3px solid #111;border-radius:14px;padding:0 14px;box-shadow:5px 5px 0 #111;display:inline-block;transform:rotate(-1.5deg);margin-top:8px">{e(hl)}</span></h2>
-<div style="display:flex;flex-direction:column;gap:32px;margin-top:40px">{"".join(pos_card(c, A, offset+i, offset+i == 0) for i, c in enumerate(cards))}</div>
+<div style="display:flex;flex-direction:column;gap:22px;margin-top:28px">{"".join(pos_card(c, A, offset+i, offset+i == 0) for i, c in enumerate(cards))}</div>
 <div style="margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end">
 <span style="{I};font-weight:600;font-size:20px;color:{GREY}">Salaries are approximate. Check every official ad.</span>
 <span style="{C};font-size:40px;transform:rotate(-3deg);display:inline-block">full links in caption &#8594;</span></div></div>'''
@@ -228,17 +228,19 @@ async def render_all(htmls, bg_html, outdir):
         return problems
 
 
-def encode(outdir, out_mp4, check_prefix):
+def encode(outdir, out_mp4, check_prefix, open_on_positions=False):
     import numpy as np
     from PIL import Image
     FPS, W, Hh, X, Y, SW, SH = 30, 1080, 1920, 60, 440, 880, 1100
     bg = np.array(Image.open(os.path.join(outdir, "bg.png")).convert("RGB"))
     sl = [np.array(Image.open(os.path.join(outdir, f"slide{i}.png")).convert("RGB").resize((SW, SH), Image.LANCZOS)) for i in range(1, 6)]
     holds, TR, RISE = [2.0, 6.0, 6.0, 5.5, 5.0], 0.6, 0.55  # 7 Dec: slide 1 cut to 2 s so the positions appear before the 3 s skip point (88-96% skipped in 3 s)
+    if open_on_positions:  # 9 Dec A/B: post.json "open": "positions" drops the title slide, so frame 0 already shows 3 real positions
+        sl = sl[1:]; holds = [6.5, 6.0, 5.5, 5.0]
     segs, t = [], 0
     for i, h in enumerate(holds):
         segs.append(("hold", i, t, t + h)); t += h
-        if i < 4: segs.append(("tr", i, t, t + TR)); t += TR
+        if i < len(holds) - 1: segs.append(("tr", i, t, t + TR)); t += TR
     N = round(t * FPS)
     eo = lambda u: 1 - (1 - u) ** 3
     eio = lambda u: 4 * u ** 3 if u < .5 else 1 - (-2 * u + 2) ** 3 / 2
@@ -247,7 +249,7 @@ def encode(outdir, out_mp4, check_prefix):
         f = bg.copy(); y = Y  # card in place from frame 0 (the old 0.55 s rise left frame 0 empty)
         win = np.empty((SH, SW, 3), np.uint8)
         for kind, i, a, b in segs:
-            if a <= tt < b or (kind == "hold" and i == 4 and tt >= a):
+            if a <= tt < b or (kind == "hold" and i == len(holds) - 1 and tt >= a):
                 if kind == "hold": win[:] = sl[i]
                 else:
                     off = int(round(SW * eio((tt - a) / TR))); win[:, :SW - off] = sl[i][:, off:]; win[:, SW - off:] = sl[i + 1][:, :off]
@@ -332,7 +334,7 @@ def main():
     if problems: fail("; ".join(problems))
     name = f"{post['date']}-{post['slot']}-{post['field_key']}.mp4"
     out = os.path.join(ROOT, "docs", "phd", "videos", name); os.makedirs(os.path.dirname(out), exist_ok=True)
-    N, dur = encode(sdir, out, os.path.join(pdir, "check"))
+    N, dur = encode(sdir, out, os.path.join(pdir, "check"), post.get("open") == "positions")
     add_audio(out, dur)
     cap = caption(post); open(os.path.join(pdir, "caption.txt"), "w").write(cap)
     # 4:5 JPEGs of the 5 slides for carousel posts (create_carousel_post accepts collaborators; reels via the API do not)
