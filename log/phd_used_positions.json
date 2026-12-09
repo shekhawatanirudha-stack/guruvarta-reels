@@ -754,5 +754,113 @@
   "topic": "Autonomous vehicles: multi-stack handling and a hybrid safety architecture",
   "deadline": "2027-01-31",
   "link": "https://jobs.tum.de/stellen/24-multi-stack-handling-hybride-sicherheitsarchitektur-mwd"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": 1,
+  "field_key": "ai_cs",
+  "inst": "KTH Royal Institute of Technology",
+  "topic": "Quantum neural networks: training, interpretability and robustness",
+  "deadline": "2026-12-28",
+  "link": "https://www.kth.se/lediga-jobb/993221?l=en"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": 1,
+  "field_key": "ai_cs",
+  "inst": "Aalto University",
+  "topic": "Physics-enhanced ML digital twins for floating offshore wind turbines",
+  "deadline": "2026-12-28",
+  "link": "https://www.aalto.fi/en/open-positions/doctoral-researcher-in-physics-enhanced-machine-learning-for-floating-offshore-wind-digital-twins"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": 1,
+  "field_key": "ai_cs",
+  "inst": "Inria (EPIONE team)",
+  "topic": "Differentiable simulators for robust ultrasound AI models",
+  "deadline": "2026-12-30",
+  "link": "https://jobs.inria.fr/public/classic/en/offres/2026-10755"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": 1,
+  "field_key": "ai_cs",
+  "inst": "TU Delft (Control & Operations)",
+  "topic": "Drones that navigate by touch: tactile sensing for autonomous flight",
+  "deadline": "2026-12-31",
+  "link": "https://www.academictransfer.com/nl/jobs/365610/phd-positions-in-tactile-flight-autonomous-drone-navigation-through-touch"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": 1,
+  "field_key": "ai_cs",
+  "inst": "University of Sheffield",
+  "topic": "Neurosymbolic world models so robots recover from manipulation failures",
+  "deadline": "2027-01-13",
+  "link": "https://sheffield.ac.uk/machine-intelligence/phd-study"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": 1,
+  "field_key": "ai_cs",
+  "inst": "University of Amsterdam",
+  "topic": "Bayesian learning and deep learning to predict cardiac-surgery outcomes",
+  "deadline": "2027-01-15",
+  "link": "https://www.academictransfer.com/en/jobs/366090/phd-in-bayesian-statistics-and-deep-learning/"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "MPI Infection Biology (IMPRS-IDI)",
+  "topic": "5 PhDs in infection biology and immunology: malaria, macrophages, NK cells",
+  "deadline": "2026-12-18",
+  "link": "https://www.mpiib-berlin.mpg.de/en/imprs-idi-call"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "Linköping University",
+  "topic": "RNA condensates in immune cells and how they control antibody levels",
+  "deadline": "2026-12-18",
+  "link": "https://liu.se/en/work-at-liu/vacancies/30349"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "Wageningen University & Research",
+  "topic": "How soil microbes shape carbon-cycle feedbacks",
+  "deadline": "2027-01-04",
+  "link": "https://www.wur.nl/en/vacancy/phd-understanding-how-soil-microbial-composition-shapes-carbon-cycle-feedbacks"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "University of Exeter",
+  "topic": "How invasive species reshape habitats and biodiversity on the Isles of Scilly",
+  "deadline": "2027-01-07",
+  "link": "https://www.jobs.ac.uk/job/DTQ162/phd-studentship-how-do-invasive-non-native-species-transform-ecological"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "ETH Zurich (D-BSSE)",
+  "topic": "Single-cell atlas of early animals to trace how animal cell types began",
+  "deadline": "2027-01-15",
+  "link": "https://www.jobs.ethz.ch/job/view/JOPG_ethz_7vCViETkdfI5MwHMfC"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "IMPRS-µLife (MPI Marburg)",
+  "topic": "Fully funded PhD programme in microbiology, starting October 2027",
+  "deadline": "2027-01-31",
+  "link": "https://imprs-marburg.mpg.de/"
  }
 ]

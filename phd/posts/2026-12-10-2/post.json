@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-10",
+ "slot": 2,
+ "field_key": "biology",
+ "hook": "First closes 18 December: 6 funded biology PhDs in Europe, immunology to ecology.",
+ "hashtags": [
+  "#PhDPositions",
+  "#FundedPhD",
+  "#BiologyPhD",
+  "#Microbiology",
+  "#Immunology",
+  "#PhDinEurope",
+  "#Guruvarta"
+ ],
+ "positions": [
+  {
+   "flag": "DE",
+   "city": "Berlin",
+   "deadline": "2026-12-18",
+   "deadline_note": "23:59 CET",
+   "inst": "MPI Infection Biology (IMPRS-IDI)",
+   "topic": "5 PhDs in infection biology and immunology: malaria, macrophages, NK cells",
+   "salary": "TVöD Bund E13 · see official ad",
+   "link_short": "mpiib-berlin.mpg.de",
+   "link_full": "https://www.mpiib-berlin.mpg.de/en/imprs-idi-call"
+  },
+  {
+   "flag": "SE",
+   "city": "Linköping",
+   "deadline": "2026-12-18",
+   "inst": "Linköping University",
+   "topic": "RNA condensates in immune cells and how they control antibody levels",
+   "salary": "see official ad",
+   "link_short": "liu.se · vacancy 30349",
+   "link_full": "https://liu.se/en/work-at-liu/vacancies/30349"
+  },
+  {
+   "flag": "NL",
+   "city": "Wageningen",
+   "deadline": "2027-01-04",
+   "inst": "Wageningen University & Research",
+   "topic": "How soil microbes shape carbon-cycle feedbacks",
+   "salary": "€3,204–4,051/month gross",
+   "link_short": "wur.nl · soil microbes PhD",
+   "link_full": "https://www.wur.nl/en/vacancy/phd-understanding-how-soil-microbial-composition-shapes-carbon-cycle-feedbacks"
+  },
+  {
+   "flag": "UK",
+   "city": "Exeter",
+   "deadline": "2027-01-07",
+   "inst": "University of Exeter",
+   "topic": "How invasive species reshape habitats and biodiversity on the Isles of Scilly",
+   "salary": "tax-free stipend · see ad",
+   "link_short": "jobs.ac.uk · DTQ162",
+   "link_full": "https://www.jobs.ac.uk/job/DTQ162/phd-studentship-how-do-invasive-non-native-species-transform-ecological",
+   "note": "covers home fees: check eligibility"
+  },
+  {
+   "flag": "CH",
+   "city": "Basel",
+   "deadline": "2027-01-15",
+   "deadline_note": "rolling review",
+   "inst": "ETH Zurich (D-BSSE)",
+   "topic": "Single-cell atlas of early animals to trace how animal cell types began",
+   "salary": "see official ad",
+   "link_short": "jobs.ethz.ch · CELLOGENY",
+   "link_full": "https://www.jobs.ethz.ch/job/view/JOPG_ethz_7vCViETkdfI5MwHMfC"
+  },
+  {
+   "flag": "DE",
+   "city": "Marburg",
+   "deadline": "2027-01-31",
+   "inst": "IMPRS-µLife (MPI Marburg)",
+   "topic": "Fully funded PhD programme in microbiology, starting October 2027",
+   "salary": "65% TVöD E13 · see ad",
+   "link_short": "imprs-marburg.mpg.de",
+   "link_full": "https://imprs-marburg.mpg.de/"
+  }
+ ],
+ "title1": "the next 4 weeks"
+}

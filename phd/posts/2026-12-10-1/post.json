@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-10",
+ "slot": 1,
+ "field_key": "ai_cs",
+ "open": "positions",
+ "hook": "First closes 28 December: 6 funded AI & ML PhDs in Europe, salary shown.",
+ "hashtags": [
+  "#PhDPositions",
+  "#FundedPhD",
+  "#AIPhD",
+  "#MachineLearning",
+  "#ComputerSciencePhD",
+  "#PhDinEurope",
+  "#Guruvarta"
+ ],
+ "positions": [
+  {
+   "flag": "SE",
+   "city": "Stockholm",
+   "deadline": "2026-12-28",
+   "inst": "KTH Royal Institute of Technology",
+   "topic": "Quantum neural networks: training, interpretability and robustness",
+   "salary": "see official ad",
+   "link_short": "kth.se · job 993221",
+   "link_full": "https://www.kth.se/lediga-jobb/993221?l=en"
+  },
+  {
+   "flag": "FI",
+   "city": "Espoo",
+   "deadline": "2026-12-28",
+   "deadline_note": "23:59 Finnish time",
+   "inst": "Aalto University",
+   "topic": "Physics-enhanced ML digital twins for floating offshore wind turbines",
+   "salary": "approx. €3,000/month gross",
+   "link_short": "aalto.fi · open positions",
+   "link_full": "https://www.aalto.fi/en/open-positions/doctoral-researcher-in-physics-enhanced-machine-learning-for-floating-offshore-wind-digital-twins",
+   "note": "may be filled before the deadline"
+  },
+  {
+   "flag": "FR",
+   "city": "Sophia Antipolis",
+   "deadline": "2026-12-30",
+   "inst": "Inria (EPIONE team)",
+   "topic": "Differentiable simulators for robust ultrasound AI models",
+   "salary": "€2,300/month gross",
+   "link_short": "jobs.inria.fr · offer 2026-10755",
+   "link_full": "https://jobs.inria.fr/public/classic/en/offres/2026-10755",
+   "note": "security clearance (ZRR) may apply"
+  },
+  {
+   "flag": "NL",
+   "city": "Delft",
+   "deadline": "2026-12-31",
+   "inst": "TU Delft (Control & Operations)",
+   "topic": "Drones that navigate by touch: tactile sensing for autonomous flight",
+   "salary": "€3,204–4,051/month gross",
+   "link_short": "academictransfer.com · job 365610",
+   "link_full": "https://www.academictransfer.com/nl/jobs/365610/phd-positions-in-tactile-flight-autonomous-drone-navigation-through-touch"
+  },
+  {
+   "flag": "UK",
+   "city": "Sheffield",
+   "deadline": "2027-01-13",
+   "inst": "University of Sheffield",
+   "topic": "Neurosymbolic world models so robots recover from manipulation failures",
+   "salary": "£21,805/yr UKRI stipend",
+   "link_short": "sheffield.ac.uk · MI PhD study",
+   "link_full": "https://sheffield.ac.uk/machine-intelligence/phd-study",
+   "note": "project: neurosymbolic world models; check eligibility"
+  },
+  {
+   "flag": "NL",
+   "city": "Amsterdam",
+   "deadline": "2027-01-15",
+   "inst": "University of Amsterdam",
+   "topic": "Bayesian learning and deep learning to predict cardiac-surgery outcomes",
+   "salary": "€3,204–4,051/month gross",
+   "link_short": "academictransfer.com · job 366090",
+   "link_full": "https://www.academictransfer.com/en/jobs/366090/phd-in-bayesian-statistics-and-deep-learning/"
+  }
+ ]
+}
