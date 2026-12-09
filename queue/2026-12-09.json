@@ -106,7 +106,10 @@
     "hook": "physical stakes choice (220 or 219?), BIG_HOOK off, default card 2.3 s",
     "caption_style": "short + name line",
     "length": "30 s (short test, answer at 13.3 s)",
-    "posted": false
+    "posted": true,
+    "media_id": "17886025164541765",
+    "first_comment_id": "17875996200642915",
+    "posted_at": "2026-12-09T19:26:44+05:30"
   },
   {
     "slot": 8,
