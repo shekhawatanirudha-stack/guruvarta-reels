@@ -1,65 +1,68 @@
-# Insights 2026-12-08
+# Insights 2026-12-09
 
-Followers: 17 (7 Dec: 7, so +10 today, the best day so far). Needed: 9,983 in 17 days = about 587 a day.
-Data: Windsor cache, read about 22:50 IST. Today's reels are 1.5-19 hours old; totals will still grow.
-All 8 automated slots posted on time today (first full day). No failed builds or posts on this account.
-(Separate account: the guruvarta_phd posting run at 20:26 IST failed, Windsor token invalidated.)
+Followers: 47 (8 Dec: 17, so +30 today, best day so far). Needed: 9,953 in 16 days = about 622 a day.
+Data: Windsor cache, read about 23:00 IST. Today's reels are 1.5-19.5 hours old; totals will still grow.
+All 8 automated slots posted on time. No failed builds or posts on this account.
 
-## Today's reels (8 Dec)
+## Today's reels (9 Dec)
 
-| Reel | IST | Hook style | BIG_HOOK | Views | Reach | Likes | Com | Shr | Save | Avg watch | Skip <3 s |
+| Reel | IST | Hook style | Length | Views | Reach | Likes | Com | Shr | Save | Avg watch | Skip <3 s |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| #17 Rocket escape (JEE Adv 2017) | 08:57 | you/your world | on | 133 | 112 | 0 | 1* | 0 | 1 | 4.9 s | 77% |
-| #18 Baking soda, which won't fizz (JEE Adv 2013) | 10:42 | you/your world | off | 159 | 139 | 0 | 1* | 1 | 2 | 3.9 s | 76% |
-| #19 Red odds up or down (JEE Main 2018) | 12:27 | physical stakes | on | 111 | 84 | 1 | 1* | 1 | 0 | 3.4 s | 71% |
-| #20 Headless cockroach (NEET 2020) | 14:12 | physical stakes | off | 142 | 121 | 0 | 1* | 1 | 2 | 4.2 s | 80% |
-| #21 Weight half way down (NEET 2019) | 15:57 | you/your world | on | 142 | 123 | 0 | 1* | 1 | 2 | 3.0 s | 79% |
-| #22 1 g Li vs 1 g Ag (NEET 2020) | 17:41 | you/your hands | off | 132 | 117 | 2 | 1* | 2 | 1 | 3.6 s | 82% |
-| #23 Four solvers (JEE Adv 2013) | 19:28 | physical stakes | on | 124 | 102 | 0 | 1* | 2 | 1 | 3.1 s | 79% |
-| #24 Cell size vs O2 (NEST 2026) | 21:12 | physical stakes | off | 93 | 52 | 0 | 1* | 0 | 0 | 5.0 s | 69% |
-| Owner, by hand: "Best organic name reactions sheets by Dr. Anirudha" | 16:35 | free notes offer | - | 1,190 | 855 | 24 | 23 | 2 | 14 | 5.8 s | 60% |
+| #25 Lamp in pool, lit area (NEST 2024) | 08:57 | stakes | 45 s | 158 | 120 | 3 | 1* | 0 | 0 | 2.7 s | 72.7% |
+| #26 Charger copper vs zinc, IE2 (NEST 2024) | 10:41 | you/your world | 42 s | 165 | 130 | 1 | 1* | 0 | 1 | 2.5 s | 79.6% |
+| #27 Team of 4 + captain, 95 or 380 (JEE Adv 2016) | 12:27 | stakes | 32 s | 152 | 131 | 0 | 1* | 1 | 4 | 4.1 s | 62.9% |
+| #28 Mosquito bite, what enters (NEST 2025) | 14:12 | stakes | 34 s | 149 | 119 | 1 | 1* | 1 | 1 | 2.3 s | 80.2% |
+| #29 Lift 10 kg 1000 times, fat burned (JEE Main 2016) | 15:56 | stakes | 46 s | 164 | 107 | 2 | 1* | 0 | 1 | 3.8 s | 81.4% |
+| #30 Radiator at -6 C, glycol (AIEEE 2011) | 17:41 | you/your world | 46 s | 173 | 149 | 1 | 1* | 1 | 1 | 2.7 s | 78.4% |
+| #31 A x B subsets, 220 or 219 (JEE Main 2013) | 19:26 | stakes | 30 s | 160 | 135 | 0 | 1* | 0 | 1 | 2.4 s | 77.7% |
+| #32 Smoke and air sacs (NEET 2018) | 21:12 | stakes | 35 s | 158 | 122 | 0 | 1* | 2 | 2 | 3.3 s | 66.7% |
+| Owner's notes reel (8 Dec), lifetime | - | free PDF offer | - | 3,105 | 2,487 | 61 | 118 | 14 | 48 | 8.3 s | 57.6% |
 
-*own first comment only; no viewer answered any first-comment question (0 of 24 automated reels so far).
+*own first comment only. Viewer replies to first-comment questions: 0 of 32 automated reels so far
+(both the A/B/C/D style and the new "One word: which option?" style, n=4 each today).
 
-Earlier reels, updated totals: Monkey + rope 1,057, parabola 330, DNA 309, cyclic ethers 275, tower 273,
-blood group O 214, hydrogen series 211, lungs 192, Bayes 177, bulbs 145, other 5 Dec reels 153-165.
+8 Dec reels at about 40 h: 123-185 views (cell 185, baking soda 173, Li/Ag 167, four solvers 157, weight 157,
+cockroach 151, rocket 135, red balls 123). Monkey + rope (4 Dec, by hand) 1,071.
 
 ## What the numbers say
-- The owner's hand-posted notes reel beat every automated reel by about 8x in views, 20x in comments and 7x in
-  saves, with the lowest skip rate on the account (60%). 21 of its 23 comments are "Pdf": a free resource
-  that people must comment for is the strongest engagement lever we have. It most likely brought most of
-  today's +10 followers (follows per reel are not reported for reels, so this is an inference).
-  The three best reels ever (monkey 1,057, notes 1,190, notes 7 Dec 265 with 4 shares) were all posted by hand.
-- Automated reels are flat: 93-159 views at under 24 h, same as 7 Dec (142-180). Changing hooks inside the
-  same format has not moved reach in 4 days.
-- A/B big hook banner (n=4 each): skip 76.4% with banner vs 76.5% without; average watch 3.6 s vs 4.2 s.
-  No gain from the banner. Test ended.
-- Hook style (n=4 each): physical stakes choice skip 74.7% (69-80%) vs you/your-world 78.2% (76-82%).
-  Small lean to stakes; the two lowest skip rates today (cell 69%, red balls 71%) are both stakes hooks.
-- First comments: 0 viewer replies in 24 reels. The multiple-choice prompt is not working as a comment starter.
-- Frames: hook cards read well on a phone (large text, red stakes line). Below the card, with BIG_HOOK off,
-  the lower half is empty ruled paper for the first 3 s; with it on, the banner repeats the card's red line,
-  which adds nothing new. Answer reached at about 50-55% (22-25 s); with 3-5 s average watch almost nobody
-  sees it. Notebook text is still small on a phone. Safe zones: fine on all 8.
+- The owner's notes reel went from 1,190 to 3,105 views and 23 to 118 comments in a day (about 90 are "Pdf");
+  48 saves. It is still the only post that brings followers in numbers; the +30 today lines up with it.
+  About 40 "Pdf" comments since his last reply batch (8 Dec 23:43 IST) are unanswered, and two people
+  could not get the DM because of their message settings.
+- Automated reels are flat at 149-173 views in the first day, the same as 7 and 8 Dec. Small tweaks
+  (hook style, name line, length) move skip rate, not reach.
+- Length A/B (n=4 each, one day): short 30-35 s reels skip 71.9% vs 78.0% for 42-46 s; average watch is the
+  same in seconds (3.0 vs 2.9 s) so watch share is higher (9.3% vs 6.5%); views equal (155 vs 165).
+  Lean to short.
+- Hook style, 8-9 Dec (n=10 stakes, n=6 you/your-world): skip 74.8% vs 77.6%. The three lowest skip rates
+  of both days are stakes hooks (team+captain 62.9%, smoke 66.7%, lamp 72.7%). Stakes becomes the default.
+- Caption "Solved by Dr. Anirudha Shekhawat" line: no visible change in reach (149-173 vs 123-185); harmless, keep.
+- Saves are the only engagement automated reels earn (0-4 each); the best (#27, 4 saves) is the one whose
+  notebook ends in a clean worked answer that reads like a revision note.
+- Frames: hook cards are large and readable; for the first 3 s the lower 55% of the frame is still empty ruled
+  paper. The maths hook line "At most 1 boy: 95 or 380?" touches the card's edges at 0.5 s (too long).
+  Answers at 13-17 s on short reels, 23-25 s on long ones. Safe zones fine on all 8.
 
-## Do next (builds A and B for 9 Dec)
-1. BIG_HOOK = False in every script.py (banner A/B showed no skip gain and slightly lower watch time).
-2. Hook style: physical stakes choice on slots 1, 3, 4, 5, 7, 8; keep a you/your-world surprise on slots 2
-   and 6 so the comparison continues (stakes leads 74.7% vs 78.2% skip, n=4 each, not yet conclusive).
-3. Caption test, all slots: add the line "Solved by Dr. Anirudha Shekhawat" right after the hook line (the
-   owner's named notes reel is the top performer; a name signals a real teacher, not a content farm).
-   Keep the rest of the short caption.
-4. First comment test: replace the A/B/C/D list with a one-word ask, e.g. "One word: which option? Every
-   answer gets a reply." on odd slots; keep the current style on even slots. The reviewer replies to each.
-   (0 replies in 24 reels with the current style.)
-5. Length test: slots 3, 4, 7, 8 cut to 30-35 s (shorter P2 tips list, at most 3 tips; answer by 15-18 s).
-   Slots 1, 2, 5, 6 stay at about 45 s. Compare average watch as a share of length and skip rate.
-6. Collaborators: still none on reels (create_video_post drops them). Trial reels: still none (17 followers;
-   reach is already non-followers).
-7. Volume: keep all 8 slots (today was the first full day; reach per reel is flat, so each slot adds reach).
-   Series continues from log/series.json next_number (25).
+## Do next (builds A and B for 10 Dec)
+1. Hook: physical stakes choice on all 8 slots (stakes 74.8% vs 77.6% skip, n=10 vs 6). Keep the red stakes
+   line under 24 characters so it does not touch the card edges.
+2. Length: 30-35 s (at most 3 tips, answer by 15-18 s) on slots 2-8. Slot 1 stays at about 45 s as control.
+3. Carousel test, slot 6 (17:45): build B renders the slot-6 reel as usual, then cuts 4-5 slides with
+   `python3 engine/carousel_from_reel.py docs/videos/<file>.mp4 docs/carousels/<date>-6-<subject> <t...>`
+   (hook card ~1.5 s, diagram, worked steps + Answer line, tips page; look at every slide). Queue entry:
+   `"format": "carousel"`, `"images": ["carousels/<date>-6-<subject>/1.jpg", ...]`, keep `video` as fallback,
+   no collaborators. Caption first line: "Save this: <topic> PYQ in 4 slides" then the usual lines.
+   Why: saves are the one signal our content earns and the owner's study-material post has 48; a carousel is
+   a save-first format and Instagram reposts carousels to non-followers in feed. Compare reach and saves with
+   the slot-6 reels of 8-9 Dec (149 reach and 1 save each).
+4. First comment, all slots: "Got it before the pen did? Reply 1 for yes, 0 for no." (0 viewer replies in 32
+   reels with option-picking asks; a single digit is the lowest-effort reply).
+5. Caption: keep the short caption with the name line; add "Save it for revision." before the follow line.
+6. Volume: 7 reels + 1 carousel. Trial reels: still none. Collaborators: none (Instagram rejected 'guruvarta'
+   on the phd account on 8 Dec: "no access to that user").
+7. Series continues from log/series.json next_number (33).
 
 ## Owner levers (in the email)
-- The format that works is his own: real handwritten notes + "comment PDF" + his name. One such reel a day
-  from him is worth more than the 8 automated reels together on today's numbers.
-- 14 "Pdf" comments on the name-reactions reel are still unanswered (left for his DM + reply routine).
+- Reply to the ~40 open "Pdf" comments; ask people to follow first so the DM is not blocked.
+- Pin the notes reel; post one more notes/sheet reel of his own (physics or biology) the same way.
+- Check @guruvarta allows collab invites so carousel collabs can reach its 7k followers.

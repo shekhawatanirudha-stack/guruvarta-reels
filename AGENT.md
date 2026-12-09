@@ -20,6 +20,9 @@ Levers (use them, measure them, keep what works, drop what does not):
    in the Instagram app, so list them in the nightly email.
    NOTE (7 Dec): Windsor create_video_post no longer accepts collaborators; only create_image_post and
    create_carousel_post do. Do not set collaborators on reels until this changes.
+   NOTE (9 Dec): on the guruvarta_phd account a carousel with collaborators ["guruvarta"] was rejected by
+   Instagram ("no access to that user"). Leave collaborators off until the owner confirms @guruvarta allows
+   collab invites (public professional account, tags/mentions allowed from everyone).
 3. **Trial reels** (shown only to non-followers, auto-shared to followers if they perform): set
    `"trial": true` on 2 of the 8 reels a day to reach new people; the reviewer adjusts the share.
 4. **First comment**: every post gets a first comment from the account that invites answers
@@ -32,13 +35,17 @@ Levers (use them, measure them, keep what works, drop what does not):
    move subjects between slots, and propose extra slots or new times to the owner by email. Posting runs
    exist for 8 slots; anything beyond needs the owner.
 8. **Formats**: shorter reels (30-45 s) if watch time is low; Hinglish versions if Indian viewers respond;
-   a weekly "formula sheet" carousel for saves (create_carousel_post with JPEG pages rendered by the engine).
+   carousels for saves (create_carousel_post with 4:5 JPEG slides; `engine/carousel_from_reel.py` cuts them
+   from a rendered reel: `python3 engine/carousel_from_reel.py docs/videos/<file>.mp4 docs/carousels/<name> <t1> <t2> ...`,
+   times = hook card ~1.5 s, diagram, worked steps + answer, tips page; check every slide before pushing).
 9. **Profile**: suggest bio, highlights and pinned-reel changes to the owner by email (the system cannot
    edit the profile).
 
 Queue entry fields the posting run honours: `video`, `caption`, `posted`, `skip` (post nothing),
 `trial` (post as a Trial Reel with graduation SS_PERFORMANCE), `collaborators` (list of usernames),
 `first_comment` (text posted as the first comment right after publishing).
+`format: "carousel"` with `images` (list of `carousels/<name>/<i>.jpg` paths under `docs/`) posts a carousel
+instead of the reel; keep `video` as the fallback.
 
 ## Daily slots (India time, IST = UTC+5:30): 8 reels, 2 per subject, every 1 h 45 min
 
@@ -117,6 +124,10 @@ Maths: JEE Main, JEE Advanced, NEST. Biology: NEET, NEST.
    (always set is_ai_generated: Instagram only accepts the AI label when the post is created).
    If the entry has `"skip": true`, post nothing. If `"trial": true`, add
    `"trial_params": {"graduation_strategy": "SS_PERFORMANCE"}`. If `collaborators` is set, pass it.
+   If the entry has `"format": "carousel"`: use `create_carousel_post` instead, with `image_urls` = the Pages URLs
+   of `images` in order (`https://shekhawatanirudha-stack.github.io/guruvarta-reels/<image>`; check the first one
+   answers), `caption`, `collaborators` if set, `is_ai_generated: true` (no trial). If the carousel call fails,
+   post `video` as a normal reel and note it in the entry.
 5. If `first_comment` is set, post it with `create_comment` on the new media id.
 6. Set `posted: true` with the returned media id, commit, push. Notify the owner with the permalink.
 
