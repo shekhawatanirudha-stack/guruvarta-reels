@@ -250,5 +250,33 @@
   "exam": "NEET 2017",
   "topic": "organisms found in extreme saline conditions",
   "answer": "B: Archaebacteria"
+ },
+ {
+  "date": "2026-12-10",
+  "subject": "physics",
+  "exam": "NEET 2019 (5 May)",
+  "topic": "soap bubble r=1 mm, T=2.5e-2 N/m, excess pressure equals water depth Z0",
+  "answer": "A: 1 cm"
+ },
+ {
+  "date": "2026-12-10",
+  "subject": "chemistry",
+  "exam": "JEE Main 2014 (6 April, offline)",
+  "topic": "O2:N2 mass ratio 1:4, ratio of number of molecules",
+  "answer": "B: 7:32"
+ },
+ {
+  "date": "2026-12-10",
+  "subject": "maths",
+  "exam": "JEE Main 2019, 9 Jan Shift 1",
+  "topic": "two cards with replacement, X aces, P(X=1)+P(X=2)",
+  "answer": "D: 25/169"
+ },
+ {
+  "date": "2026-12-10",
+  "subject": "biology",
+  "exam": "NEST 2025",
+  "topic": "250 bacteria, 3 h, 0.01 mL into 9.99 mL, 0.1 mL plated gives 102 colonies, doubling time",
+  "answer": "A: 15 minutes"
  }
 ]

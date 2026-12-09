@@ -50,5 +50,64 @@
     "caption_style": "short + name line + save line",
     "length": "32 s (short, answer at 14.7 s)",
     "posted": false
+  },
+  {
+    "slot": 5,
+    "ist": "16:00",
+    "subject": "physics",
+    "exam": "NEET 2019 (5 May)",
+    "video": "videos/2026-12-10-5-physics.mp4",
+    "caption": "A 1 mm soap bubble. Its inside pressure equals how deep in water: 1 cm or 1 m?\nSolved by Dr. Anirudha Shekhawat\n\nNEET 2019 PYQ #37 of 100. Answer in the video.\nSave it for revision.\nFollow for #38 next.\n\n#NEET #NEET2019 #physics #surfacetension #fluids #PYQ #JEEMain #NEETphysics #Guruvarta",
+    "first_comment": "Got it before the pen did? Reply 1 for yes, 0 for no.",
+    "hook": "physical stakes choice (1 cm or 1 m of water?), BIG_HOOK off, default card 2.3 s",
+    "caption_style": "short + name line + save line",
+    "length": "32 s (short, answer at 14.6 s)",
+    "posted": false
+  },
+  {
+    "slot": 6,
+    "ist": "17:45",
+    "subject": "chemistry",
+    "exam": "JEE Main 2014 (6 April, offline)",
+    "video": "videos/2026-12-10-6-chemistry.mp4",
+    "format": "carousel",
+    "images": [
+      "carousels/2026-12-10-6-chemistry/1.jpg",
+      "carousels/2026-12-10-6-chemistry/2.jpg",
+      "carousels/2026-12-10-6-chemistry/3.jpg",
+      "carousels/2026-12-10-6-chemistry/4.jpg"
+    ],
+    "caption": "Save this: mole concept PYQ in 4 slides\nO2 and N2 in one jar, mass ratio 1:4. Molecules: 1:4 or 7:32?\nSolved by Dr. Anirudha Shekhawat\n\nJEE Main 2014 PYQ #38 of 100. Swipe for the answer.\nMethod: divide each mass by its molar mass, then compare.\nSave it for revision.\nFollow for #39 next.\n\n#JEEMain #JEE #chemistry #moleconcept #stoichiometry #PYQ #NEET #IITJEE #Guruvarta",
+    "first_comment": "Got it before the pen did? Reply 1 for yes, 0 for no.",
+    "hook": "physical stakes choice (molecules: 1:4 or 7:32?), BIG_HOOK off, default card 2.3 s",
+    "caption_style": "carousel save-first line + short + name line + save line",
+    "length": "carousel 4 slides (hook 1.5 s, diagram 5.0 s, worked answer 17.8 s, tips 24.6 s); fallback reel 32 s, answer at 14.4 s",
+    "posted": false
+  },
+  {
+    "slot": 7,
+    "ist": "19:30",
+    "subject": "maths",
+    "exam": "JEE Main 2019, 9 Jan Shift 1",
+    "video": "videos/2026-12-10-7-maths.mp4",
+    "caption": "Draw a card, put it back, draw again. At least one ace: 25/169 or 26/169?\nSolved by Dr. Anirudha Shekhawat\n\nJEE Main 2019 PYQ #39 of 100. Answer in the video.\nSave it for revision.\nFollow for #40 next.\n\n#JEEMain #JEE #maths #probability #JEEMain2019 #PYQ #IITJEE #Guruvarta",
+    "first_comment": "Got it before the pen did? Reply 1 for yes, 0 for no.",
+    "hook": "physical stakes choice (25/169 or 26/169?), BIG_HOOK off, default card 2.3 s",
+    "caption_style": "short + name line + save line",
+    "length": "32 s (short, answer at 15.2 s)",
+    "posted": false
+  },
+  {
+    "slot": 8,
+    "ist": "21:15",
+    "subject": "biology",
+    "exam": "NEST 2025",
+    "video": "videos/2026-12-10-8-biology.mp4",
+    "caption": "250 bacteria become a million per mL in 3 hours. Doubling: 15 or 40 min?\nSolved by Dr. Anirudha Shekhawat\n\nNEST 2025 PYQ #40 of 100. Answer in the video.\nSave it for revision.\nFollow for #41 next.\n\n#NEST #NEST2025 #biology #microbiology #bacterialgrowth #PYQ #NEET #NEETbiology #Guruvarta",
+    "first_comment": "Got it before the pen did? Reply 1 for yes, 0 for no.",
+    "hook": "physical stakes choice (doubling: 15 or 40 min?), BIG_HOOK off, default card 2.3 s",
+    "caption_style": "short + name line + save line",
+    "length": "33 s (short, answer at 15.7 s)",
+    "posted": false
   }
 ]
