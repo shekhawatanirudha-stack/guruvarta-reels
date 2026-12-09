@@ -222,5 +222,33 @@
   "exam": "NEET 2018",
   "topic": "lung conditions in asthma and emphysema respectively",
   "answer": "C: inflammation of bronchioles; decreased respiratory surface"
+ },
+ {
+  "date": "2026-12-10",
+  "subject": "physics",
+  "exam": "JEE Main 2019, 12 Jan Shift 1",
+  "topic": "jet heard at 60 deg above ground but seen overhead, speed of plane",
+  "answer": "C: v/2"
+ },
+ {
+  "date": "2026-12-10",
+  "subject": "chemistry",
+  "exam": "NEET 2019 (5 May)",
+  "topic": "moles of H2 to make 20 mol NH3 by Haber's process",
+  "answer": "A: 30"
+ },
+ {
+  "date": "2026-12-10",
+  "subject": "maths",
+  "exam": "NEST 2026 (Mathematics Q13)",
+  "topic": "lift from ground with 10 passengers, 15 floors, at most one gets off per floor",
+  "answer": "A: 15!/(5! x 15^10)"
+ },
+ {
+  "date": "2026-12-10",
+  "subject": "biology",
+  "exam": "NEET 2017",
+  "topic": "organisms found in extreme saline conditions",
+  "answer": "B: Archaebacteria"
  }
 ]

@@ -1,0 +1,54 @@
+[
+  {
+    "slot": 1,
+    "ist": "09:00",
+    "subject": "physics",
+    "exam": "JEE Main 2019, 12 Jan Shift 1",
+    "video": "videos/2026-12-10-1-physics.mp4",
+    "caption": "You hear a jet at 60°, but it is right overhead. Speed: v/2 or √3v/2?\nSolved by Dr. Anirudha Shekhawat\n\nJEE Main 2019 PYQ #33 of 100. Answer in the video.\nSave it for revision.\nFollow for #34 next.\n\n#JEEMain #JEE #physics #sound #kinematics #PYQ #NEET #IITJEE #Guruvarta",
+    "first_comment": "Got it before the pen did? Reply 1 for yes, 0 for no.",
+    "hook": "physical stakes choice (jet speed: v/2 or √3v/2?), BIG_HOOK off, default card 2.3 s",
+    "caption_style": "short + name line + save line",
+    "length": "43 s (control, answer at 21.1 s)",
+    "posted": false
+  },
+  {
+    "slot": 2,
+    "ist": "10:45",
+    "subject": "chemistry",
+    "exam": "NEET 2019 (5 May)",
+    "video": "videos/2026-12-10-2-chemistry.mp4",
+    "caption": "20 moles of ammonia by Haber's process. H₂ needed: 30 or 40 moles?\nSolved by Dr. Anirudha Shekhawat\n\nNEET 2019 PYQ #34 of 100. Answer in the video.\nSave it for revision.\nFollow for #35 next.\n\n#NEET #NEET2019 #chemistry #moleconcept #stoichiometry #habersprocess #PYQ #JEEMain #Guruvarta",
+    "first_comment": "Got it before the pen did? Reply 1 for yes, 0 for no.",
+    "hook": "physical stakes choice (H₂ needed: 30 or 40?), BIG_HOOK off, default card 2.3 s",
+    "caption_style": "short + name line + save line",
+    "length": "30 s (short, answer at 12.7 s)",
+    "posted": false
+  },
+  {
+    "slot": 3,
+    "ist": "12:30",
+    "subject": "maths",
+    "exam": "NEST 2026 (Mathematics Q13)",
+    "video": "videos/2026-12-10-3-maths.mp4",
+    "caption": "A lift with 10 people, 15 floors. All get off on different floors: 2% or 20%?\nSolved by Dr. Anirudha Shekhawat\n\nNEST 2026 PYQ #35 of 100. Answer in the video.\nSave it for revision.\nFollow for #36 next.\n\n#NEST #NEST2026 #maths #probability #permutationandcombination #PYQ #JEE #Guruvarta",
+    "first_comment": "Got it before the pen did? Reply 1 for yes, 0 for no.",
+    "hook": "physical stakes choice (chance: 2% or 20%?), BIG_HOOK off, default card 2.3 s",
+    "caption_style": "short + name line + save line",
+    "length": "34 s (short, answer at 16.4 s)",
+    "posted": false
+  },
+  {
+    "slot": 4,
+    "ist": "14:15",
+    "subject": "biology",
+    "exam": "NEET 2017",
+    "video": "videos/2026-12-10-4-biology.mp4",
+    "caption": "A lake saltier than the sea. Most cells shrivel. Who survives the salt?\nSolved by Dr. Anirudha Shekhawat\n\nNEET 2017 PYQ #36 of 100. Answer in the video.\nSave it for revision.\nFollow for #37 next.\n\n#NEET #NEET2017 #biology #NEETbiology #archaebacteria #biologicalclassification #PYQ #Guruvarta",
+    "first_comment": "Got it before the pen did? Reply 1 for yes, 0 for no.",
+    "hook": "physical stakes choice (who survives the salt?), BIG_HOOK off, default card 2.3 s",
+    "caption_style": "short + name line + save line",
+    "length": "32 s (short, answer at 14.7 s)",
+    "posted": false
+  }
+]
