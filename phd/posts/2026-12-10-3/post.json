@@ -1,0 +1,84 @@
+{
+ "date": "2026-12-10",
+ "slot": 3,
+ "field_key": "chemistry",
+ "open": "positions",
+ "hook": "First closes 31 December: 6 funded chemistry PhDs in Europe, CO2 capture to cancer drugs.",
+ "hashtags": [
+  "#PhDPositions",
+  "#FundedPhD",
+  "#ChemistryPhD",
+  "#Electrochemistry",
+  "#MedicinalChemistry",
+  "#PhDinEurope",
+  "#Guruvarta"
+ ],
+ "positions": [
+  {
+   "flag": "DE",
+   "city": "Berlin",
+   "deadline": "2026-12-31",
+   "inst": "Fritz Haber Institute (Max Planck)",
+   "topic": "Operando electrochemistry: reducing CO2 directly inside carbon-capture liquids",
+   "salary": "see official ad",
+   "link_short": "mpg.de · job 27053427",
+   "link_full": "https://www.mpg.de/27053427/phd-position4"
+  },
+  {
+   "flag": "UK",
+   "city": "Oxford",
+   "deadline": "2027-01-06",
+   "deadline_note": "12:00 noon UK time",
+   "inst": "University of Oxford (Chemistry)",
+   "topic": "Smart paramagnetic hybrid nanoparticles for clinical and environmental sensing",
+   "salary": "£21,805 p.a. stipend",
+   "link_short": "jobs.ac.uk · job DTE933",
+   "link_full": "https://www.jobs.ac.uk/job/DTE933/dphil-studentship-in-chemistry-clinically-and-environmentally-responsive-hybrid",
+   "note": "check eligibility"
+  },
+  {
+   "flag": "SE",
+   "city": "Umeå",
+   "deadline": "2027-01-10",
+   "inst": "Umeå University",
+   "topic": "Biophysical chemistry: the structural dynamics behind membrane protein transport",
+   "salary": "see official ad",
+   "link_short": "umu.se · job 997206",
+   "link_full": "https://www.umu.se/en/work-with-us/open-positions/phd-position-in-chemistry-with-a-specialization-in-biophysical-chemistry_997206/"
+  },
+  {
+   "flag": "NL",
+   "city": "Groningen",
+   "deadline": "2027-01-12",
+   "deadline_note": "23:59 Dutch time",
+   "inst": "University of Groningen",
+   "topic": "Trehalose-based PET tracers to detect tuberculosis",
+   "salary": "€3,204–4,051/month gross",
+   "link_short": "werkenbij.rug.nl · job 2659",
+   "link_full": "https://werkenbij.rug.nl/vacature/phd-position-in-development-of-novel-trehalose-based-radiopharmaceuticals-for-in-vivo-tuberculosis-detection-with-positron-emission-tomography-2659/?lang=en"
+  },
+  {
+   "flag": "CH",
+   "city": "Zurich",
+   "deadline": "2027-01-15",
+   "deadline_note": "rolling review",
+   "inst": "ETH Zurich (Chemistry)",
+   "topic": "Small molecules that block a cancer-linked protein interaction",
+   "salary": "see official ad",
+   "link_short": "jobs.ethz.ch · kWo9j3eN",
+   "link_full": "https://jobs.ethz.ch/job/view/JOPG_ethz_kWo9j3eNdKldYQaTvm",
+   "note": "may be filled before the deadline"
+  },
+  {
+   "flag": "UK",
+   "city": "Norwich",
+   "deadline": "2027-02-24",
+   "inst": "University of East Anglia",
+   "topic": "Gold nanocluster catalysts that work inside living cells",
+   "salary": "£20,409 stipend",
+   "link_short": "jobs.ac.uk · job DTM890",
+   "link_full": "https://www.jobs.ac.uk/job/DTM890/phd-studentship-n-heterocyclic-carbene-stabilised-gold-nanoclusters-for",
+   "note": "check eligibility"
+  }
+ ]
+}
