@@ -1,0 +1,84 @@
+{
+ "date": "2026-12-11",
+ "slot": 2,
+ "field_key": "biology",
+ "open": "positions",
+ "hook": "First closes 16 December: 6 funded biology PhDs in Europe, viruses to neurons.",
+ "hashtags": [
+  "#PhDPositions",
+  "#FundedPhD",
+  "#BiologyPhD",
+  "#Microbiology",
+  "#Neuroscience",
+  "#PhDinEurope",
+  "#Guruvarta"
+ ],
+ "positions": [
+  {
+   "flag": "NL",
+   "city": "Amsterdam",
+   "deadline": "2026-12-16",
+   "inst": "Amsterdam UMC (VirION network)",
+   "topic": "How viruses rewire peroxisomes: multi-omics and drug screens in iPSC cells",
+   "salary": "€3,217–4,077/month gross",
+   "link_short": "academictransfer · 365629",
+   "link_full": "https://www.academictransfer.com/en/jobs/365629/msca-dn-phd-position-dc3-to-study-inter-organelle-crosstalk-in-viral-infections",
+   "note": "MSCA mobility rule applies: check eligibility"
+  },
+  {
+   "flag": "UK",
+   "city": "Glasgow",
+   "deadline": "2027-01-04",
+   "deadline_note": "23:45 UK time",
+   "inst": "Univ. of Glasgow / QUB Belfast",
+   "topic": "How gut microbes evolve under repeated pathogen attack",
+   "salary": "see official ad",
+   "link_short": "gla.ac.uk · NorthWest Bio DTP",
+   "link_full": "https://www.gla.ac.uk/postgraduate/doctoraltraining/northwestbio/projects/bioscience/rachelwheatley/",
+   "note": "UK home applicants only in this round"
+  },
+  {
+   "flag": "UK",
+   "city": "Edinburgh",
+   "deadline": "2027-01-06",
+   "deadline_note": "12 noon GMT",
+   "inst": "University of Edinburgh",
+   "topic": "Darwin Trust studentship in a biology lab of your choice",
+   "salary": "see official ad",
+   "link_short": "biology.ed.ac.uk · Darwin Trust",
+   "link_full": "https://biology.ed.ac.uk/darwintrust/phdstudenships/edinburgh",
+   "note": "contact a matching supervisor first"
+  },
+  {
+   "flag": "CH",
+   "city": "Basel",
+   "deadline": "2027-01-15",
+   "inst": "ETH Zurich (D-BSSE) with PSI",
+   "topic": "Bone-marrow organoids on a chip to test the safety of radioactive cancer drugs",
+   "salary": "see official ad",
+   "link_short": "jobs.ethz.ch · bone marrow chip",
+   "link_full": "https://jobs.ethz.ch/job/view/JOPG_ethz_y6i3YSsaS9kdMURF6C"
+  },
+  {
+   "flag": "DE",
+   "city": "Tübingen",
+   "deadline": "2027-01-18",
+   "inst": "MPI for Biology Tübingen (IMPRS)",
+   "topic": "IMPRS 'From Molecules to Organisms': PhDs at MPI Biology and the Friedrich Miescher Lab",
+   "salary": "see official ad",
+   "link_short": "phd.tuebingen.mpg.de · IMPRS",
+   "link_full": "https://www.phd.tuebingen.mpg.de/3849/Apply-to-IMPRS"
+  },
+  {
+   "flag": "NL",
+   "city": "Amsterdam",
+   "deadline": "2027-01-31",
+   "inst": "Vrije Universiteit Amsterdam (CNCR)",
+   "topic": "How brain chemicals tune human neurons, studied in live human brain tissue",
+   "salary": "€3,204–4,051/month gross",
+   "link_short": "academictransfer · 366170",
+   "link_full": "https://www.academictransfer.com/en/jobs/366170/phd-position-in-human-neuroscience-neuromodulation-of-human-pyramidal-neurons/",
+   "note": "ad also names 1 Feb 2027: apply by 31 Jan"
+  }
+ ]
+}

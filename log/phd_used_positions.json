@@ -970,5 +970,113 @@
   "topic": "Fully funded 4-year economics PhD programme, no tuition fees, 2027 entry",
   "deadline": "2027-01-31",
   "link": "https://www.su.se/english/divisions/department-of-economics/education/courses-and-programmes/applying-to-the-phd-programme-in-economics"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": 1,
+  "field_key": "ai_cs",
+  "inst": "KTH Royal Institute of Technology (FLOW)",
+  "topic": "Probabilistic machine learning for turbulent, electrically charged flows",
+  "deadline": "2026-12-21",
+  "link": "https://www.kth.se/lediga-jobb/982870?l=en"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": 1,
+  "field_key": "ai_cs",
+  "inst": "Delft University of Technology",
+  "topic": "Machine learning descriptors linking steel microstructures to their properties",
+  "deadline": "2027-01-04",
+  "link": "https://www.academictransfer.com/en/jobs/365745/phd-position-statistical-and-machine-learning-descriptors-for-metallic-microstructures/"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": 1,
+  "field_key": "ai_cs",
+  "inst": "Inria Côte d'Azur (STARS team)",
+  "topic": "Video AI that detects non-verbal cues in clinical videos to support autism diagnosis",
+  "deadline": "2027-01-04",
+  "link": "https://jobs.inria.fr/public/classic/en/offres/2026-10787"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": 1,
+  "field_key": "ai_cs",
+  "inst": "University College London (EEE)",
+  "topic": "Open-ended world models for emergent multi-agent AI behaviour",
+  "deadline": "2027-01-08",
+  "link": "https://www.ucl.ac.uk/engineering/4-year-fully-funded-studentship-open-ended-world-modelling-emergent-multi-agent-behaviour"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": 1,
+  "field_key": "ai_cs",
+  "inst": "KTH Royal Institute of Technology (CS)",
+  "topic": "How neural networks keep learning without forgetting, with a year in Tokyo",
+  "deadline": "2027-01-29",
+  "link": "https://www.kth.se/lediga-jobb/992140?l=en"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": 1,
+  "field_key": "ai_cs",
+  "inst": "Tilburg University (CSAI)",
+  "topic": "Deep learning on chip microscope images to rebuild circuits and spot hardware Trojans",
+  "deadline": "2027-01-31",
+  "link": "https://www.academictransfer.com/en/jobs/365894/phd-researcher-on-ai-assisted-reverse-engineering-of-integrated-circuits-1-fte/"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "Amsterdam UMC (VirION network)",
+  "topic": "How viruses rewire peroxisomes: multi-omics and drug screens in iPSC cells",
+  "deadline": "2026-12-16",
+  "link": "https://www.academictransfer.com/en/jobs/365629/msca-dn-phd-position-dc3-to-study-inter-organelle-crosstalk-in-viral-infections"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "Univ. of Glasgow / QUB Belfast",
+  "topic": "How gut microbes evolve under repeated pathogen attack",
+  "deadline": "2027-01-04",
+  "link": "https://www.gla.ac.uk/postgraduate/doctoraltraining/northwestbio/projects/bioscience/rachelwheatley/"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "University of Edinburgh",
+  "topic": "Darwin Trust studentship in a biology lab of your choice",
+  "deadline": "2027-01-06",
+  "link": "https://biology.ed.ac.uk/darwintrust/phdstudenships/edinburgh"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "ETH Zurich (D-BSSE) with PSI",
+  "topic": "Bone-marrow organoids on a chip to test the safety of radioactive cancer drugs",
+  "deadline": "2027-01-15",
+  "link": "https://jobs.ethz.ch/job/view/JOPG_ethz_y6i3YSsaS9kdMURF6C"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "MPI for Biology Tübingen (IMPRS)",
+  "topic": "IMPRS 'From Molecules to Organisms': PhDs at MPI Biology and the Friedrich Miescher Lab",
+  "deadline": "2027-01-18",
+  "link": "https://www.phd.tuebingen.mpg.de/3849/Apply-to-IMPRS"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "Vrije Universiteit Amsterdam (CNCR)",
+  "topic": "How brain chemicals tune human neurons, studied in live human brain tissue",
+  "deadline": "2027-01-31",
+  "link": "https://www.academictransfer.com/en/jobs/366170/phd-position-in-human-neuroscience-neuromodulation-of-human-pyramidal-neurons/"
  }
 ]
