@@ -1,0 +1,23 @@
+{"title": "Periodic trends on one page", "subject": "Chemistry", "exams": "JEE Main + NEET", "number": 1,
+ "blocks": [
+  {"head": "The six trends (left to right across a period | top to bottom down a group)", "color": "#1f6feb", "w0": 0.3, "rows": [
+   ["Atomic radius", "<font color='#d0392f'>decreases →</font> (more protons pull the same shell in) | <font color='#1f8a4c'>increases ↓</font> (new shell added)"],
+   ["Ionisation energy", "<font color='#1f8a4c'>increases →</font> | <font color='#d0392f'>decreases ↓</font> (outer electron further away, more shielded)"],
+   ["Electron gain enthalpy", "<font color='#1f8a4c'>more negative →</font> | <font color='#d0392f'>less negative ↓</font>"],
+   ["Electronegativity", "<font color='#1f8a4c'>increases →</font> | <font color='#d0392f'>decreases ↓</font>; F is the highest (4.0, Pauling)"],
+   ["Metallic character", "<font color='#d0392f'>decreases →</font> | <font color='#1f8a4c'>increases ↓</font>"],
+   ["Nature of oxides", "basic (Na<sub>2</sub>O, MgO) → amphoteric (Al<sub>2</sub>O<sub>3</sub>) → acidic (SO<sub>3</sub>, Cl<sub>2</sub>O<sub>7</sub>) across period 3"]]},
+  {"head": "Exceptions they ask again and again", "color": "#6d3fc4", "items": [
+   "<b>IE: Be > B and N > O.</b> Be has a full 2s<super>2</super>; N has a half-filled 2p<super>3</super>. Both are extra stable.",
+   "<b>Most negative electron gain: Cl, not F.</b> F is so small that the added electron is repelled by its crowded 2p shell.",
+   "<b>Radius: Ga ≈ Al (Ga slightly smaller).</b> The 10 d-electrons shield poorly, so Ga's outer shell is pulled in.",
+   "<b>Noble gases:</b> highest IE in their period; electron gain enthalpy is positive.",
+   "<b>Ions:</b> cation < atom < anion. For the same number of electrons (isoelectronic), more protons = smaller: Al<super>3+</super> < Mg<super>2+</super> < Na<super>+</super> < F<super>−</super> < O<super>2−</super>."]},
+  {"head": "Memory hooks", "color": "#e07a10", "items": [
+   "Everything that measures <b>pull on electrons</b> (IE, EN, electron gain) goes UP to the top right (towards F).",
+   "Everything that measures <b>size or metal nature</b> goes UP to the bottom left (towards Cs/Fr).",
+   "A new shell (going down) beats extra protons (going across). That is why Cl > C in size."]}],
+ "pyq": {"exam": "JEE Main 2020 (8 Jan, Shift 2)", "q": "The increasing order of the atomic radii of C, O, F, Cl and Br is:",
+  "steps": ["Period 2, left to right shrinks: F < O < C.", "Group 17, top to bottom grows: F < Cl < Br.", "Cl has one more shell than C, so Cl > C."],
+  "answer": "F < O < C < Cl < Br"},
+ "tips": ["Revise it the night before a test.", "Learn the exceptions box: it decides the tricky options.", "Try the PYQ again without looking."]}

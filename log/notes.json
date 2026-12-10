@@ -1,0 +1,22 @@
+[
+ {
+  "number": 1,
+  "date": "2026-12-11",
+  "title": "Periodic trends on one page",
+  "subject": "Chemistry",
+  "exams": "JEE Main + NEET",
+  "chapter": "chemistry: classification of elements and periodicity",
+  "pdf": "2026-12-11-periodic-trends.pdf",
+  "pyq": "JEE Main 2020, 8 Jan Shift 2"
+ },
+ {
+  "number": 2,
+  "date": "2026-12-11",
+  "title": "Shapes of molecules on one page",
+  "subject": "Chemistry",
+  "exams": "JEE Main + NEET",
+  "chapter": "chemistry: chemical bonding (VSEPR shapes)",
+  "pdf": "2026-12-11-molecule-shapes.pdf",
+  "pyq": "NEET 2016"
+ }
+]

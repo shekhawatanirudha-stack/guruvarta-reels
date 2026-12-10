@@ -15,6 +15,9 @@ def follow_end(t):
                                        fc="#f3e7b6", ec="none", alpha=.85 * k, zorder=22))
     lines = [("Found this useful?", 46, BLACK, "Kb", 0.3), ("Follow Guruvarta for", 44, INKB, "K", 0.9),
              ("one PYQ a day: JEE,", 44, INKB, "K", 1.5), ("NEET and NEST.", 44, INKB, "K", 2.0)]
+    if globals().get("END_LINES"):   # notes reels: e.g. ["Comment PDF", "for the free notes.", "Follow for", "tomorrow's sheet."]
+        e = END_LINES
+        lines = [(e[0], 46, RED, "Kb", 0.3)] + [(s_, 44, INKB, "K", .9 + .55 * i) for i, s_ in enumerate(e[1:4])]
     for i, (s, px, c, f, dt) in enumerate(lines):
         t0 = FOLLOW + dt; wp = min(1, max(0, (t - t0) / max(.4, len(s) * CPS)))
         if wp > 0: txt(440, y0 + 70 + 66 * i, s, px, c, 1, font=f, wipe=wp)

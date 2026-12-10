@@ -1,5 +1,50 @@
 # Guruvarta daily reels: instructions for the automated runs
 
+## NEW PLAN (owner's decision, 11 Dec 2026): 2 notes reels a day, each with a free PDF
+
+The 8-a-day PYQ reels are STOPPED (posting runs 1-4 and builds A/B are switched off). guruvarta_classes now posts
+**two notes reels a day**, and each one has a free one-page PDF. This section overrides everything below it. The older sections
+stay only as a reference for the engine (script.py/panel.py format, safe zones, build.sh).
+
+Why: 40 automated PYQ reels stayed at 110-230 views each. The owner's own notes reel (8 Dec) got 3,300+ views, 49 saves,
+133 comments ("Pdf") and nearly all new followers. A resource people can keep works; solved single questions did not.
+
+**Slots (IST):** slot 1 at 11:00, slot 2 at 19:00. Use two different subjects each day, rotating
+physics -> chemistry -> maths -> biology (biology is NEET-only, maths is JEE-only). Pick the highest-yield chapters first.
+
+**Each notes post =**
+1. A sheet reel, 40-45 s: copy `reels/2026-12-11-2-chemistry/` (or `reels/2026-12-11-6-chemistry/`) to
+   `reels/<date>-notes-<n>-<slug>/`. The notebook writes a dense, colour-coded one-page summary of ONE chapter (formulas, rules,
+   exceptions, traps, 10-14 lines; LH 56, NB_YMIN 520, short 980x400 panel that animates the line being written), then ONE
+   verified PYQ solved with the sheet in 2-3 lines and an `Answer:` line (id `ans`). The hook card reads "<Chapter> / on one page /
+   Screenshot this" (last line under 22 characters), with the chapter's key picture already on the card. Keep `P2` and
+   `END_LINES` exactly as in those examples ("Want this page as a PDF? / Comment PDF below / Free download: link in bio
+   (Notes page) / A new one-page sheet every day"; END_LINES "Comment PDF / for the free notes. / Follow Guruvarta for /
+   a new sheet daily."). `NEXT_TXT = "Tomorrow:  a new sheet  →"`. Render with
+   `./build.sh reels/<folder> docs/videos/<date>-notes-<n>-<slug>.mp4` and check the hook, a busy middle frame, the answer frame
+   and the end card first (safe zones: nothing in the bottom 480 px or right 120 px).
+2. A PDF: write `notes/<date>-<slug>.json` (see the two 11 Dec examples: title, subject, exams, number, blocks, pyq, tips; the PDF
+   may hold MORE than the reel: extra rows, memory hooks, the full PYQ with options), then run
+   `python3 engine/notes_pdf.py notes/<date>-<slug>.json docs/notes/<date>-<slug>.pdf`. It must stay ONE page: render it
+   with pdftoppm and look at it. Every fact must be textbook-correct (NCERT level); verify the PYQ's exam, year and official
+   answer with at least one web source (prefer two). Never invent a year.
+3. Append the sheet to `log/notes.json` (number, date, title, subject, exams, chapter, pdf file name, pyq), run
+   `python3 engine/notes_index.py` (rebuilds the link-in-bio page `docs/notes/index.html`), and never repeat a chapter
+   already in log/notes.json. Also append the PYQ to log/used_questions.json.
+4. Queue entry in `queue/<date>.json`: slot, ist, subject, "format": "notes", notes_number, title, exam, video, pdf, caption,
+   first_comment, hook, posted false. Caption: "Save this: <Chapter> on one page (JEE + NEET)" / "Written by Dr. Anirudha Shekhawat"
+   / one line of what is on it plus the PYQ / "Comment PDF and download the free one-page PDF from the link in bio (Notes page)." /
+   "Follow for a new sheet every day." / 8-10 hashtags. First comment: "Free PDF of this page: link in bio, Notes page.
+   Tomorrow: a new chapter on one page." No emojis.
+
+**Link-in-bio page:** https://shekhawatanirudha-stack.github.io/guruvarta-reels/notes/ (the owner puts it in the Instagram bio).
+**Comment replies:** reply to every "PDF"/"notes" comment with a short line saying where to get it, for example "Here you go: the free PDF
+is on the Notes page, link in our bio. A new sheet comes every day, so follow so you don't miss one." Vary the wording a little and never paste a URL into a comment.
+The system cannot send DMs; the owner may DM the PDF himself.
+**Reviewer:** measure saves, shares, comments ("PDF" count), reach and follows per notes reel vs the old PYQ reels, and keep
+the "Do next" list focused on this format (chapters, hooks, sheet density, slot times).
+
+
 Owner: Dr. Anirudha Shekhawat (Guruvarta). Instagram: **guruvarta_classes**
 (Windsor.ai connector `instagram`, account id `17841446497736056`).
 Videos are served publicly by GitHub Pages from `docs/videos/`:

@@ -1,0 +1,20 @@
+{"title": "Shapes of molecules on one page", "subject": "Chemistry (chemical bonding, VSEPR)", "exams": "JEE Main + NEET", "number": 2,
+ "blocks": [
+  {"head": "Step 1: count electron pairs on the central atom", "color": "#1f6feb", "items": [
+   "Pairs = bond pairs (one per attached atom; a double or triple bond still counts once) + lone pairs.",
+   "Quick formula: pairs = ½ (valence electrons of the centre + number of monovalent atoms − charge of a cation + charge of an anion). Example: NH<sub>3</sub> = ½(5 + 3) = 4."]},
+  {"head": "Step 2: name the shape", "color": "#1f8a4c", "w0": 0.22, "rows": [
+   ["2 pairs", "<b>linear</b>, 180°: BeCl<sub>2</sub>, CO<sub>2</sub>"],
+   ["3 pairs", "<b>trigonal planar</b>, 120°: BF<sub>3</sub> | 1 lone pair: <b>bent</b>: SO<sub>2</sub>"],
+   ["4 pairs", "<b>tetrahedral</b>, 109.5°: CH<sub>4</sub> | 1 lp: <b>pyramidal</b>, 107°: NH<sub>3</sub> | 2 lp: <b>bent</b>, 104.5°: H<sub>2</sub>O"],
+   ["5 pairs", "<b>trigonal bipyramidal</b>, 90° and 120°: PCl<sub>5</sub> | 1 lp: <b>see-saw</b>: SF<sub>4</sub> | 2 lp: <b>T-shape</b>: ClF<sub>3</sub> | 3 lp: <b>linear</b>: XeF<sub>2</sub>, I<sub>3</sub><super>−</super>"],
+   ["6 pairs", "<b>octahedral</b>, 90°: SF<sub>6</sub> | 1 lp: <b>square pyramidal</b>: BrF<sub>5</sub> | 2 lp: <b>square planar</b>: XeF<sub>4</sub>"]]},
+  {"head": "Rules they ask again and again", "color": "#d0392f", "items": [
+   "<b>Repulsion order:</b> lone pair-lone pair > lone pair-bond pair > bond pair-bond pair. Each extra lone pair squeezes the bond angle.",
+   "<b>5 pairs:</b> lone pairs always go to the equatorial positions (more room). That is why SF<sub>4</sub> is a see-saw and XeF<sub>2</sub> is linear.",
+   "<b>6 pairs with 2 lone pairs:</b> the lone pairs sit opposite each other (180°), giving square planar XeF<sub>4</sub>.",
+   "<b>Same shape, different molecules (isostructural):</b> XeF<sub>2</sub> and ICl<sub>2</sub><super>−</super>; NH<sub>4</sub><super>+</super> and CH<sub>4</sub>; CO<sub>3</sub><super>2−</super> and NO<sub>3</sub><super>−</super>."]}],
+ "pyq": {"exam": "NEET 2016", "q": "Consider the molecules CH<sub>4</sub>, NH<sub>3</sub> and H<sub>2</sub>O. Which statement is false? (a) all three bond angles are greater than 90° (b) the H-O-H angle in H<sub>2</sub>O is larger than the H-C-H angle in CH<sub>4</sub> (c) the H-O-H angle in H<sub>2</sub>O is smaller than the H-N-H angle in NH<sub>3</sub> (d) the H-C-H angle in CH<sub>4</sub> is larger than the H-N-H angle in NH<sub>3</sub>",
+  "steps": ["All three have 4 electron pairs (sp<super>3</super>).", "Lone pairs: CH<sub>4</sub> 0, NH<sub>3</sub> 1, H<sub>2</sub>O 2, so the angles are 109.5° > 107° > 104.5°.", "So H<sub>2</sub>O has the smallest angle, not a larger one than CH<sub>4</sub>."],
+  "answer": "(b) is false"},
+ "tips": ["Count pairs first, then name the shape.", "Draw the lone pairs: they explain every angle question.", "Try the PYQ again without looking."]}

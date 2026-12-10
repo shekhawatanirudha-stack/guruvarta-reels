@@ -22,11 +22,13 @@ P1 = [
     (0.4, "Answer:  (c)  F < O < C < Cl < Br", 140, 48, GREEN, "Kb", 0, {"box": GREEN, "id": "ans"}),
 ]
 P2 = [
-    (0.0, "Use this page", 120, 50, BLACK, "Kb", 0, {"ul": ORANGE}),
-    (0.4, "1.  Screenshot it. Revise it the night before.", 120, 40, INKB, "Kb", 18, {}),
-    (0.3, "2.  Learn the 4 exceptions: they decide the tricky options.", 120, 40, RED, "Kb", 8, {}),
+    (0.0, "Want this page as a PDF?", 120, 50, BLACK, "Kb", 0, {"ul": ORANGE}),
+    (0.4, "1.  Comment PDF below.", 120, 44, RED, "Kb", 18, {}),
+    (0.3, "2.  Free download: link in bio (Notes page).", 120, 40, INKB, "Kb", 8, {}),
+    (0.3, "3.  A new one-page sheet every day.", 120, 40, GREEN, "Kb", 8, {}),
 ]
-NEXT_TXT = "Next:  PYQ #43, maths  →"
+NEXT_TXT = "Tomorrow:  a new sheet  →"
 TAPE_TXT = "imagine it"
 EVFILE = "events.json"; PREFIX = "p"
 BIG_HOOK = False
+END_LINES = ["Comment PDF", "for the free notes.", "Follow Guruvarta for", "a new sheet daily."]
