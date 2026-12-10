@@ -48,7 +48,7 @@ def frame(t):
         for d in S1:
             off = max(off, max(0, d["y"] - SAFE_BOTTOM) * ap(t, d["t0"] - .35, .6))
         notebook_bg(off)
-        head = write_lines(t, S1, off, ymin=880)
+        head = write_lines(t, S1, off, ymin=globals().get("NB_YMIN", 880))  # NB_YMIN: sheet reels with a short panel
     else:
         notebook_bg(900 - 280 - 40 + 30)
         head = write_lines(t, S2, 0)

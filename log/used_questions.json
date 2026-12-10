@@ -278,5 +278,33 @@
   "exam": "NEST 2025",
   "topic": "250 bacteria, 3 h, 0.01 mL into 9.99 mL, 0.1 mL plated gives 102 colonies, doubling time",
   "answer": "A: 15 minutes"
+ },
+ {
+  "date": "2026-12-11",
+  "subject": "physics",
+  "exam": "NEET 2017",
+  "topic": "two astronauts floating in gravitation-free space after losing contact with spaceship",
+  "answer": "move towards each other"
+ },
+ {
+  "date": "2026-12-11",
+  "subject": "chemistry",
+  "exam": "JEE Main 2020, 8 Jan Shift 2",
+  "topic": "increasing order of atomic radii of C, O, F, Cl, Br (revision sheet: periodic trends)",
+  "answer": "F < O < C < Cl < Br"
+ },
+ {
+  "date": "2026-12-11",
+  "subject": "maths",
+  "exam": "JEE Main 2019, 12 April Shift 1",
+  "topic": "2 m ladder, top slides down at 25 cm/s, rate of bottom when top is 1 m above ground",
+  "answer": "25/sqrt(3) cm/s"
+ },
+ {
+  "date": "2026-12-11",
+  "subject": "biology",
+  "exam": "NEST 2024 Session 2",
+  "topic": "sun leaves vs shade leaves statements (chloroplasts, stomata, starch, size)",
+  "answer": "B: i and iii"
  }
 ]

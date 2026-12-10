@@ -1,0 +1,56 @@
+[
+ {
+  "slot": 1,
+  "ist": "09:00",
+  "subject": "physics",
+  "exam": "NEET 2017",
+  "video": "videos/2026-12-11-1-physics.mp4",
+  "caption": "Two astronauts lose their ship in deep space. Do they drift apart or together?\nSolved by Dr. Anirudha Shekhawat\n\nNEET 2017 PYQ #41 of 100. Answer in the video.\nSave it for revision.\nFollow for #42 next.\n\n#NEET #NEET2017 #physics #gravitation #NEETphysics #PYQ #JEEMain #space #Guruvarta",
+  "first_comment": "Common trap: picking 'keep the same distance'. Gravity-free means no planet nearby, but the two astronauts still attract each other.",
+  "hook": "everyday surprise + two-choice stakes (apart or together?), picture of the astronauts on the hook card from 0.1 s",
+  "caption_style": "short + name line + save line",
+  "length": "41 s (answer at 22.6 s)",
+  "posted": false
+ },
+ {
+  "slot": 2,
+  "ist": "10:45",
+  "subject": "chemistry",
+  "exam": "JEE Main 2020, 8 Jan Shift 2",
+  "video": "videos/2026-12-11-2-chemistry.mp4",
+  "caption": "Save this: Periodic trends on one page (JEE + NEET)\nWritten by Dr. Anirudha Shekhawat\n\nRadius, ionisation energy, electron gain, electronegativity, metallic character, oxides and the 4 exceptions examiners love.\nPYQ #42 of 100 at the bottom: JEE Main 2020, order of radii of C, O, F, Cl, Br.\nFollow for #43 next.\n\n#JEEMain #NEET #chemistry #periodictable #periodicity #revision #PYQ #JEE2027 #Guruvarta",
+  "first_comment": "Common trap: putting C after Cl. Cl has one more shell, so Cl is bigger than C even though C is further left.",
+  "hook": "revision sheet card: 'Periodic trends / on one page / Screenshot this' with the mini periodic table on the card",
+  "format_test": "revision_sheet",
+  "caption_style": "save-this sheet caption",
+  "length": "41 s (sheet complete at 25 s, held 5 s before the flip)",
+  "posted": false
+ },
+ {
+  "slot": 3,
+  "ist": "12:30",
+  "subject": "maths",
+  "exam": "JEE Main 2019, 12 April Shift 1",
+  "video": "videos/2026-12-11-3-maths.mp4",
+  "caption": "A ladder's top slides down at 25 cm/s. Is its foot faster or slower?\nSolved by Dr. Anirudha Shekhawat\n\nJEE Main 2019 PYQ #43 of 100. Answer in the video.\nSave it for revision.\nFollow for #44 next.\n\n#JEEMain #JEE #maths #calculus #applicationofderivatives #relatedrates #PYQ #IITJEE #Guruvarta",
+  "first_comment": "Common trap: flipping the ratio to get 25√3. dx/dt = (y/x) × 25 = 25/√3, so when the top is low the foot moves slower.",
+  "hook": "everyday surprise + two-choice stakes (faster or slower?), sliding ladder on the hook card from 0.1 s",
+  "caption_style": "short + name line + save line",
+  "length": "41 s (answer at 20.9 s)",
+  "posted": false
+ },
+ {
+  "slot": 4,
+  "ist": "14:15",
+  "subject": "biology",
+  "exam": "NEST 2024 Session 2",
+  "video": "videos/2026-12-11-4-biology.mp4",
+  "caption": "Same tree: top leaves vs low leaves. Which one is bigger?\nSolved by Dr. Anirudha Shekhawat\n\nNEST 2024 PYQ #44 of 100. Answer in the video.\nSave it for revision.\nFollow for #45 next.\n\n#NEST #NEST2024 #biology #NEETbiology #photosynthesis #plantphysiology #PYQ #NEET #Guruvarta",
+  "first_comment": "Common trap: thinking sun leaves are bigger. Sun leaves are small and thick; shade leaves are big and thin to catch dim light.",
+  "hook": "everyday surprise + two-choice stakes (which is bigger?), tree with sun and shade leaves on the hook card from 0.1 s",
+  "trial": true,
+  "caption_style": "short + name line + save line",
+  "length": "45 s (answer at 24.6 s)",
+  "posted": false
+ }
+]
