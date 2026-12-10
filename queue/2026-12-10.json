@@ -74,7 +74,10 @@
     "hook": "physical stakes choice (1 cm or 1 m of water?), BIG_HOOK off, default card 2.3 s",
     "caption_style": "short + name line + save line",
     "length": "32 s (short, answer at 14.6 s)",
-    "posted": false
+    "posted": true,
+    "media_id": "18006458712009858",
+    "first_comment_id": "18660128716051455",
+    "posted_at": "2026-12-10T15:57:08+05:30"
   },
   {
     "slot": 6,
