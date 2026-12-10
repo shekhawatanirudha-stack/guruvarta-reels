@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-11",
+ "slot": 4,
+ "field_key": "psychology",
+ "open": "positions",
+ "hook": "First closes 15 December: 6 funded psychology & neuroscience PhDs in Europe.",
+ "hashtags": [
+  "#PhDPositions",
+  "#FundedPhD",
+  "#PsychologyPhD",
+  "#Neuroscience",
+  "#CognitiveNeuroscience",
+  "#PhDinEurope",
+  "#Guruvarta"
+ ],
+ "positions": [
+  {
+   "flag": "NL",
+   "city": "Amsterdam",
+   "deadline": "2026-12-15",
+   "inst": "Vrije Universiteit Amsterdam (CNCR)",
+   "topic": "Neuroimaging, genetics and LLMs to compare brain connectivity across species",
+   "salary": "€3,204–4,051/month gross",
+   "link_short": "academictransfer · job 365035",
+   "link_full": "https://www.academictransfer.com/en/jobs/365035/phd-position-in-neuroimaging-llm-genetics-and-cross-species-comparison/"
+  },
+  {
+   "flag": "DE",
+   "city": "Dresden",
+   "deadline": "2026-12-20",
+   "inst": "TU Dresden (Traffic Psychology)",
+   "topic": "How children's cognitive development shapes street-crossing decisions, studied in VR",
+   "salary": "MSCA rate · see ad",
+   "link_short": "tu-dresden.de · vacancy 13080",
+   "link_full": "https://www.verw.tu-dresden.de/StellAus/stelle.asp?id=13080&lang=en&style=verw",
+   "note": "MSCA mobility rule applies: check eligibility"
+  },
+  {
+   "flag": "FI",
+   "city": "Tampere",
+   "deadline": "2026-12-20",
+   "deadline_note": "23:59 Finnish time",
+   "inst": "Tampere University (Psychology)",
+   "topic": "LONE-MIND: the psychology and brain basis of childhood loneliness",
+   "salary": "approx. €2,800/month (start)",
+   "link_short": "tuni.rekrytointi.com · job 3242",
+   "link_full": "https://tuni.rekrytointi.com/paikat/?jgid=3&jid=3242&o=A_RJ",
+   "note": "good spoken Finnish required"
+  },
+  {
+   "flag": "UK",
+   "city": "Guildford",
+   "deadline": "2027-01-03",
+   "inst": "University of Surrey (Psychology)",
+   "topic": "Classifying and changing attention states with EEG, physiology and machine learning",
+   "salary": "UKRI-rate stipend (£21,805, 26/27)",
+   "link_short": "surrey.ac.uk · cognitive states",
+   "link_full": "https://www.surrey.ac.uk/fees-and-funding/studentships/classifying-and-modifying-cognitive-states",
+   "note": "international welcome; fees covered at UK rate only"
+  },
+  {
+   "flag": "UK",
+   "city": "Brighton",
+   "deadline": "2027-01-11",
+   "deadline_note": "23:45 GMT",
+   "inst": "University of Sussex (Neuroscience)",
+   "topic": "4-year neuroscience PhD: three lab rotations before you choose your supervisor",
+   "salary": "£21,805 p.a. stipend (2026-27)",
+   "link_short": "sussex.ac.uk · Neuro 4-yr PhD",
+   "link_full": "https://www.sussex.ac.uk/study/fees-funding/phd-funding/view/1999-Sussex-Neuroscience-4-Year-Programme-PhD",
+   "note": "UK and overseas; all fees covered"
+  },
+  {
+   "flag": "BE",
+   "city": "Louvain-la-Neuve",
+   "deadline": "2027-02-15",
+   "inst": "UCLouvain (Psychology)",
+   "topic": "How cities shape migrant teenagers' sense of belonging and well-being",
+   "salary": "see official ad",
+   "link_short": "jobs.uclouvain.be · PhD Psychology",
+   "link_full": "https://jobs.uclouvain.be/Personnelscientifique/job/PhD-Position-in-Psychology-Migrant-Adolescent-Urban-Mental-Health/1462136533"
+  }
+ ],
+ "hook_top": "6 funded psych & neuro PhDs · *first deadline 15 Dec*"
+}

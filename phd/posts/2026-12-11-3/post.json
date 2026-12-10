@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-11",
+ "slot": 3,
+ "field_key": "chemistry",
+ "open": "positions",
+ "hook_top": "Want a *paid PhD in Europe*? These 6 are open now",
+ "hook": "First closes 14 December: 6 funded chemistry PhDs in Europe, plant dyes to fluorine.",
+ "hashtags": [
+  "#PhDPositions",
+  "#FundedPhD",
+  "#ChemistryPhD",
+  "#InorganicChemistry",
+  "#PolymerChemistry",
+  "#PhDinEurope",
+  "#Guruvarta"
+ ],
+ "positions": [
+  {
+   "flag": "UK",
+   "city": "Edinburgh",
+   "deadline": "2026-12-14",
+   "deadline_note": "then scholarship form by 11 Jan",
+   "inst": "University of Edinburgh (Chemistry)",
+   "topic": "Fully funded chemistry PhD on a topic you choose with a supervisor",
+   "salary": "UKRI-rate stipend (£21,805, 26/27)",
+   "link_short": "chem.ed.ac.uk · Phillips",
+   "link_full": "https://chem.ed.ac.uk/studying/phd/studentships/prize-phd-scholarships/dr-brian-r-phillips-scholarship-chemistry-research",
+   "note": "UK nationals only"
+  },
+  {
+   "flag": "FI",
+   "city": "Espoo",
+   "deadline": "2026-12-15",
+   "inst": "Aalto University (Textile Chemistry)",
+   "topic": "Plant dyes from bark and needle residues for functional textiles",
+   "salary": "about €3,140/month gross (start)",
+   "link_short": "aalto.fi · textile chemistry",
+   "link_full": "https://www.aalto.fi/en/open-positions/doctoral-researcher-textile-chemistry-0"
+  },
+  {
+   "flag": "DE",
+   "city": "Berlin",
+   "deadline": "2026-12-21",
+   "inst": "Freie Universität Berlin (Inorg. Chem.)",
+   "topic": "Redox-active metal complexes as switches and switchable catalysts",
+   "salary": "TV-L E13 · 67% · see ad",
+   "link_short": "fu-berlin.de · SFB Sarkar",
+   "link_full": "https://www.fu-berlin.de/universitaet/beruf-karriere/jobs/wiss/21_fb-biologie-chemie-pharmazie/BC-2027-Praedoc-SFB-Sarkar.html"
+  },
+  {
+   "flag": "DE",
+   "city": "Berlin",
+   "deadline": "2026-12-28",
+   "inst": "Freie Universität Berlin (AG Riedel)",
+   "topic": "Fluorine chemistry: new strong oxidizers by spectroscopy and theory",
+   "salary": "TV-L E13 · 67% · see ad",
+   "link_short": "fu-berlin.de · SFB1349 Riedel",
+   "link_full": "https://www.fu-berlin.de/universitaet/beruf-karriere/jobs/wiss/21_fb-biologie-chemie-pharmazie/BC-2027-SFB1349-B3-Praedoc-Riedel.html"
+  },
+  {
+   "flag": "SE",
+   "city": "Stockholm",
+   "deadline": "2026-12-28",
+   "deadline_note": "midnight CET",
+   "inst": "KTH Royal Institute of Technology (CBH)",
+   "topic": "Nitrocellulose processing, structure and stability",
+   "salary": "KTH doctoral scale · see ad",
+   "link_short": "kth.se · job 992780",
+   "link_full": "https://www.kth.se/lediga-jobb/992780?l=en",
+   "note": "Swedish citizenship required"
+  },
+  {
+   "flag": "NL",
+   "city": "Groningen",
+   "deadline": "2027-01-12",
+   "deadline_note": "23:59 Dutch time",
+   "inst": "University of Groningen (Zernike)",
+   "topic": "Wet-sticking polyurethane adhesives for vascular stent grafts",
+   "salary": "€3,204–4,051/month gross",
+   "link_short": "werkenbij.rug.nl · job 2664",
+   "link_full": "https://werkenbij.rug.nl/vacature/phd-position-in-ionic-polyurethane-adhesives-for-vascular-stent-graft-fixation-2664/?lang=en",
+   "note": "MSCA mobility rule applies: check eligibility"
+  }
+ ]
+}
