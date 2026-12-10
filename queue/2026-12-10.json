@@ -97,7 +97,11 @@
     "hook": "physical stakes choice (molecules: 1:4 or 7:32?), BIG_HOOK off, default card 2.3 s",
     "caption_style": "carousel save-first line + short + name line + save line",
     "length": "carousel 4 slides (hook 1.5 s, diagram 5.0 s, worked answer 17.8 s, tips 24.6 s); fallback reel 32 s, answer at 14.4 s",
-    "posted": false
+    "posted": true,
+    "media_id": "18419272726084614",
+    "first_comment_id": "18105788888405156",
+    "posted_at": "2026-12-10T17:41:42+05:30",
+    "posted_as": "carousel"
   },
   {
     "slot": 7,
