@@ -42,7 +42,10 @@
     "hook": "physical stakes choice (chance: 2% or 20%?), BIG_HOOK off, default card 2.3 s",
     "caption_style": "short + name line + save line",
     "length": "34 s (short, answer at 16.4 s)",
-    "posted": false
+    "posted": true,
+    "media_id": "18119264084168383",
+    "first_comment_id": "17916933324590457",
+    "posted_at": "2026-12-10T12:27:00+05:30"
   },
   {
     "slot": 4,
