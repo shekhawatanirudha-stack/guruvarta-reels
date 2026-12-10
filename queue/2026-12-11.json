@@ -52,5 +52,59 @@
   "caption_style": "short + name line + save line",
   "length": "45 s (answer at 24.6 s)",
   "posted": false
+ },
+ {
+  "slot": 5,
+  "ist": "16:00",
+  "subject": "physics",
+  "exam": "JEE Advanced 2017, Paper 2",
+  "video": "videos/2026-12-11-5-physics.mp4",
+  "caption": "Drop a stone in a well. Your stopwatch is 0.01 s off. How far off is the depth?\nSolved by Dr. Anirudha Shekhawat\n\nJEE Advanced 2017 PYQ #45 of 100. Answer in the video.\nSave it for revision.\nFollow for #46 next.\n\n#JEEAdvanced #JEE #physics #errors #measurement #kinematics #PYQ #IITJEE #Guruvarta",
+  "first_comment": "Common trap: ignoring the sound. T = √(2L/g) + L/v, and the 1/300 term from the sound still changes δL. Leave it out and the numbers stop matching.",
+  "hook": "everyday surprise + stakes (0.01 s off: how far?), well with falling stone and running stopwatch on the hook card from 0.1 s",
+  "caption_style": "short + name line + save line",
+  "length": "42 s (answer at 21.8 s)",
+  "posted": false
+ },
+ {
+  "slot": 6,
+  "ist": "17:45",
+  "subject": "chemistry",
+  "exam": "NEET 2016",
+  "video": "videos/2026-12-11-6-chemistry.mp4",
+  "caption": "Save this: Shapes of molecules on one page (JEE + NEET)\nWritten by Dr. Anirudha Shekhawat\n\nCount the pairs, name the shape: linear to octahedral, every lone-pair shape, the repulsion order and the equatorial rule.\nPYQ #46 of 100 at the bottom: NEET 2016, bond angles of CH4, NH3 and H2O.\nFollow for #47 next.\n\n#NEET #JEEMain #chemistry #chemicalbonding #VSEPR #revision #PYQ #NEET2027 #Guruvarta",
+  "first_comment": "Common trap: thinking all sp3 molecules have 109.5°. Lone pairs push harder than bond pairs: CH4 109.5°, NH3 107°, H2O 104.5°.",
+  "hook": "revision sheet card: 'Molecule shapes / on one page / Screenshot this' with CH4, NH3, H2O and their angles on the card",
+  "format_test": "revision_sheet",
+  "caption_style": "save-this sheet caption",
+  "length": "42 s (sheet complete at 26 s, held before the flip)",
+  "posted": false
+ },
+ {
+  "slot": 7,
+  "ist": "19:30",
+  "subject": "maths",
+  "exam": "JEE Advanced 2017, Paper 2",
+  "video": "videos/2026-12-11-7-maths.mp4",
+  "caption": "10 sweets, 3 kids, every split equally likely. Is kid 3's share even half the time?\nSolved by Dr. Anirudha Shekhawat\n\nJEE Advanced 2017 PYQ #47 of 100. Answer in the video.\nSave it for revision.\nFollow for #48 next.\n\n#JEEAdvanced #JEE #maths #probability #permutationsandcombinations #starsandbars #PYQ #IITJEE #Guruvarta",
+  "first_comment": "Common trap: answering 1/2. Small z leaves more ways for x and y, so even z gets 36 of the 66 splits: 6/11.",
+  "hook": "everyday surprise + two-choice stakes (even or odd?), shuffling sweets and dividers on the hook card from 0.1 s",
+  "caption_style": "short + name line + save line",
+  "length": "40 s (answer at 19.2 s)",
+  "posted": false
+ },
+ {
+  "slot": 8,
+  "ist": "21:15",
+  "subject": "biology",
+  "exam": "NEET 2019",
+  "video": "videos/2026-12-11-8-biology.mp4",
+  "caption": "On a hot dry day, grass leaves roll up. Which cells do the rolling?\nSolved by Dr. Anirudha Shekhawat\n\nNEET 2019 PYQ #48 of 100. Answer in the video.\nSave it for revision.\nFollow for #49 next.\n\n#NEET #NEET2019 #biology #NEETbiology #planttissues #anatomyofplants #PYQ #botany #Guruvarta",
+  "first_comment": "Common trap: picking 'closure of stomata'. Closed stomata save water but cannot roll a leaf; flaccid bulliform cells on the upper side do.",
+  "hook": "everyday surprise + question (which cells do it?), grass leaf cross-section rolling up under the sun on the hook card from 0.1 s",
+  "trial": true,
+  "caption_style": "short + name line + save line",
+  "length": "41 s (answer at 19.8 s)",
+  "posted": false
  }
 ]

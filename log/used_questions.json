@@ -306,5 +306,33 @@
   "exam": "NEST 2024 Session 2",
   "topic": "sun leaves vs shade leaves statements (chloroplasts, stomata, starch, size)",
   "answer": "B: i and iii"
+ },
+ {
+  "date": "2026-12-11",
+  "subject": "physics",
+  "exam": "JEE Advanced 2017 Paper 2",
+  "topic": "depth of well by timing stone drop to splash, dT=0.01 s, L=20 m, v=300 m/s, fractional error dL/L",
+  "answer": "B: 1%"
+ },
+ {
+  "date": "2026-12-11",
+  "subject": "chemistry",
+  "exam": "NEET 2016",
+  "topic": "false statement about bond angles of CH4, NH3, H2O (revision sheet: shapes of molecules / VSEPR)",
+  "answer": "H-O-H in H2O larger than H-C-H in CH4 is false"
+ },
+ {
+  "date": "2026-12-11",
+  "subject": "maths",
+  "exam": "JEE Advanced 2017 Paper 2",
+  "topic": "x+y+z=10 non-negative integers chosen at random, probability z is even",
+  "answer": "6/11"
+ },
+ {
+  "date": "2026-12-11",
+  "subject": "biology",
+  "exam": "NEET 2019 (5 May)",
+  "topic": "grass leaves curl inwards in very dry weather, reason",
+  "answer": "flaccidity of bulliform cells"
  }
 ]
