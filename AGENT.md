@@ -1,6 +1,11 @@
 # Guruvarta daily reels: instructions for the automated runs
 
-## NEW PLAN (owner's decision, 11 Dec 2026): 2 notes reels a day, each with a free PDF
+## ON HOLD (owner, 11 Dec 2026): ALL POSTING ON guruvarta_classes IS STOPPED
+
+The owner stopped both the PYQ reels and the notes reels below. Do not build, queue or post anything for guruvarta_classes,
+and do not propose posting plans, until the owner starts it again himself. Any run that reads this: report only, change nothing.
+
+## (stopped) Notes plan drafted 11 Dec 2026: 2 notes reels a day, each with a free PDF
 
 The 8-a-day PYQ reels are STOPPED (posting runs 1-4 and builds A/B are switched off). guruvarta_classes now posts
 **two notes reels a day**, and each one has a free one-page PDF. This section overrides everything below it. The older sections
