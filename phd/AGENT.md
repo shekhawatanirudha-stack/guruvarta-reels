@@ -88,6 +88,7 @@ Optional: `"title1"`, `"title2"` override the slide 2/3 highlight text; `"countr
 above the card, visible from the first frame. Default: `6 funded <field> PhDs · *first deadline <date>*`.
 `"open": "positions"` starts the video directly on the 3 soonest positions and drops the title slide (24.8 s); without it
 the video opens on the title slide for 2 s (26.9 s). The reviewer decides per slot in the "Do next" list.
+`"intro": "zoom"` (11 Dec A/B) punches the card in from 112% to 100% in the first 0.9 s (top edge fixed, banner stays visible) so frame 0 has motion; without it the card is static.
 The design (paper background, accent colour per field, mascot in a black graduation cap, no emoji in the
 video) is fixed by the engine and the owner's brief: keep it.
 
@@ -99,7 +100,7 @@ comments, and emails the owner. **Builds read `phd/insights/latest.md` first and
 (hooks, first comments, which fields or subfields to favour, trial or collab flags, skipping weak slots).
 ## GOAL: 10,000 followers on guruvarta_phd by 25 December 2026
 
-Everything serves this target. The gain still needed per day is in `log/phd_followers.json` (142/day on 5 Dec, 159/day on 7 Dec, 150/day on 9 Dec). The reviewer owns the strategy and may change
+Everything serves this target. The gain still needed per day is in `log/phd_followers.json` (142/day on 5 Dec, 159/day on 7 Dec, 150/day on 9 Dec, 165/day on 11 Dec). The reviewer owns the strategy and may change
 anything under `phd/` to hit it: the plan, captions, hooks, fields, slot use, and the video itself (engine
 `phd/engine/`: hook slide, timing, layout, colours, length), as long as the design stays recognisably
 Guruvarta and every fact stays verified. After any engine change, render one test still and check it before

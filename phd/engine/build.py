@@ -228,7 +228,7 @@ async def render_all(htmls, bg_html, outdir):
         return problems
 
 
-def encode(outdir, out_mp4, check_prefix, open_on_positions=False):
+def encode(outdir, out_mp4, check_prefix, open_on_positions=False, intro=None):
     import numpy as np
     from PIL import Image
     FPS, W, Hh, X, Y, SW, SH = 30, 1080, 1920, 60, 440, 880, 1100
@@ -245,6 +245,8 @@ def encode(outdir, out_mp4, check_prefix, open_on_positions=False):
     eo = lambda u: 1 - (1 - u) ** 3
     eio = lambda u: 4 * u ** 3 if u < .5 else 1 - (-2 * u + 2) ** 3 / 2
     black = np.zeros((SH + 8, SW + 8, 3), np.uint8)
+    ZT, Z0 = 0.9, 1.12  # 11 Dec A/B: post.json "intro": "zoom" punches the card in from 112% to 100% over 0.9 s, top edge fixed, (motion at frame 0;
+    # banner wording A/B on 11 Dec left skip at 88% in both arms, so the next test is movement, not words)
     def frame(tt):
         f = bg.copy(); y = Y  # card in place from frame 0 (the old 0.55 s rise left frame 0 empty)
         win = np.empty((SH, SW, 3), np.uint8)
@@ -257,6 +259,19 @@ def encode(outdir, out_mp4, check_prefix, open_on_positions=False):
         def put(arr, x0, y0):
             h, w = arr.shape[:2]; ys, ye = max(y0, 0), min(y0 + h, Hh)
             if ys < ye: f[ys:ye, x0:x0 + w] = arr[ys - y0:ye - y0]
+        if intro == "zoom" and tt < ZT:
+            z = Z0 - (Z0 - 1) * eo(tt / ZT)
+            zw, zh = int(round((SW + 8) * z)) // 2 * 2, int(round((SH + 8) * z)) // 2 * 2
+            card = np.zeros((SH + 8, SW + 8, 3), np.uint8); card[4:4 + SH, 4:4 + SW] = win
+            card = np.array(Image.fromarray(card).resize((zw, zh), Image.BILINEAR))
+            sh = np.array(Image.fromarray(black).resize((zw, zh), Image.BILINEAR))
+            cx, cy = X - 4 + (SW + 8) // 2, y - 4 + (SH + 8) // 2
+            x0, y0 = cx - zw // 2, y - 4  # top edge fixed so the hook banner above stays fully visible
+            def putc(arr, x0, y0):
+                h, w = arr.shape[:2]; xs, xe, ys, ye = max(x0, 0), min(x0 + w, W), max(y0, 0), min(y0 + h, Hh)
+                f[ys:ye, xs:xe] = arr[ys - y0:ye - y0, xs - x0:xe - x0]
+            putc(sh, x0 + 16, y0 + 16); putc(card, x0, y0)
+            return f
         put(black, X - 4 + 16, y - 4 + 16); put(black, X - 4, y - 4); put(win, X, y)
         return f
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{Hh}", "-r", str(FPS), "-i", "-",
@@ -334,7 +349,7 @@ def main():
     if problems: fail("; ".join(problems))
     name = f"{post['date']}-{post['slot']}-{post['field_key']}.mp4"
     out = os.path.join(ROOT, "docs", "phd", "videos", name); os.makedirs(os.path.dirname(out), exist_ok=True)
-    N, dur = encode(sdir, out, os.path.join(pdir, "check"), post.get("open") == "positions")
+    N, dur = encode(sdir, out, os.path.join(pdir, "check"), post.get("open") == "positions", post.get("intro"))
     add_audio(out, dur)
     cap = caption(post); open(os.path.join(pdir, "caption.txt"), "w").write(cap)
     # 4:5 JPEGs of the 5 slides for carousel posts (create_carousel_post accepts collaborators; reels via the API do not)
