@@ -1186,5 +1186,113 @@
   "topic": "How cities shape migrant teenagers' sense of belonging and well-being",
   "deadline": "2027-02-15",
   "link": "https://jobs.uclouvain.be/Personnelscientifique/job/PhD-Position-in-Psychology-Migrant-Adolescent-Urban-Mental-Health/1462136533"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": 1,
+  "field_key": "ai_cs",
+  "inst": "Eindhoven Univ. of Technology (TU/e)",
+  "topic": "AI that predicts complications and recovery to guide cardiac-surgery decisions",
+  "deadline": "2027-01-03",
+  "link": "https://www.academictransfer.com/en/jobs/366294/phd-in-ai-driven-decision-support-for-cardiac-surgery/"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": 1,
+  "field_key": "ai_cs",
+  "inst": "Inria Côte d'Azur (STARS team)",
+  "topic": "Re-identifying people across many wireless cameras with compact AI signatures",
+  "deadline": "2027-01-04",
+  "link": "https://jobs.inria.fr/public/classic/en/offres/2026-10788"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": 1,
+  "field_key": "ai_cs",
+  "inst": "University of Sussex (Sussex AI)",
+  "topic": "Up to 3 PhDs in AI and data science: theory, new methods or interdisciplinary problems",
+  "deadline": "2027-01-05",
+  "link": "https://www.sussex.ac.uk/study/fees-funding/phd-funding/view/1807-Sussex-AI-PhD-studentships"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": 1,
+  "field_key": "ai_cs",
+  "inst": "KTH Royal Institute of Technology (EECS)",
+  "topic": "Fast, resource-efficient machine learning for wireless systems",
+  "deadline": "2027-01-15",
+  "link": "https://www.kth.se/lediga-jobb/992485?l=en"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": 1,
+  "field_key": "ai_cs",
+  "inst": "KTH Royal Institute of Technology (CST)",
+  "topic": "Deep networks robust to image scaling and geometric changes",
+  "deadline": "2027-01-18",
+  "link": "https://www.kth.se/lediga-jobb/993494?l=en"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": 1,
+  "field_key": "ai_cs",
+  "inst": "Delft University of Technology",
+  "topic": "World models and control for soft and humanoid robots",
+  "deadline": "2027-01-31",
+  "link": "https://careers.tudelft.nl/job/Delft-PhD-Position-World-Models-and-Control-for-Complex-Robot-Embodiments-2628-CD/1379648357/"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "Erasmus MC (Molecular Genetics)",
+  "topic": "How faulty mitochondria drive aortic aneurysms in inherited connective-tissue disorders",
+  "deadline": "2026-12-17",
+  "link": "https://www.academictransfer.com/nl/jobs/366114/phd-student-to-study-the-impact-of-mitochondrial-dysfunction-on-aortic-aneurysm"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "University Hospital Bonn (Neurology)",
+  "topic": "Human B-cell immunology in brain inflammation: B cells in MS and MOGAD patients",
+  "deadline": "2026-12-25",
+  "link": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004090577-S"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "University of Helsinki (Medicum)",
+  "topic": "How cancer rewires gene control: transcription networks and radiotherapy biomarkers",
+  "deadline": "2026-12-27",
+  "link": "https://jobs.helsinki.fi/job/Helsinki-Doctoral-Researcher-in-Molecular-Biology-of-Transcription/1378063457"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "University of Bern (Ecology & Evolution)",
+  "topic": "Food-web theory: how linked habitats and dispersal keep ecosystems stable",
+  "deadline": "2026-12-31",
+  "link": "https://jobs.unibe.ch/job-vacancies/phd-position-connect-coupled-networks-and-ecosystem-stability/e778e2de-d742-4322-98dc-361630f3a410"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "IRB Barcelona",
+  "topic": "International PhD fellowships in biomedicine: up to 10 FPI-funded positions",
+  "deadline": "2027-01-07",
+  "link": "https://www.irbbarcelona.org/en/careers/young-scientists/irb-barcelona-international-phd-fellowships-2027"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "University of Sussex (Neuroscience)",
+  "topic": "4-year neuroscience PhD with three lab rotations; choose your lab after year one",
+  "deadline": "2027-01-11",
+  "link": "https://www.sussex.ac.uk/study/fees-funding/phd-funding/view/1999-Sussex-Neuroscience-4-Year-Programme-PhD"
  }
 ]

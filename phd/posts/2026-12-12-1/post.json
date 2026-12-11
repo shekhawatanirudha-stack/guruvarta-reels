@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-12",
+ "slot": 1,
+ "field_key": "ai_cs",
+ "open": "positions",
+ "intro": "zoom",
+ "hook_top": "Want a *paid PhD in Europe*? These 6 are open now",
+ "hook": "First closes 3 January: 6 funded AI & ML PhDs, open to international applicants.",
+ "hashtags": [
+  "#PhDPositions",
+  "#FundedPhD",
+  "#AIPhD",
+  "#MachineLearning",
+  "#Robotics",
+  "#PhDinEurope",
+  "#Guruvarta"
+ ],
+ "positions": [
+  {
+   "flag": "NL",
+   "city": "Eindhoven",
+   "deadline": "2027-01-03",
+   "inst": "Eindhoven Univ. of Technology (TU/e)",
+   "topic": "AI that predicts complications and recovery to guide cardiac-surgery decisions",
+   "salary": "€3,204–4,051/month",
+   "link_short": "academictransfer.com · job 366294",
+   "link_full": "https://www.academictransfer.com/en/jobs/366294/phd-in-ai-driven-decision-support-for-cardiac-surgery/"
+  },
+  {
+   "flag": "FR",
+   "city": "Sophia Antipolis",
+   "deadline": "2027-01-04",
+   "inst": "Inria Côte d'Azur (STARS team)",
+   "topic": "Re-identifying people across many wireless cameras with compact AI signatures",
+   "salary": "€2,300/month gross",
+   "link_short": "jobs.inria.fr · offer 2026-10788",
+   "link_full": "https://jobs.inria.fr/public/classic/en/offres/2026-10788",
+   "note": "security clearance (ZRR) may apply"
+  },
+  {
+   "flag": "UK",
+   "city": "Brighton",
+   "deadline": "2027-01-05",
+   "deadline_note": "23:59 GMT",
+   "inst": "University of Sussex (Sussex AI)",
+   "topic": "Up to 3 PhDs in AI and data science: theory, new methods or interdisciplinary problems",
+   "salary": "£21,805/yr tax-free stipend",
+   "link_short": "sussex.ac.uk · Sussex AI PhD",
+   "link_full": "https://www.sussex.ac.uk/study/fees-funding/phd-funding/view/1807-Sussex-AI-PhD-studentships",
+   "note": "UK and overseas applicants eligible"
+  },
+  {
+   "flag": "SE",
+   "city": "Stockholm",
+   "deadline": "2027-01-15",
+   "deadline_note": "midnight CET",
+   "inst": "KTH Royal Institute of Technology (EECS)",
+   "topic": "Fast, resource-efficient machine learning for wireless systems",
+   "salary": "KTH doctoral scale · see ad",
+   "link_short": "kth.se · job 992485",
+   "link_full": "https://www.kth.se/lediga-jobb/992485?l=en"
+  },
+  {
+   "flag": "SE",
+   "city": "Stockholm",
+   "deadline": "2027-01-18",
+   "deadline_note": "midnight CET",
+   "inst": "KTH Royal Institute of Technology (CST)",
+   "topic": "Deep networks robust to image scaling and geometric changes",
+   "salary": "KTH doctoral scale · see ad",
+   "link_short": "kth.se · job 993494",
+   "link_full": "https://www.kth.se/lediga-jobb/993494?l=en"
+  },
+  {
+   "flag": "NL",
+   "city": "Delft",
+   "deadline": "2027-01-31",
+   "inst": "Delft University of Technology",
+   "topic": "World models and control for soft and humanoid robots",
+   "salary": "€3,204–4,051/month gross",
+   "link_short": "careers.tudelft.nl · robot PhD",
+   "link_full": "https://careers.tudelft.nl/job/Delft-PhD-Position-World-Models-and-Control-for-Complex-Robot-Embodiments-2628-CD/1379648357/"
+  }
+ ]
+}
