@@ -1,0 +1,87 @@
+{
+ "date": "2026-12-14",
+ "slot": 3,
+ "field_key": "chemistry",
+ "open": "positions",
+ "intro": "zoom",
+ "hook_top": "Want a *paid PhD in Europe*? These 6 are open now",
+ "hook": "First closes 23 Dec: 6 funded chemistry PhDs in Europe, batteries to nanomedicine.",
+ "hashtags": [
+  "#PhDPositions",
+  "#FundedPhD",
+  "#ChemistryPhD",
+  "#Electrochemistry",
+  "#Catalysis",
+  "#PhDinEurope",
+  "#Guruvarta"
+ ],
+ "positions": [
+  {
+   "flag": "SE",
+   "city": "Uppsala",
+   "deadline": "2026-12-23",
+   "inst": "Uppsala Univ. (Ångström Chemistry)",
+   "topic": "Electrolytes and electrochemistry for anode-free sodium-ion batteries, with a 6-month stay in Berlin",
+   "salary": "see official ad",
+   "link_short": "uu.varbi.com · job 989218",
+   "link_full": "https://uu.varbi.com/en/what:job/jobID:989218",
+   "note": "fixed salary ladder; very good English required"
+  },
+  {
+   "flag": "FI",
+   "city": "Espoo",
+   "deadline": "2027-01-03",
+   "deadline_note": "23:59 Finnish time",
+   "inst": "Aalto University (Chemical Eng.)",
+   "topic": "Atomic layer deposition: growing catalytic coatings on 3D-printed materials",
+   "salary": "about 3140 €/month (gross)",
+   "link_short": "aalto.fi · ALD & catalysis",
+   "link_full": "https://www.aalto.fi/en/open-positions/doctoral-researcher-for-atomic-layer-deposition-and-heterogeneous-catalysis"
+  },
+  {
+   "flag": "UK",
+   "city": "London",
+   "deadline": "2027-01-08",
+   "deadline_note": "12:00 noon UK time",
+   "inst": "UCL (Chemistry) – EPSRC UELA",
+   "topic": "Chemical imaging and digital twins to see why catalysts for renewable fuels wear out",
+   "salary": "£26,022 total stipend (expected)",
+   "link_short": "ucl.ac.uk · UELA 2027/28",
+   "link_full": "https://www.ucl.ac.uk/study/doctoral-school/funding/epsrc-doctoral-funding/epsrc-prospective-doctoral-students/ucl-epsrc-landscape-award-uela-studentships",
+   "note": "project 2531cc1090; Home and International fee applicants may apply"
+  },
+  {
+   "flag": "NL",
+   "city": "Groningen",
+   "deadline": "2027-01-11",
+   "inst": "University of Groningen (GRIP)",
+   "topic": "Light-triggered smart nanomedicines that deliver cancer drugs to tumours",
+   "salary": "€3204—€4051 per month",
+   "link_short": "academictransfer.com · job 366045",
+   "link_full": "https://www.academictransfer.com/en/jobs/366045/phd-position-in-smart-responsive-nanomedicines-to-target-drugs-for-cancer-therapy/",
+   "note": "MSCA mobility rule applies"
+  },
+  {
+   "flag": "SE",
+   "city": "Lund",
+   "deadline": "2027-01-15",
+   "inst": "Lund University (Chemistry)",
+   "topic": "Making new molecules that block galectin-9, a sugar-binding immune protein",
+   "salary": "see official ad",
+   "link_short": "lu.varbi.com · job 994752",
+   "link_full": "https://lu.varbi.com/en/what:job/jobID:994752/type:job/where:4/apply:1",
+   "note": "MSCA mobility rule"
+  },
+  {
+   "flag": "UK",
+   "city": "Nottingham",
+   "deadline": "2027-01-26",
+   "inst": "University of Nottingham (Chemistry)",
+   "topic": "Why nickel-rich lithium-ion battery electrodes degrade: interface chemistry",
+   "salary": "£21,805 stipend for 26/27",
+   "link_short": "jobs.ac.uk · job DTK519",
+   "link_full": "https://www.jobs.ac.uk/job/DTK519/",
+   "note": "fee scholarship for international winners"
+  }
+ ]
+}

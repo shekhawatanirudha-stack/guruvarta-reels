@@ -1,0 +1,83 @@
+{
+ "date": "2026-12-14",
+ "slot": 4,
+ "field_key": "physics",
+ "open": "positions",
+ "hook_top": "Want a *paid PhD in Europe*? These 6 are open now",
+ "hook": "First closes 5 Jan: 6 funded physics PhDs in Europe, quantum to astrophysics.",
+ "hashtags": [
+  "#PhDPositions",
+  "#FundedPhD",
+  "#PhysicsPhD",
+  "#QuantumPhysics",
+  "#Astrophysics",
+  "#PhDinEurope",
+  "#Guruvarta"
+ ],
+ "positions": [
+  {
+   "flag": "CH",
+   "city": "Zurich",
+   "deadline": "2027-01-05",
+   "inst": "ETH Zurich (Theoretical Physics)",
+   "topic": "Quantum error correction theory in an EU Marie Curie network",
+   "salary": "61’400.00 CHF per annum",
+   "link_short": "jobs.ethz.ch · QEC doctoral student",
+   "link_full": "https://jobs.ethz.ch/job/view/JOPG_ethz_yAAtbZbymFGeRxTPco",
+   "note": "MSCA mobility rule"
+  },
+  {
+   "flag": "AT",
+   "city": "Klosterneuburg",
+   "deadline": "2027-01-08",
+   "deadline_note": "15:00 CET",
+   "inst": "ISTA (Graduate School)",
+   "topic": "Fully funded PhD programme in physics and more; no tuition fees",
+   "salary": "see official ad",
+   "link_short": "phd.ista.ac.at · PhD Call 2027",
+   "link_full": "https://phd.ista.ac.at/phd-application-admission/"
+  },
+  {
+   "flag": "DE",
+   "city": "Saarbrücken",
+   "deadline": "2027-01-10",
+   "inst": "Saarland Univ. (Center for Quantum Tech)",
+   "topic": "Lie-algebra methods to control bosonic and hybrid quantum systems",
+   "salary": "E13 TV-L · 75% · see ad",
+   "link_short": "arbeitsagentur.de · W2953",
+   "link_full": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208840418-S",
+   "note": "quote W2953; German not required"
+  },
+  {
+   "flag": "UK",
+   "city": "Bristol",
+   "deadline": "2027-01-19",
+   "inst": "Univ. of Bristol (Astrophysics)",
+   "topic": "Funded astrophysics PhD studentships, 3.5–4 years",
+   "salary": "see official ad",
+   "link_short": "bristol.ac.uk · astrophysics PhD",
+   "link_full": "https://www.bristol.ac.uk/physics/research/astrophysics/postgrad/phd-studentships/"
+  },
+  {
+   "flag": "UK",
+   "city": "Manchester",
+   "deadline": "2027-01-22",
+   "inst": "Univ. of Manchester (Jodrell Bank CfA)",
+   "topic": "Radio astronomy, cosmology and pulsar PhD projects",
+   "salary": "see official ad",
+   "link_short": "jodrellbank.manchester.ac.uk · PhD",
+   "link_full": "https://www.jodrellbank.manchester.ac.uk/study/postgraduate/phd-projects/",
+   "note": "home and overseas students"
+  },
+  {
+   "flag": "DE",
+   "city": "Frankfurt",
+   "deadline": "2027-01-25",
+   "inst": "IMPRS Cellular Biophysics (MPI Biophys.)",
+   "topic": "Structural biology, imaging and simulation of how cells work",
+   "salary": "see official ad",
+   "link_short": "imprs-cbp.mpg.de · 2027 call",
+   "link_full": "https://imprs-cbp.mpg.de/call-for-applications"
+  }
+ ]
+}
