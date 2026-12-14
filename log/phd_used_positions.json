@@ -1402,5 +1402,59 @@
   "topic": "Structural biology, imaging and simulation of how cells work",
   "deadline": "2027-01-25",
   "link": "https://imprs-cbp.mpg.de/call-for-applications"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "KTH (Chemistry, Biotech & Health)",
+  "topic": "How mutations rewire cell signalling: optical pooled screens with imaging and ML",
+  "deadline": "2026-12-24",
+  "link": "https://kth.se/lediga-jobb/991358?l=en"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "Lund University (Exp. Medical Science)",
+  "topic": "How microglia tune brain circuits in Alzheimer's disease",
+  "deadline": "2026-12-31",
+  "link": "https://lu.varbi.com/en/what:job/jobID:1000344/"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "University of Oslo",
+  "topic": "How viruses build their replication machinery on cell membranes",
+  "deadline": "2027-01-04",
+  "link": "https://www.jobbnorge.no/en/available-jobs/job/313059/phd-research-fellowship-in-biophysics-of-virus-replication-on-membranes"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "University of Exeter (NERC GW4+ DTP)",
+  "topic": "Why viruses and bacteria jump between moth species",
+  "deadline": "2027-01-07",
+  "link": "https://www.exeter.ac.uk/study/funding/award/?id=6056"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "Imperial College London (Life Sciences)",
+  "topic": "Life Sciences PhD studentships, October 2027 start",
+  "deadline": "2027-01-08",
+  "link": "https://www.imperial.ac.uk/life-sciences/postgraduate/research/phd-opportunities/department-of-life-sciences-phd-studentships"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": 2,
+  "field_key": "biology",
+  "inst": "IMPRS Molecular Organ Biology (MPI)",
+  "topic": "Genetics, regeneration, stem cells, cancer, heart and lung biology",
+  "deadline": "2027-01-31",
+  "link": "https://imprs-mob.mpg.de/19213/timeline"
  }
 ]
