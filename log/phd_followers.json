@@ -66,5 +66,16 @@
   "target_date": "2026-12-25",
   "days_left": 14,
   "needed_per_day": 165
+ },
+ {
+  "date": "2026-12-14",
+  "followers": 7914,
+  "gain_since_last_log": 224,
+  "days_since_last_log": 3,
+  "note": "Windsor followers_count about 23:20 IST (fresh pull, no cache). No reviewer log on 12-13 Dec. Instagram 'new followers (1 day)', gross: 11 Dec 88 (was 0 in last night's partial reading), 12 Dec 114, 13 Dec 44, 14 Dec 0 so far (day incomplete). Account reach: 11 Dec 8,327, 12 Dec 9,963, 13 Dec 3,854, 14 Dec 1,430 so far. Growth came from the owner's own reels: 'Paid 2027 Summer Internships: Portals & Info' (12 Dec, 15,589 views, 240 comments, 517 saves) and two scholarship-portal reels (12 Dec 1,979 views; 13 Dec 2,373). Automated position reels: none posted 12-13 Dec (usage limit), only slot 4 physics on 14 Dec (246 views, reach 183).",
+  "target": 10000,
+  "target_date": "2026-12-25",
+  "days_left": 11,
+  "needed_per_day": 190
  }
 ]
