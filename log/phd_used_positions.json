@@ -1456,5 +1456,59 @@
   "topic": "Genetics, regeneration, stem cells, cancer, heart and lung biology",
   "deadline": "2027-01-31",
   "link": "https://imprs-mob.mpg.de/19213/timeline"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": 4,
+  "field_key": "maths",
+  "inst": "KTH Royal Inst. of Technology (SCI)",
+  "topic": "Algebraic geometry meets AI: the geometry of neural networks",
+  "deadline": "2026-12-28",
+  "link": "https://kth.se/lediga-jobb/991966?l=en"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": 4,
+  "field_key": "maths",
+  "inst": "KTH Royal Inst. of Technology (Maths)",
+  "topic": "Nonlinear PDEs (3 places) or combinatorial algebraic geometry (1 place)",
+  "deadline": "2027-01-08",
+  "link": "https://kth.se/lediga-jobb/992443?l=en"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": 4,
+  "field_key": "maths",
+  "inst": "Univ. of Southern Denmark (IMADA)",
+  "topic": "Riemannian computing on matrix manifolds: geometry meets numerics",
+  "deadline": "2027-01-15",
+  "link": "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4507/"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": 4,
+  "field_key": "maths",
+  "inst": "University of Edinburgh (Mathematics)",
+  "topic": "School of Mathematics and EPSRC PhD studentships, 2027 entry, any area of maths",
+  "deadline": "2027-01-18",
+  "link": "https://maths.ed.ac.uk/studying-here/pgr/phd-application/funding"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": 4,
+  "field_key": "maths",
+  "inst": "Queen Mary Univ. of London (Maths)",
+  "topic": "EPSRC PhD studentships 2027/28 in the School of Mathematical Sciences",
+  "deadline": "2027-01-27",
+  "link": "https://www.qmul.ac.uk/maths/postgraduate/postgraduate-research/fees-and-funding/index.html"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": 4,
+  "field_key": "maths",
+  "inst": "Univ. of Southern Denmark (IMADA)",
+  "topic": "Operator algebras: the structure of nuclear C*-algebras (Sapere Aude grant)",
+  "deadline": "2027-01-31",
+  "link": "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4508/"
  }
 ]

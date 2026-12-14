@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-15",
+ "slot": 4,
+ "field_key": "maths",
+ "open": "positions",
+ "hook_top": "Want a *paid PhD in Europe*? These 6 are open now",
+ "hook": "First closes 28 Dec: 6 funded maths PhDs in Europe, open to international applicants.",
+ "hashtags": [
+  "#PhDPositions",
+  "#FundedPhD",
+  "#MathematicsPhD",
+  "#PureMathematics",
+  "#AppliedMathematics",
+  "#PhDinEurope",
+  "#Guruvarta"
+ ],
+ "positions": [
+  {
+   "flag": "SE",
+   "city": "Stockholm",
+   "deadline": "2026-12-28",
+   "deadline_note": "midnight CET",
+   "inst": "KTH Royal Inst. of Technology (SCI)",
+   "topic": "Algebraic geometry meets AI: the geometry of neural networks",
+   "salary": "KTH doctoral scale · see ad",
+   "link_short": "kth.se · job 991966",
+   "link_full": "https://kth.se/lediga-jobb/991966?l=en"
+  },
+  {
+   "flag": "SE",
+   "city": "Stockholm",
+   "deadline": "2027-01-08",
+   "deadline_note": "midnight CET",
+   "inst": "KTH Royal Inst. of Technology (Maths)",
+   "topic": "Nonlinear PDEs (3 places) or combinatorial algebraic geometry (1 place)",
+   "salary": "KTH doctoral scale · see ad",
+   "link_short": "kth.se · job 992443",
+   "link_full": "https://kth.se/lediga-jobb/992443?l=en"
+  },
+  {
+   "flag": "DK",
+   "city": "Odense",
+   "deadline": "2027-01-15",
+   "inst": "Univ. of Southern Denmark (IMADA)",
+   "topic": "Riemannian computing on matrix manifolds: geometry meets numerics",
+   "salary": "see official ad",
+   "link_short": "sdu.dk · IMADA vacancies",
+   "link_full": "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4507/",
+   "note": "salaried PhD scholar under the Danish AC agreement"
+  },
+  {
+   "flag": "UK",
+   "city": "Edinburgh",
+   "deadline": "2027-01-18",
+   "inst": "University of Edinburgh (Mathematics)",
+   "topic": "School of Mathematics and EPSRC PhD studentships, 2027 entry, any area of maths",
+   "salary": "UKRI rate · £21,805 in 2026-27",
+   "link_short": "maths.ed.ac.uk · PhD funding",
+   "link_full": "https://maths.ed.ac.uk/studying-here/pgr/phd-application/funding"
+  },
+  {
+   "flag": "UK",
+   "city": "London",
+   "deadline": "2027-01-27",
+   "deadline_note": "17:00 GMT",
+   "inst": "Queen Mary Univ. of London (Maths)",
+   "topic": "EPSRC PhD studentships 2027/28 in the School of Mathematical Sciences",
+   "salary": "£23,805/yr (2026/27 UKRI rate)",
+   "link_short": "qmul.ac.uk · maths funding",
+   "link_full": "https://www.qmul.ac.uk/maths/postgraduate/postgraduate-research/fees-and-funding/index.html",
+   "note": "all nationalities; international places capped"
+  },
+  {
+   "flag": "DK",
+   "city": "Odense",
+   "deadline": "2027-01-31",
+   "inst": "Univ. of Southern Denmark (IMADA)",
+   "topic": "Operator algebras: the structure of nuclear C*-algebras (Sapere Aude grant)",
+   "salary": "see official ad",
+   "link_short": "sdu.dk · IMADA vacancies",
+   "link_full": "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4508/",
+   "note": "recommendation letters due by the same date"
+  }
+ ]
+}
