@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-16",
+ "slot": 3,
+ "field_key": "chemistry",
+ "intro": "spotlight",
+ "spotlight": 1,
+ "hook_top": "Want a *paid PhD in Europe*? These 6 are open now",
+ "hook": "First closes 24 Dec: 6 funded chemistry PhDs in Europe, catalysis to PFAS clean-up.",
+ "hashtags": [
+  "#PhDPositions",
+  "#FundedPhD",
+  "#ChemistryPhD",
+  "#Catalysis",
+  "#Electrochemistry",
+  "#PhDinEurope",
+  "#Guruvarta"
+ ],
+ "positions": [
+  {
+   "flag": "SE",
+   "city": "Lund",
+   "deadline": "2026-12-24",
+   "inst": "Lund University (Dept. of Chemistry)",
+   "topic": "Design transition-metal complexes for homogeneous catalysis (organometallic chemistry)",
+   "salary": "see official ad",
+   "link_short": "lu.varbi.com · job 994294",
+   "link_full": "https://lu.varbi.com/en/what:job/jobID:994294/type:job/where:4/apply:1"
+  },
+  {
+   "flag": "NL",
+   "city": "Eindhoven",
+   "deadline": "2027-01-03",
+   "inst": "Eindhoven Univ. of Technology (TU/e)",
+   "topic": "Solar 'LEGO' blocks: luminescent plastic bricks that make electricity and drive sunlight-powered chemistry",
+   "salary": "€3,204–4,051/month gross",
+   "link_short": "academictransfer.com · job 366094",
+   "link_full": "https://www.academictransfer.com/en/jobs/366094/phd-in-chemistry-on-luminescent-electricity-generating-objects-lego"
+  },
+  {
+   "flag": "NL",
+   "city": "Delft",
+   "deadline": "2027-01-03",
+   "inst": "TU Delft (Chemical Engineering)",
+   "topic": "Keep copper electrodes stable while they convert CO2 and CO into fuels",
+   "salary": "€3,204–4,051/month gross",
+   "link_short": "academictransfer.com · job 366009",
+   "link_full": "https://www.academictransfer.com/en/jobs/366009/",
+   "note": "hands-on electrochemistry required"
+  },
+  {
+   "flag": "SE",
+   "city": "Uppsala",
+   "deadline": "2027-01-15",
+   "inst": "Uppsala University (Chemistry)",
+   "topic": "Flow-chemistry platform for new zirconium-hydride-catalysed reactions",
+   "salary": "PhD salary scale · see ad",
+   "link_short": "uu.varbi.com · job 995705",
+   "link_full": "https://uu.varbi.com/en/what:job/jobID:995705/"
+  },
+  {
+   "flag": "DE",
+   "city": "Straubing",
+   "deadline": "2027-01-31",
+   "inst": "TU Munich (Energy Materials)",
+   "topic": "Tailor-made carbon materials that remove 'forever chemical' PFAS from wastewater",
+   "salary": "TV-L E13 · 100% · see ad",
+   "link_short": "jobs.tum.de · Stelle 221",
+   "link_full": "https://jobs.tum.de/stellen/221-promotionsstelle-materialwissenschaftchemie-massgeschneiderte-kohlenstoffmateria"
+  },
+  {
+   "flag": "DE",
+   "city": "Tübingen",
+   "deadline": "2027-01-31",
+   "inst": "University of Tübingen",
+   "topic": "Discover and synthesise new natural products, solving structures by NMR and MS",
+   "salary": "TV-L E13 · 65% · see ad",
+   "link_short": "uni-tuebingen.de · jobs",
+   "link_full": "https://uni-tuebingen.de/universitaet/karriere/newsfullview-stellenangebote/article/3-year-phd-position-f-m-d-e13-tv-l-65",
+   "note": "DFG-funded, 3 years"
+  }
+ ]
+}

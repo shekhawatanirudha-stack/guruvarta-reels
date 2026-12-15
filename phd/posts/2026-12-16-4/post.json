@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-16",
+ "slot": 4,
+ "field_key": "engineering",
+ "open": "positions",
+ "hook_top": "Want a *paid PhD in Europe*? These 6 are open now",
+ "hook": "First closes 28 Dec: 6 funded engineering PhDs in Europe, offshore wind to nerve implants.",
+ "hashtags": [
+  "#PhDPositions",
+  "#FundedPhD",
+  "#EngineeringPhD",
+  "#GreenSteel",
+  "#EnergyStorage",
+  "#PhDinEurope",
+  "#Guruvarta"
+ ],
+ "positions": [
+  {
+   "flag": "FI",
+   "city": "Espoo",
+   "deadline": "2026-12-28",
+   "deadline_note": "23:59 Finnish time",
+   "inst": "Aalto University (Energy & Mech. Eng.)",
+   "topic": "Machine-learning digital twins to monitor floating offshore wind turbines",
+   "salary": "approx. EUR 3,000/month (gross)",
+   "link_short": "aalto.fi · open positions",
+   "link_full": "https://www.aalto.fi/en/open-positions/doctoral-researcher-in-physics-enhanced-machine-learning-for-floating-offshore-wind-digital-twins"
+  },
+  {
+   "flag": "NL",
+   "city": "Delft",
+   "deadline": "2027-01-03",
+   "inst": "TU Delft (Materials Sci. & Eng.)",
+   "topic": "How iron-oxide microstructures change during hydrogen-based green steelmaking",
+   "salary": "€3,204–4,051/month",
+   "link_short": "academictransfer.com · job 365997",
+   "link_full": "https://www.academictransfer.com/en/jobs/365997/phd-position-microstructure-formation-during-hydrogen-based-direct-reduction-of-iron-oxides"
+  },
+  {
+   "flag": "SE",
+   "city": "Stockholm",
+   "deadline": "2027-01-10",
+   "inst": "KTH (School of Engineering Sciences)",
+   "topic": "Digital weld inspection and fatigue modelling for aerospace parts (with GKN)",
+   "salary": "KTH doctoral scale · see ad",
+   "link_short": "kth.se · job 992415",
+   "link_full": "https://kth.se/lediga-jobb/992415?l=en"
+  },
+  {
+   "flag": "NL",
+   "city": "Delft",
+   "deadline": "2027-01-15",
+   "inst": "TU Delft (Microelectronics)",
+   "topic": "Biodegradable wireless implants that help damaged peripheral nerves regrow",
+   "salary": "€3,204–4,051/month gross",
+   "link_short": "academictransfer.com · job 366229",
+   "link_full": "https://www.academictransfer.com/en/jobs/366229/phd-position-biodegradable-wireless-implants-for-peripheral-nerve-regeneration"
+  },
+  {
+   "flag": "UK",
+   "city": "Manchester",
+   "deadline": "2027-01-23",
+   "inst": "Univ. of Manchester (Mech. & Aero. Eng.)",
+   "topic": "CFD and physics-informed AI for long-duration thermal energy storage",
+   "salary": "£21,805 tax-free annual stipend",
+   "link_short": "jobs.ac.uk · job DTJ736",
+   "link_full": "https://www.jobs.ac.uk/job/DTJ736/phd-studentship-cfd-of-particle-based-long-duration-energy-storage-systems",
+   "note": "Home and international applicants"
+  },
+  {
+   "flag": "UK",
+   "city": "Loughborough",
+   "deadline": "2027-02-28",
+   "inst": "Loughborough University",
+   "topic": "Ambient radio signals (TV, mobile) to detect forest wildfires early",
+   "salary": "£21,805 per annum stipend",
+   "link_short": "lboro.ac.uk · PhD projects",
+   "link_full": "https://www.lboro.ac.uk/study/postgraduate/research-degrees/phd-opportunities/phd-projects/passive-rf-tomography-for-wildfire-detection-in-forested-environments.html",
+   "note": "UK-rate fees covered only"
+  }
+ ]
+}
