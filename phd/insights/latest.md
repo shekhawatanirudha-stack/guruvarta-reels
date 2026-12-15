@@ -1,73 +1,70 @@
-# guruvarta_phd insights, 14 Dec 2026 (reviewer, 23:20 IST)
+# guruvarta_phd insights, 15 Dec 2026 (reviewer, 23:30 IST)
 
 ## Followers
-- **7,914** today (Windsor followers_count, fresh pull). Last log 7,690 on 11 Dec: **+224 in 3 days** (about 75 a day). No reviewer log on 12-13 Dec.
-- Gross new followers (Instagram, 1 day): 11 Dec 88, **12 Dec 114**, 13 Dec 44, 14 Dec 0 so far (day incomplete).
-- Account reach: 11 Dec 8,327, 12 Dec 9,963, 13 Dec 3,854, 14 Dec 1,430 so far.
-- Target 10,000 by 25 Dec: 2,086 to go in 11 days = **190 a day** (165 on 11 Dec). At the 3-day pace (75 a day) the account ends near 8,700.
+- **7,943** today (Windsor followers_count, cached; the plan has no on-demand refresh). 14 Dec log 7,914: **+29**.
+- Gross new followers (Instagram, 1 day): 11 Dec 88, 12 Dec 114, 13 Dec 44, **14 Dec 38** (final), 15 Dec 0 so far (day incomplete).
+- Account reach: 12 Dec 9,963, 13 Dec 3,854, 14 Dec 2,301, 15 Dec 1,103 so far.
+- Target 10,000 by 25 Dec: 2,057 to go in 10 days = **206 a day** (190 yesterday). At this week's pace without a new owner reel
+  (about 30-40 a day) the account ends near 8,300.
 
-## What moved followers: the owner's own reels, not the automated ones
-| Reel (owner, posted manually) | Posted | Views | Reach | Comments | Shares | Saves | Avg watch | Skip <3 s |
-|---|---|---|---|---|---|---|---|---|
-| "Paid 2027 Summer Internships: Portals & Info for Bachelor's & Master's Students" | 12 Dec | **15,589** | 12,312 | 240 | 263 | 517 | 8.4 s | 54% |
-| "Best university scholarship portals for high school and Bachelor's students" | 13 Dec | 2,373 | 1,917 | 9 | 21 | 21 | 4.9 s | 66% |
-| "Application and scholarship portal for school and bachelors students" | 12 Dec | 1,979 | 1,709 | 25 | 13 | 20 | 5.5 s | 63% |
-| "2 Research Papers That Helped Me Write My PhD Thesis at 25" (lifetime) | 8 Dec | 76,548 | 59,319 | 1,909 | 1,603 | 4,136 | 12.3 s | 40% |
-| "The best email any PhD student can receive" (lifetime) | 8 Dec | 10,802 | 7,829 | 38 | 53 | 164 | 8.0 s | 40% |
+## Today's position reels (all 4 posted; cached about 23:20 IST, slot 4 about 3 h old)
+| Slot | Field | Variant | Views | Reach | Likes | Shares | Saves | Avg watch | Skip <3 s |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 09:30 | AI & CS (reused 12 Dec video) | zoom intro | 217 | 164 | 0 | 0 | 0 | 2.5 s | 89% |
+| 2 13:30 | Biology | no intro | 197 | 163 | 0 | 0 | 1 | 2.0 s | 90% |
+| 3 17:30 | Chemistry (reused 14 Dec video) | zoom intro | 207 | 166 | 2 | 0 | 0 | **2.7 s** | **80%** |
+| 4 20:30 | Maths | trial reel, no intro | 116 | 106 | 0 | 0 | 1 | 1.6 s | 93% |
 
-The two biggest follow days (8 Dec 356, 12 Dec 114) are the days of the papers reel and the internships reel. Both are
-"useful resource list" reels from the owner, with a person on screen, aimed at students before or around the PhD.
+- Comments: each reel shows 1 comment, which is our own first comment. No genuine comments on any position reel today.
+- **Zoom intro A/B (first real data):** zoom 2.5-2.7 s, skip 80-89%; no zoom 2.0 s, 90% (biology). Two reels against one:
+  slightly in favour of zoom, not a conclusion. The whole range is still the 80-93% band every variant has landed in since 6 Dec.
+- **Trial reel (maths):** lowest reach and watch of the day at about 3 h. With the 3 trials of 9 Dec (reach 219 / 97 / 108, the
+  worst post that week), that is 4 trials that did not beat normal reels. Early read for today's, but enough to stop.
+- **Fields over 7 days (lifetime reels):** Psych & Neuro 11 Dec 334 views / 3.5 s / 77%; Chemistry 10 Dec 317 / 3.5 s / 84%;
+  Physics 14 Dec 308 / 3.2 s / 82%; Engineering 9 Dec 252 / 86% skip. AI & CS (217-295, 2.5-2.6 s) and Biology (197-280, 2.0-2.9 s)
+  are consistently at the bottom. Differences are small (100-ish views).
 
-## Automated position reels
-| Date | Slot | Field | Zoom intro | Views | Reach | Likes | Shares | Saves | Avg watch | Skip <3 s |
-|---|---|---|---|---|---|---|---|---|---|---|
-| 14 Dec | 4 | Physics (about 3.5 h old) | no | 246 | 183 | 0 | 0 | 1 | 3.1 s | 82% |
-| 11 Dec | 1 | AI & CS (lifetime) | no | 254 | 218 | 1 | 0 | 2 | 2.5 s | 87% |
-| 11 Dec | 2 | Biology | no | 277 | 216 | 0 | 0 | 3 | 2.9 s | 88% |
-| 11 Dec | 3 | Chemistry | no | 293 | 240 | 1 | 0 | 2 | 2.8 s | 84% |
-| 11 Dec | 4 | Psych & Neuro | no | **329** | **263** | 1 | 1 | 3 | **3.55 s** | **77%** |
+## Owner reels (lifetime) for comparison
+- "Paid 2027 Summer Internships: Portals & Info" (12 Dec): 15,928 views, 12,510 reach, 242 comments, 266 shares, 523 saves, 10.1 s, 54% skip.
+- "Best university scholarship portals..." (13 Dec): 2,440 views, 10 comments, 21 saves, 4.9 s, 66% skip.
+- "Application and scholarship portal..." (12 Dec): 2,010 views, 25 comments, 4.9-5.5 s, 63% skip.
+- No owner reel since 13 Dec; daily new followers fell 114 -> 44 -> 38 as the internships reel slowed. Every follow spike on this
+  account (8 Dec 356, 9 Dec 139, 12 Dec 114) followed an owner reel. Position reels reach 100-330 accounts each and show no follow effect.
 
-- 12 Dec slots 1-2 were built but never posted; 12 Dec slots 3-4, all of 13 Dec and 14 Dec slots 1-2 were never built; 14 Dec slot 3
-  (chemistry) was built but not posted. Scheduled-task history shows "usage limit reached" for build P1 on 14 Dec (00:57 IST) and the
-  17:25 posting run today. Only 1 of the last 12 planned reels went out.
-- Therefore the zoom-intro A/B planned for 12 Dec has **no data yet** (both zoom videos are unposted).
-- 11 Dec banner A/B at lifetime: question banner (slots 1, 3) 2.5-2.8 s, skip 84-87%; deadline banner (slots 2, 4) 2.9-3.55 s,
-  skip 77-88%. Two reels per arm: not a conclusion.
-- Over 8 days, position reels sit at 98-329 views and 77-98% early skip; owner reels sit at 1,250-76,548 views and 40-66% skip.
-- Reused programme-wide calls: ISTA graduate school (5 Dec, 8 Dec, 14 Dec) and IMPRS Cellular Biophysics (9 Dec, 14 Dec) were posted
-  again under a different field. Not wrong (both still open), but repeats within 30 days.
+## Video check (frames at 1, 5, 10, 22 s of the two new builds: 2026-12-15-2-biology, 2026-12-15-4-maths)
+- Both 24.8 s with AAC audio. Banner, cards, safe zones and the end card are clean; flags and salary chips readable.
+- Frames at 1 s and 5 s are identical: the first 6.5 s is one static frame of 3 dense cards (about 120 words). On a phone that is
+  too much to read before the 3-second skip point. Every test so far (salary / deadline / question banner, title slide vs
+  positions-first, zoom) kept that dense frame and stayed at 77-93% skip.
 
-## Video check (frames at 0.1, 1, 5, 10, 22 s of both 14 Dec reels)
-- Both 24.8 s, positions first, AAC audio present. Banner, card and safe zones fine; titles, flags, salary chips readable at phone size.
-- Physics (no zoom): frames 0.1, 1 and 5 s are identical; the first change comes at the swipe. Chemistry (zoom): 0.1 s frame shows the
-  card enlarged, 1 s settled; works as intended.
-- No engine change tonight: the last change (zoom) has not been measured, and new complexity raises the risk of failed runs while the
-  usage limit is already stopping runs.
+## Engine change tonight (opt-in, tested)
+- New `"intro": "spotlight"` in post.json: the reel opens on ONE position in big type for 3 s: flag + country, "Funded PhD in
+  <field>", institution, salary chip, "Apply by <date>", "+5 more open now", then the normal position slides (title slide dropped,
+  28.4 s). Optional `"spotlight": 0-5` picks the position; default is the first whose salary states an amount.
+- Rebuilt the 5 Dec chemistry example (default and spotlight, three spotlight positions incl. a long salary and "United Kingdom");
+  stills checked, audio present, no overflow. Default builds are unchanged.
 
 ## Conclusion
-- The automated reels do not drive follows; the owner's resource-list reels do. 190 a day needs at least one owner reel a day in the
-  internships / scholarship-portal / papers style until 25 Dec. The automation should cost less and fail less, so it stops eating the
-  usage that also runs the posts.
+- The automated reels cannot close a 206-a-day gap on their own; they hold 100-330 reach and do not move follows. The one thing
+  that does is an owner "resource list" reel (portals, papers, internships). The automation keeps running (the 4 daily posts are
+  steady again) and tests one bigger change to the opening, because small banner and motion changes have been exhausted.
 
-## Do next (builds P1 and P2 for 15 Dec apply this)
-- **Reuse, do not rebuild (saves usage, avoids failed runs):**
-  - Slot 1 (AI & CS): reuse the unposted 12 Dec video `phd/videos/2026-12-12-1-ai_cs.mp4` and its caption from
-    `phd/posts/2026-12-12-1/caption.txt`. First open the 6 official links; if any is closed or under 3 days from 15 Dec, build a fresh
-    slot 1 instead. Do not log the positions again.
-  - Slot 3 (Chemistry): reuse the unposted 14 Dec video `phd/videos/2026-12-14-3-chemistry.mp4` with its caption, same check
-    (first deadline Uppsala 23 Dec, fine).
-  - Slot 2 (Biology) and slot 4 (Tuesday = Mathematics): build new.
-- **Opening:** `"open": "positions"` on the new builds.
-- **Zoom A/B (rerun, never measured):** the reused slots 1 and 3 already have zoom; new slots 2 and 4 leave `intro` unset.
-- **Banner:** new builds keep `"hook_top": "Want a *paid PhD in Europe*? These 6 are open now"` so zoom is the only video variable.
-- **Trial reel test (new):** slot 4 (maths) gets `"trial": true` to measure non-follower distribution. Compare its reach with slot 2.
+## Do next (builds P1 and P2 for 16 Dec apply this)
+- **Spotlight A/B:** slots 1 (AI & CS) and 3 (Chemistry) set `"intro": "spotlight"`. Choose `"spotlight"` = the position with the
+  clearest stated pay (a monthly or yearly amount, not "see ad"); if none of the 6 states an amount, leave `intro` unset.
+  Slots 2 (Biology) and 4 (Wednesday = Engineering) set `"open": "positions"` and no intro (control).
+- **Zoom:** not used tomorrow (one variable at a time).
+- **No trial reels:** no slot gets `"trial": true` (4 trials, none beat a normal reel).
+- **Banner:** keep `"hook_top": "Want a *paid PhD in Europe*? These 6 are open now"` on all slots.
+- **Subfield focus (cheap tilt to what held viewers best):** Biology: favour neuroscience / brain / immunology projects
+  (Psych & Neuro had the best hold of the week). AI & CS: favour applied projects (health, robotics). Chemistry: as before.
 - **Eligibility filter:** unchanged: at most 1 of 6 restricted to nationals / Home fees / local language; never citizenship-only.
-- **No repeats of programme-wide calls:** treat a URL already in `log/phd_used_positions.json` in the last 30 days as used in every
-  field (ISTA, IMPRS Cellular Biophysics, Tampere, Sussex Neuroscience are used).
-- **Caption first line:** under 90 characters, lead with the first deadline; add "open to international applicants" only if the
-  official ads show at least 5 of 6 accept them.
-- **First comment:** one short question, varied, e.g. "Pure or applied maths? One word." / "Which country is your first choice?"
-  Never promise to find or send anything (comment replies are off).
+- **No repeats of programme-wide calls** within 30 days in any field (ISTA, IMPRS Cellular Biophysics, IMPRS Molecular Organ
+  Biology, Imperial Life Sciences, Tampere, Sussex Neuroscience, Sussex AI, Edinburgh Maths, QMUL Maths are used).
+- **Caption first line:** under 90 characters, lead with the first deadline; "open to international applicants" only if at least 5 of 6 ads say so.
+- **First comment:** one short question, no promises (comment replies are off), e.g. "Which country is your first choice?" /
+  "MSc done or still studying? One word." Today's "pick one" questions got no answers on any reel.
 - **No carousels, no collaborators** (Instagram rejected collaborator "guruvarta" on 8 Dec).
-- **If a build fails with "slide N overflows":** shorten `link_short` first, then the topic (2 lines max).
-- Posting times unchanged.
+- **If a build fails with "slide N overflows":** shorten `link_short` first, then the topic (2 lines max). "slide 6" is the spotlight:
+  shorten `inst`.
+- Posting times unchanged (09:30, 13:30, 17:30, 20:30 IST). Reach per reel does not differ by slot in the data so far.

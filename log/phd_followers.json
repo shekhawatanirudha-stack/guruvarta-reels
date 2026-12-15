@@ -77,5 +77,16 @@
   "target_date": "2026-12-25",
   "days_left": 11,
   "needed_per_day": 190
+ },
+ {
+  "date": "2026-12-15",
+  "followers": 7943,
+  "gain_since_last_log": 29,
+  "days_since_last_log": 1,
+  "note": "Windsor followers_count about 23:20 IST (cached; plan has no on-demand refresh). Instagram 'new followers (1 day)', gross: 14 Dec 38 (final), 15 Dec 0 so far (day incomplete). Account reach: 14 Dec 2,301 (final), 15 Dec 1,103 so far. No owner reel since 13 Dec. All 4 position reels of 15 Dec posted: 116-217 views, reach 106-166, 0 genuine comments.",
+  "target": 10000,
+  "target_date": "2026-12-25",
+  "days_left": 10,
+  "needed_per_day": 206
  }
 ]

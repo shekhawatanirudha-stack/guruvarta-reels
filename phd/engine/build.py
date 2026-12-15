@@ -115,6 +115,39 @@ def positions_slide(n, post, logo, cards, pre, hl, hl_col, offset):
 <span style="{C};font-size:40px;transform:rotate(-3deg);display:inline-block">full links in caption &#8594;</span></div></div>'''
 
 
+def spotlight_index(post):
+    """Position shown big in the spotlight opening: post["spotlight"] (0-5) if set, else the first one whose salary
+    states an amount (has a digit), else the soonest."""
+    P = post["positions"]
+    if isinstance(post.get("spotlight"), int) and 0 <= post["spotlight"] < 6: return post["spotlight"]
+    for i, p in enumerate(P):
+        if any(ch.isdigit() for ch in p["salary"]): return i
+    return 0
+
+
+def spotlight_slide(post, logo):
+    """15 Dec A/B: post.json "intro": "spotlight" opens on ONE position in phone-size type (country, salary, deadline)
+    for 3 s, then the usual position slides. Every earlier test kept a dense 3-card frame at 0 s and skip stayed 80-92%."""
+    A = post["accent"]; P = post["positions"]; k = spotlight_index(post); p = P[k]
+    sal = e(p["salary"]); ss = 58 if len(p["salary"]) <= 22 else 48
+    cs = 110 if len(p["country"]) <= 12 else 84
+    return f'''<div class="paper" style="{ROOTSTYLE}">
+<div style="display:flex;align-items:center;justify-content:space-between">
+<div style="display:flex;align-items:center;gap:16px"><img src="{logo}" alt="" style="width:68px;height:68px;border-radius:16px;border:3px solid {INK};display:block"/>
+<div style="display:flex;flex-direction:column;gap:2px"><span style="{H};font-size:32px;line-height:1">Guruvarta</span><span style="{I};font-weight:600;font-size:19px;opacity:.75">PhD Guidance</span></div></div>
+<div style="{I};font-weight:800;font-size:26px;background:{CORAL};color:#fff;border:3px solid {INK};border-radius:999px;padding:10px 24px;box-shadow:4px 4px 0 {INK};transform:rotate(3deg)">OPEN NOW</div></div>
+<div style="flex:1;display:flex;flex-direction:column;justify-content:space-evenly">
+<div style="display:flex;align-items:center;gap:30px">{flag(p["flag"],195,130,"s")}
+<div style="{H};font-size:{cs}px;line-height:.95;letter-spacing:-2px">{e(p["country"])}</div></div>
+<div><div style="{H};font-size:68px;line-height:1.02">Funded PhD in {e(post["field_short"])}</div>
+<div style="{I};font-weight:700;font-size:38px;line-height:1.25;margin-top:14px;color:#2A2A2A">{e(p["inst"])}</div></div>
+<div style="display:flex"><div style="display:flex;align-items:center;gap:18px;background:{A};border:3px solid #111;border-radius:26px;padding:20px 30px;box-shadow:7px 7px 0 #111;transform:rotate(-1.5deg);{H};font-size:{ss}px;line-height:1.05;max-width:900px">{icon("wallet",56)}<span>{sal}</span></div></div>
+<div style="{H};font-size:88px;line-height:1">Apply by <span style="color:{CORAL}">{dl_short(p["_dl"])}</span></div></div>
+<div style="display:flex;justify-content:space-between;align-items:flex-end">
+<span style="{C};font-size:54px;transform:rotate(-3deg);display:inline-block">+5 more open now &#8594;</span>
+<div style="transform:rotate(6deg)">{mascot(post["mascot"], A, 170)}</div></div></div>'''
+
+
 def tip_card(A, ic, title, lines):
     li = "".join(f'<li style="margin:0 0 6px 0">{l}</li>' for l in lines)
     return f'''<div style="{CARD};padding:24px 28px;display:flex;gap:22px;align-items:flex-start">
@@ -235,8 +268,11 @@ def encode(outdir, out_mp4, check_prefix, open_on_positions=False, intro=None):
     bg = np.array(Image.open(os.path.join(outdir, "bg.png")).convert("RGB"))
     sl = [np.array(Image.open(os.path.join(outdir, f"slide{i}.png")).convert("RGB").resize((SW, SH), Image.LANCZOS)) for i in range(1, 6)]
     holds, TR, RISE = [2.0, 6.0, 6.0, 5.5, 5.0], 0.6, 0.55  # 7 Dec: slide 1 cut to 2 s so the positions appear before the 3 s skip point (88-96% skipped in 3 s)
-    if open_on_positions:  # 9 Dec A/B: post.json "open": "positions" drops the title slide, so frame 0 already shows 3 real positions
+    if open_on_positions or intro == "spotlight":  # 9 Dec A/B: post.json "open": "positions" drops the title slide, so frame 0 already shows 3 real positions
         sl = sl[1:]; holds = [6.5, 6.0, 5.5, 5.0]
+    if intro == "spotlight":  # 15 Dec A/B: one position in big type for 3 s, then the position slides (28.4 s)
+        sp = np.array(Image.open(os.path.join(outdir, "spotlight.png")).convert("RGB").resize((SW, SH), Image.LANCZOS))
+        sl = [sp] + sl; holds = [3.0] + holds
     segs, t = [], 0
     for i, h in enumerate(holds):
         segs.append(("hold", i, t, t + h)); t += h
@@ -345,8 +381,11 @@ def main():
              page(positions_slide(2, post, logo, P[:3], "Closing first:" if hl1.startswith("by ") else "Closing in", hl1, CORAL, 0), A),
              page(positions_slide(3, post, logo, P[3:], "More time:", hl2, A, 3), A),
              page(slide4(post, logo), A), page(slide5(post, logo), A)]
-    problems = asyncio.run(render_all(htmls, bg_page(post), sdir))
+    if post.get("intro") not in (None, "zoom", "spotlight"): fail("intro must be zoom or spotlight")
+    extra = [page(spotlight_slide(post, logo), A)] if post.get("intro") == "spotlight" else []
+    problems = asyncio.run(render_all(htmls + extra, bg_page(post), sdir))
     if problems: fail("; ".join(problems))
+    if extra: os.replace(os.path.join(sdir, "slide6.png"), os.path.join(sdir, "spotlight.png"))
     name = f"{post['date']}-{post['slot']}-{post['field_key']}.mp4"
     out = os.path.join(ROOT, "docs", "phd", "videos", name); os.makedirs(os.path.dirname(out), exist_ok=True)
     N, dur = encode(sdir, out, os.path.join(pdir, "check"), post.get("open") == "positions", post.get("intro"))
