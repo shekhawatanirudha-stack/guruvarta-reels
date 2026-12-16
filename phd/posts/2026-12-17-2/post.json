@@ -1,0 +1,87 @@
+{
+ "date": "2026-12-17",
+ "slot": 2,
+ "field_key": "biology",
+ "open": "positions",
+ "hook_top": "Want a *paid PhD in Europe*? These 6 are open now",
+ "hook": "First closes 22 Dec: 6 funded biology PhDs in Europe, immunology to brain.",
+ "hashtags": [
+  "#PhDPositions",
+  "#FundedPhD",
+  "#BiologyPhD",
+  "#Immunology",
+  "#Neuroscience",
+  "#PhDinEurope",
+  "#Guruvarta"
+ ],
+ "positions": [
+  {
+   "flag": "DK",
+   "city": "Copenhagen",
+   "deadline": "2026-12-22",
+   "deadline_note": "11:59 pm CET",
+   "inst": "Univ. of Copenhagen (ISIM)",
+   "topic": "Immune recovery after stem cell transplant in myelofibrosis, and its link to relapse",
+   "salary": "approx. DKK 31,800/month + pension",
+   "link_short": "jobbank.dk · 3175647",
+   "link_full": "https://jobbank.dk/job/3175647/"
+  },
+  {
+   "flag": "DE",
+   "city": "Erlangen",
+   "deadline": "2026-12-31",
+   "inst": "FAU Erlangen-Nürnberg (CRC 1540)",
+   "topic": "How mechanical forces and wireless stimulation shape new neurons in the adult brain",
+   "salary": "TV-L E13 · 67% · see ad",
+   "link_short": "nat.fau.eu · Gregurec group",
+   "link_full": "https://www.chemistry.nat.fau.eu/research/research-groups/gregurec-group/career-opportunities/",
+   "note": "apply via CRC 1540 portal, project B06"
+  },
+  {
+   "flag": "UK",
+   "city": "Cambridge",
+   "deadline": "2027-01-13",
+   "inst": "Univ. of Cambridge (Medicine)",
+   "topic": "How gut microbes affect human physiology and disease: bioinformatics plus wet lab",
+   "salary": "UKRI-rate stipend · see ad",
+   "link_short": "cam.ac.uk · jobs RC51731",
+   "link_full": "https://www.cam.ac.uk/jobs/phd-studentship-fixed-term-rc51731",
+   "note": "for UK candidates"
+  },
+  {
+   "flag": "DE",
+   "city": "Erlangen",
+   "deadline": "2027-01-15",
+   "inst": "Univ. Hospital Erlangen (NEUROMAGIC)",
+   "topic": "Magnetic-nanomaterial brain stimulation tested in human brain slices",
+   "salary": "see official ad",
+   "link_short": "arbeitsagentur.de · DC6",
+   "link_full": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15013-4002527666044256-S",
+   "note": "MSCA doctoral network"
+  },
+  {
+   "flag": "BE",
+   "city": "Antwerp",
+   "deadline": "2027-01-17",
+   "deadline_note": "23:59 CET",
+   "inst": "University of Antwerp (dIscOverNET)",
+   "topic": "CAR-NK cell immunotherapy against neuroendocrine tumours (project DC3)",
+   "salary": "see official ad",
+   "link_short": "uantwerpen.be · discovernet",
+   "link_full": "https://www.uantwerpen.be/en/projects/discovernet/apply-now/",
+   "note": "MSCA salary, any nationality"
+  },
+  {
+   "flag": "NL",
+   "city": "Rotterdam",
+   "deadline": "2027-01-17",
+   "deadline_note": "23:59 CET",
+   "inst": "Erasmus MC (dIscOverNET)",
+   "topic": "Dendritic cell therapy targeting SSTR2 to fight neuroendocrine tumours (project DC4)",
+   "salary": "see official ad",
+   "link_short": "uantwerpen.be · discovernet",
+   "link_full": "https://www.uantwerpen.be/en/projects/discovernet/apply-now/",
+   "note": "MSCA salary, any nationality"
+  }
+ ]
+}
