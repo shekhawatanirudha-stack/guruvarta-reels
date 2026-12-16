@@ -1,0 +1,83 @@
+{
+ "date": "2026-12-17",
+ "slot": 4,
+ "field_key": "psychology",
+ "open": "positions",
+ "hook_top": "Want a *paid PhD in Europe*? These 6 are open now",
+ "hook": "First closes 22 Dec: 6 funded psychology & neuroscience PhDs in Europe, fMRI to autism.",
+ "hashtags": [
+  "#PhDPositions",
+  "#FundedPhD",
+  "#PsychologyPhD",
+  "#Neuroscience",
+  "#CognitiveNeuroscience",
+  "#PhDinEurope",
+  "#Guruvarta"
+ ],
+ "positions": [
+  {
+   "flag": "SE",
+   "city": "Solna",
+   "deadline": "2026-12-22",
+   "inst": "Karolinska Institutet (KBH)",
+   "topic": "Autism: the behavioural, brain-imaging and genetic basis of sensory over-responsivity in twins",
+   "salary": "see official ad",
+   "link_short": "kidoktorand.varbi.com · 992290",
+   "link_full": "https://kidoktorand.varbi.com/en/what:job/jobID:992290/"
+  },
+  {
+   "flag": "UK",
+   "city": "Brighton",
+   "deadline": "2027-01-04",
+   "deadline_note": "23:45 GMT",
+   "inst": "University of Sussex (Psychology)",
+   "topic": "LGBTQ+ health and wellbeing inequalities, using longitudinal and genetically informed data",
+   "salary": "RA salary £35,303 per annum",
+   "link_short": "sussex.ac.uk · funding 1993",
+   "link_full": "https://www.sussex.ac.uk/study/fees-funding/phd-funding/view/1993-Investigating-LGBTQ+-Health-and-wellbeing-Inequalities-Using-Longitudinal-and-Genetically-Informed-Data",
+   "note": "Home fees covered; international pay fee difference"
+  },
+  {
+   "flag": "SE",
+   "city": "Solna",
+   "deadline": "2027-01-05",
+   "inst": "Karolinska Institutet (NVS)",
+   "topic": "Can a short smell test predict dementia risk in people with subjective cognitive decline?",
+   "salary": "see official ad",
+   "link_short": "kidoktorand.varbi.com · 994211",
+   "link_full": "https://kidoktorand.varbi.com/en/what:job/jobID:994211/"
+  },
+  {
+   "flag": "NL",
+   "city": "Rotterdam",
+   "deadline": "2027-01-15",
+   "inst": "Erasmus Univ. Rotterdam (Neuroeconomics)",
+   "topic": "Decision neuroscience: fMRI studies of how we decide",
+   "salary": "€ 3.204 - € 4.051",
+   "link_short": "eur.nl · vacancies",
+   "link_full": "https://www.eur.nl/en/vacancies/phd-position-decision-neuroscience-0",
+   "note": "fMRI experience needed"
+  },
+  {
+   "flag": "DE",
+   "city": "Bamberg",
+   "deadline": "2027-01-17",
+   "inst": "University of Bamberg (Dev. Psychology)",
+   "topic": "Day-to-day changes in everyday thinking and well-being",
+   "salary": "TV-L E13 · 75% · see ad",
+   "link_short": "uni-bamberg.de · WELLCOG PhD",
+   "link_full": "https://www.uni-bamberg.de/fileadmin/abt-personal/Homepage_ab_2016-03/10_Stellenausschreibungen/02_Wissenschaftliche_Beschaeftigte/2027_01_17_HuWi_LS_Entwickl.psy._Bild.u_Lernen_Projekt.pdf",
+   "note": "German and English required"
+  },
+  {
+   "flag": "NL",
+   "city": "Amsterdam",
+   "deadline": "2027-01-31",
+   "inst": "Vrije Universiteit Amsterdam (CNCR)",
+   "topic": "How neuromodulators act on human cortical neurons",
+   "salary": "€3204—€4051 per month",
+   "link_short": "academictransfer.com · job 366170",
+   "link_full": "https://www.academictransfer.com/366170/"
+  }
+ ]
+}

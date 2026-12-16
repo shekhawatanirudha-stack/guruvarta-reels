@@ -1,0 +1,84 @@
+{
+ "date": "2026-12-17",
+ "slot": 3,
+ "field_key": "chemistry",
+ "open": "positions",
+ "hook_top": "Want a *paid PhD in Europe*? These 6 are open now",
+ "hook": "First closes 20 Dec: 6 funded chemistry PhDs in Europe, CO2 catalysts to batteries.",
+ "hashtags": [
+  "#PhDPositions",
+  "#FundedPhD",
+  "#ChemistryPhD",
+  "#Catalysis",
+  "#EnergyMaterials",
+  "#PhDinEurope",
+  "#Guruvarta"
+ ],
+ "positions": [
+  {
+   "flag": "UK",
+   "city": "Exeter",
+   "deadline": "2026-12-20",
+   "deadline_note": "midnight",
+   "inst": "University of Exeter (Engineering)",
+   "topic": "Copper catalysts that turn CO2 into ethylene by electrolysis",
+   "salary": "stipend at least £21,805 per year",
+   "link_short": "exeter.ac.uk · award 6024",
+   "link_full": "https://www.exeter.ac.uk/study/funding/award/?id=6024",
+   "note": "UK and international applicants eligible"
+  },
+  {
+   "flag": "SE",
+   "city": "Lund",
+   "deadline": "2026-12-31",
+   "inst": "Lund University (Dept. of Chemistry)",
+   "topic": "Optical sensors that image oxygen, pH and nitrate in soil",
+   "salary": "see official ad",
+   "link_short": "lu.varbi.com · job 994324",
+   "link_full": "https://lu.varbi.com/en/what:job/jobID:994324/type:job/where:4/apply:1"
+  },
+  {
+   "flag": "SE",
+   "city": "Uppsala",
+   "deadline": "2027-01-08",
+   "inst": "Uppsala University (Ångström Chem.)",
+   "topic": "Gas analysis of side reactions in solid-state batteries",
+   "salary": "see official ad",
+   "link_short": "uu.se · job 996879",
+   "link_full": "https://www.uu.se/en/about-uu/join-us/jobs-and-vacancies/job-details?query=996879"
+  },
+  {
+   "flag": "DE",
+   "city": "Kiel",
+   "deadline": "2027-01-10",
+   "inst": "Kiel University (Inorganic Chemistry)",
+   "topic": "Cooperative catalysis with ambiphile ligands and Fe, Co or Ni",
+   "salary": "TV-L E13 · 66% · see ad",
+   "link_short": "jobs.uni-kiel.de · 75a9d59d",
+   "link_full": "https://jobs.uni-kiel.de/jobposting/75a9d59d3cc876b5607ddce7ffb946cd30002ee80",
+   "note": "German or English at B2"
+  },
+  {
+   "flag": "DE",
+   "city": "Dresden",
+   "deadline": "2027-01-17",
+   "inst": "TU Dresden (Boysen-TUD Research Group)",
+   "topic": "Fuel-cell cathodes: oxygen-reduction electrocatalysis",
+   "salary": "monthly stipend of EUR 2,300",
+   "link_short": "stellenticket.tu-berlin · 209359",
+   "link_full": "https://stellenticket.tu-berlin.de/en/job-offers/209359",
+   "note": "stipend, up to 3 years"
+  },
+  {
+   "flag": "UK",
+   "city": "Southampton",
+   "deadline": "2027-04-02",
+   "inst": "University of Southampton (Chemistry)",
+   "topic": "Computational design of catalysts that put CO2 to use",
+   "salary": "see official ad",
+   "link_short": "southampton.ac.uk · PGR projects",
+   "link_full": "https://www.southampton.ac.uk/study/postgraduate-research/projects/predictive-design-of-heterogeneous-catalysts-for-co2",
+   "note": "competition-funded: apply early"
+  }
+ ]
+}
