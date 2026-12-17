@@ -1942,5 +1942,59 @@
   "topic": "How neuromodulators act on human cortical neurons",
   "deadline": "2027-01-31",
   "link": "https://www.academictransfer.com/366170/"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": 1,
+  "field_key": "engineering",
+  "inst": "University of Twente (Power Electronics)",
+  "topic": "Spacecraft power: high step-up DC/DC converters for electric propulsion",
+  "deadline": "2026-12-31",
+  "link": "https://www.academictransfer.com/365678/"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": 1,
+  "field_key": "engineering",
+  "inst": "UCL (Electronic & Electrical Eng.)",
+  "topic": "Biomedical radar: portable microwave imaging to locate metal fragments in the body",
+  "deadline": "2027-01-08",
+  "link": "https://www.ucl.ac.uk/engineering/4-year-fully-funded-studentship-biomedical-radar-imaging-localizing-embedded-foreign-bodies"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": 1,
+  "field_key": "engineering",
+  "inst": "DTU Wind and Energy Systems",
+  "topic": "Cyber-resilient power grids: reliable grid monitoring under attack",
+  "deadline": "2027-01-15",
+  "link": "https://jobbank.dk/job/3173465/"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": 1,
+  "field_key": "engineering",
+  "inst": "Univ. of Southern Denmark (SDU Robotics)",
+  "topic": "Dexterous robot manipulation for lab automation with human tools",
+  "deadline": "2027-01-28",
+  "link": "https://jobbank.dk/en/job/3168578/syddansk-universitet-university-of-southern-denmark-sdu/phd-positions-in-dexterous-manipulation-for-laboratory-automation-at-sdu-robotics"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": 1,
+  "field_key": "engineering",
+  "inst": "TU Delft (Mechanical Engineering)",
+  "topic": "World models plus control theory for soft robots and humanoids",
+  "deadline": "2027-01-31",
+  "link": "https://www.academictransfer.com/en/jobs/366266/phd-position-world-models-and-control-for-complex-robot-embodiments/"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": 1,
+  "field_key": "engineering",
+  "inst": "KTH Royal Inst. of Technology (EECS)",
+  "topic": "Robust power grids that withstand extreme weather and cyberattacks (READY centre)",
+  "deadline": "2027-02-11",
+  "link": "https://kth.se/lediga-jobb/995041?l=en"
  }
 ]

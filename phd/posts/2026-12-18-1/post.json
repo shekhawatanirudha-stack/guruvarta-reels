@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-18",
+ "slot": 1,
+ "field_key": "engineering",
+ "open": "positions",
+ "hook_top": "Want a *paid PhD in Europe*? These 6 are open now",
+ "hook": "First closes 31 Dec: 6 funded engineering PhDs in Europe, robotics to power grids.",
+ "hashtags": [
+  "#PhDPositions",
+  "#FundedPhD",
+  "#EngineeringPhD",
+  "#Robotics",
+  "#EnergySystems",
+  "#PhDinEurope",
+  "#Guruvarta"
+ ],
+ "positions": [
+  {
+   "flag": "NL",
+   "city": "Enschede",
+   "deadline": "2026-12-31",
+   "inst": "University of Twente (Power Electronics)",
+   "topic": "Spacecraft power: high step-up DC/DC converters for electric propulsion",
+   "salary": "€3,204–4,051/month gross",
+   "link_short": "academictransfer.com · 365678",
+   "link_full": "https://www.academictransfer.com/365678/"
+  },
+  {
+   "flag": "UK",
+   "city": "London",
+   "deadline": "2027-01-08",
+   "deadline_note": "12:00 GMT",
+   "inst": "UCL (Electronic & Electrical Eng.)",
+   "topic": "Biomedical radar: portable microwave imaging to locate metal fragments in the body",
+   "salary": "£26,022 stipend (2026/27)",
+   "link_short": "ucl.ac.uk · radar PhD",
+   "link_full": "https://www.ucl.ac.uk/engineering/4-year-fully-funded-studentship-biomedical-radar-imaging-localizing-embedded-foreign-bodies",
+   "note": "UCL covers international fee gap"
+  },
+  {
+   "flag": "DK",
+   "city": "Kgs. Lyngby",
+   "deadline": "2027-01-15",
+   "deadline_note": "23:59 Danish time",
+   "inst": "DTU Wind and Energy Systems",
+   "topic": "Cyber-resilient power grids: reliable grid monitoring under attack",
+   "salary": "see official ad",
+   "link_short": "jobbank.dk · job 3173465",
+   "link_full": "https://jobbank.dk/job/3173465/"
+  },
+  {
+   "flag": "DK",
+   "city": "Odense",
+   "deadline": "2027-01-28",
+   "deadline_note": "23:59 CET",
+   "inst": "Univ. of Southern Denmark (SDU Robotics)",
+   "topic": "Dexterous robot manipulation for lab automation with human tools",
+   "salary": "DKK 37,313/mo gross incl. pension",
+   "link_short": "jobbank.dk · job 3168578",
+   "link_full": "https://jobbank.dk/en/job/3168578/syddansk-universitet-university-of-southern-denmark-sdu/phd-positions-in-dexterous-manipulation-for-laboratory-automation-at-sdu-robotics"
+  },
+  {
+   "flag": "NL",
+   "city": "Delft",
+   "deadline": "2027-01-31",
+   "inst": "TU Delft (Mechanical Engineering)",
+   "topic": "World models plus control theory for soft robots and humanoids",
+   "salary": "€3,204–4,051/month",
+   "link_short": "academictransfer.com · 366266",
+   "link_full": "https://www.academictransfer.com/en/jobs/366266/phd-position-world-models-and-control-for-complex-robot-embodiments/"
+  },
+  {
+   "flag": "SE",
+   "city": "Stockholm",
+   "deadline": "2027-02-11",
+   "deadline_note": "midnight CET",
+   "inst": "KTH Royal Inst. of Technology (EECS)",
+   "topic": "Robust power grids that withstand extreme weather and cyberattacks (READY centre)",
+   "salary": "see official ad",
+   "link_short": "kth.se · lediga-jobb 995041",
+   "link_full": "https://kth.se/lediga-jobb/995041?l=en",
+   "note": "salary per KTH doctoral salary agreement"
+  }
+ ]
+}
