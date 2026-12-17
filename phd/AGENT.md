@@ -101,7 +101,7 @@ comments, and emails the owner. **Builds read `phd/insights/latest.md` first and
 (hooks, first comments, which fields or subfields to favour, trial or collab flags, skipping weak slots).
 ## GOAL: 10,000 followers on guruvarta_phd by 25 December 2026
 
-Everything serves this target. The gain still needed per day is in `log/phd_followers.json` (142/day on 5 Dec, 159/day on 7 Dec, 150/day on 9 Dec, 165/day on 11 Dec, 190/day on 14 Dec, 206/day on 15 Dec, 225/day on 16 Dec). The reviewer owns the strategy and may change
+Everything serves this target. The gain still needed per day is in `log/phd_followers.json` (142/day on 5 Dec, 159/day on 7 Dec, 150/day on 9 Dec, 165/day on 11 Dec, 190/day on 14 Dec, 206/day on 15 Dec, 225/day on 16 Dec, 246/day on 17 Dec). The reviewer owns the strategy and may change
 anything under `phd/` to hit it: the plan, captions, hooks, fields, slot use, and the video itself (engine
 `phd/engine/`: hook slide, timing, layout, colours, length), as long as the design stays recognisably
 Guruvarta and every fact stays verified. After any engine change, render one test still and check it before
