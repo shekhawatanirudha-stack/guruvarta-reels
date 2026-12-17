@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-18",
+ "slot": 4,
+ "field_key": "physics",
+ "open": "positions",
+ "hook_top": "Want a *paid PhD in Europe*? These 6 are open now",
+ "hook": "First closes 23 Dec: 6 funded physics PhDs in Europe, from photonics to neutrinos.",
+ "hashtags": [
+  "#PhDPositions",
+  "#FundedPhD",
+  "#PhysicsPhD",
+  "#Photonics",
+  "#ParticlePhysics",
+  "#PhDinEurope",
+  "#Guruvarta"
+ ],
+ "positions": [
+  {
+   "flag": "DE",
+   "city": "Duisburg",
+   "deadline": "2026-12-23",
+   "inst": "Univ. Duisburg-Essen (Theor. Physics)",
+   "topic": "Modelling magnetic skyrmions for brain-inspired computing",
+   "salary": "TV-L E13 · 75% · see ad",
+   "link_short": "arbeitsagentur.de · 1208800958",
+   "link_full": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208800958-S",
+   "note": "apply by email, code 586-26"
+  },
+  {
+   "flag": "NL",
+   "city": "Eindhoven",
+   "deadline": "2027-01-03",
+   "inst": "TU/e (Electro-Optical Communication)",
+   "topic": "Photonic chips that switch fast to link AI computer clusters",
+   "salary": "€3,204–4,051/month gross",
+   "link_short": "academictransfer.com · 363735",
+   "link_full": "https://www.academictransfer.com/en/jobs/363735/phd-in-fast-controlled-photonic-integrated-switches-for-high-performance-artificial-intelligence-compute-clusters"
+  },
+  {
+   "flag": "DK",
+   "city": "Kgs. Lyngby",
+   "deadline": "2027-01-03",
+   "deadline_note": "23:59 Danish time",
+   "inst": "DTU Electro (Nanophotonics)",
+   "topic": "Topological photonics: designing photonic crystals",
+   "salary": "see official ad",
+   "link_short": "jobbank.dk · 3176990",
+   "link_full": "https://jobbank.dk/job/3176990/",
+   "note": "salary per Danish collective agreement"
+  },
+  {
+   "flag": "DK",
+   "city": "Copenhagen",
+   "deadline": "2027-01-10",
+   "deadline_note": "23:59 GMT+2",
+   "inst": "Niels Bohr Institute, Copenhagen",
+   "topic": "Superconducting and spin qubits in germanium devices",
+   "salary": "see official ad",
+   "link_short": "jobbank.dk · 3176579",
+   "link_full": "https://jobbank.dk/job/3176579/",
+   "note": "salary per Danish state agreement"
+  },
+  {
+   "flag": "UK",
+   "city": "Brighton",
+   "deadline": "2027-01-31",
+   "deadline_note": "23:45",
+   "inst": "University of Sussex (Physics)",
+   "topic": "Theoretical or experimental particle physics, 3.5 years",
+   "salary": "£21,805/yr (2026/27)",
+   "link_short": "sussex.ac.uk · STFC PhD",
+   "link_full": "https://www.sussex.ac.uk/study/fees-funding/phd-funding/view/2011-STFC-PhD-Studentships-in-Theoretical-Particle-Physics,-Experimental-Particle-Physics-or-Astronomy"
+  },
+  {
+   "flag": "UK",
+   "city": "Manchester",
+   "deadline": "2027-02-19",
+   "inst": "University of Manchester (HEP)",
+   "topic": "Neutrino physics: is the neutrino its own antiparticle?",
+   "salary": "£21,805/yr tax-free stipend",
+   "link_short": "jobs.ac.uk · DTS152",
+   "link_full": "https://www.jobs.ac.uk/job/DTS152/phd-studentship-single-ion-capture-and-imaging-to-determine-the-majorana-nature",
+   "note": "Home fee students only"
+  }
+ ]
+}
