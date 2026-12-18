@@ -1,37 +1,40 @@
 [
- {
-  "slot": 1,
-  "ist": "09:30",
-  "field_key": "engineering",
-  "video": "phd/videos/2026-12-18-1-engineering.mp4",
-  "caption": "First closes 31 Dec: 6 funded engineering PhDs in Europe, robotics to power grids.\n\n🔴 CLOSING FIRST: BY 15 JAN\n\n🇳🇱 University of Twente (Power Electronics), Netherlands\n💶 €3,204–4,051/month gross\n⏰ 31 Dec 2026\n🔗 https://www.academictransfer.com/365678/\n\n🇬🇧 UCL (Electronic & Electrical Eng.), United Kingdom\n💶 £26,022 stipend (2026/27)\n⏰ 8 Jan 2027, 12:00 GMT\n🔗 https://www.ucl.ac.uk/engineering/4-year-fully-funded-studentship-biomedical-radar-imaging-localizing-embedded-foreign-bodies\n(UCL covers international fee gap)\n\n🇩🇰 DTU Wind and Energy Systems, Denmark\n💶 see official ad\n⏰ 15 Jan 2027, 23:59 Danish time\n🔗 https://jobbank.dk/job/3173465/\n\n🔵 MORE TIME\n\n🇩🇰 Univ. of Southern Denmark (SDU Robotics), Denmark\n💶 DKK 37,313/mo gross incl. pension\n⏰ 28 Jan 2027, 23:59 CET\n🔗 https://jobbank.dk/en/job/3168578/syddansk-universitet-university-of-southern-denmark-sdu/phd-positions-in-dexterous-manipulation-for-laboratory-automation-at-sdu-robotics\n\n🇳🇱 TU Delft (Mechanical Engineering), Netherlands\n💶 €3,204–4,051/month\n⏰ 31 Jan 2027\n🔗 https://www.academictransfer.com/en/jobs/366266/phd-position-world-models-and-control-for-complex-robot-embodiments/\n\n🇸🇪 KTH Royal Inst. of Technology (EECS), Sweden\n💶 see official ad\n⏰ 11 Feb 2027, midnight CET\n🔗 https://kth.se/lediga-jobb/995041?l=en\n(salary per KTH doctoral salary agreement)\n\n📌 Bonus: the last part of this reel shows how to write the supervisor email, CV and SOP that get replies.\n\n👋 About us: Guruvarta is a group of 50+ researchers working across the world. We post PhD positions, advice and research papers every day.\n\n💬 Comment \"PhD engineering\" and tell us your subfield\n📤 Share this with a friend who's applying\n➕ Follow @guruvarta_phd for daily openings\n\n⚠️ Salaries are approximate and may change. Always check eligibility, fees and pay in the official ad before you apply.\n\n#PhDPositions #FundedPhD #EngineeringPhD #Robotics #EnergySystems #PhDinEurope",
-  "first_comment": "Robotics or power grids: which would you pick? One word.",
-  "posted": false
- },
- {
-  "slot": 2,
-  "ist": "13:30",
-  "field_key": "biology",
-  "skip": true,
-  "posted": false,
-  "note": "Build P1 18 Dec: only 5 biology positions (neuro/immuno/micro) passed every rule (official page, deadline >= 21 Dec, not used in 30 days, salary verified); did not pad, so the slot is skipped."
- },
- {
-  "slot": 3,
-  "ist": "17:30",
-  "field_key": "chemistry",
-  "video": "phd/videos/2026-12-18-3-chemistry.mp4",
-  "caption": "First closes 28 Dec: 6 funded chemistry PhDs in Europe, from CO2 catalysis to batteries.\n\n🔴 CLOSING FIRST: BY 17 JAN\n\n🇩🇰 DTU Chemistry, Denmark\n💶 see official ad\n⏰ 28 Dec 2026, 23:59 Danish time\n🔗 https://jobbank.dk/job/3176021/\n(salary per Danish collective agreement)\n\n🇧🇪 University of Antwerp (ELCAT), Belgium\n💶 see official ad\n⏰ 5 Jan 2027\n🔗 https://www.uantwerpen.be/en/jobs/vacancies/academic-staff/?q=4607&descr=Doctoral-scholarship-holder-redox-flow-batteries\n(doctoral scholarship on the BAP scale)\n\n🇳🇱 TU/e (Chem. Eng. & Chemistry), Netherlands\n💶 €3,204–4,051/month gross\n⏰ 17 Jan 2027\n🔗 https://www.academictransfer.com/en/jobs/366550/phd-in-photochemical-synthesis-and-recycling-of-sustainable-polymers/\n\n🔵 MORE TIME\n\n🇸🇪 Stockholm University (Chemistry), Sweden\n💶 see official ad\n⏰ 22 Jan 2027\n🔗 https://su.varbi.com/en/what:job/jobID:999967/\n(fixed salary, doctoral employment)\n\n🇸🇪 Stockholm University (Organic Chem.), Sweden\n💶 see official ad\n⏰ 22 Jan 2027\n🔗 https://su.varbi.com/en/what:job/jobID:997081/\n(fixed salary, doctoral employment)\n\n🇬🇧 University of Manchester, United Kingdom\n💶 £21,805/yr stipend (2026/27)\n⏰ 28 Feb 2027\n🔗 https://www.jobs.ac.uk/job/DTO943/\n(UK (Home fee) students only)\n\n📌 Bonus: the last part of this reel shows how to write the supervisor email, CV and SOP that get replies.\n\n👋 About us: Guruvarta is a group of 50+ researchers working across the world. We post PhD positions, advice and research papers every day.\n\n💬 Comment \"PhD chemistry\" and tell us your subfield\n📤 Share this with a friend who's applying\n➕ Follow @guruvarta_phd for daily openings\n\n⚠️ Salaries are approximate and may change. Always check eligibility, fees and pay in the official ad before you apply.\n\n#PhDPositions #FundedPhD #ChemistryPhD #Catalysis #EnergyMaterials #PhDinEurope",
-  "first_comment": "Catalysis or batteries: which would you pick? One word.",
-  "posted": false
- },
- {
-  "slot": 4,
-  "ist": "20:30",
-  "field_key": "physics",
-  "video": "phd/videos/2026-12-18-4-physics.mp4",
-  "caption": "First closes 23 Dec: 6 funded physics PhDs in Europe, from photonics to neutrinos.\n\n🔴 CLOSING IN THE NEXT 3 WEEKS\n\n🇩🇪 Univ. Duisburg-Essen (Theor. Physics), Germany\n💶 TV-L E13 · 75% · see ad\n⏰ 23 Dec 2026\n🔗 https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208800958-S\n(apply by email, code 586-26)\n\n🇳🇱 TU/e (Electro-Optical Communication), Netherlands\n💶 €3,204–4,051/month gross\n⏰ 3 Jan 2027\n🔗 https://www.academictransfer.com/en/jobs/363735/phd-in-fast-controlled-photonic-integrated-switches-for-high-performance-artificial-intelligence-compute-clusters\n\n🇩🇰 DTU Electro (Nanophotonics), Denmark\n💶 see official ad\n⏰ 3 Jan 2027, 23:59 Danish time\n🔗 https://jobbank.dk/job/3176990/\n(salary per Danish collective agreement)\n\n🔵 MORE TIME\n\n🇩🇰 Niels Bohr Institute, Copenhagen, Denmark\n💶 see official ad\n⏰ 10 Jan 2027, 23:59 GMT+2\n🔗 https://jobbank.dk/job/3176579/\n(salary per Danish state agreement)\n\n🇬🇧 University of Sussex (Physics), United Kingdom\n💶 £21,805/yr (2026/27)\n⏰ 31 Jan 2027, 23:45\n🔗 https://www.sussex.ac.uk/study/fees-funding/phd-funding/view/2011-STFC-PhD-Studentships-in-Theoretical-Particle-Physics,-Experimental-Particle-Physics-or-Astronomy\n\n🇬🇧 University of Manchester (HEP), United Kingdom\n💶 £21,805/yr tax-free stipend\n⏰ 19 Feb 2027\n🔗 https://www.jobs.ac.uk/job/DTS152/phd-studentship-single-ion-capture-and-imaging-to-determine-the-majorana-nature\n(Home fee students only)\n\n📌 Bonus: the last part of this reel shows how to write the supervisor email, CV and SOP that get replies.\n\n👋 About us: Guruvarta is a group of 50+ researchers working across the world. We post PhD positions, advice and research papers every day.\n\n💬 Comment \"PhD physics\" and tell us your subfield\n📤 Share this with a friend who's applying\n➕ Follow @guruvarta_phd for daily openings\n\n⚠️ Salaries are approximate and may change. Always check eligibility, fees and pay in the official ad before you apply.\n\n#PhDPositions #FundedPhD #PhysicsPhD #Photonics #ParticlePhysics #PhDinEurope",
-  "first_comment": "Photonics or particle physics? One word.",
-  "posted": false
- }
+  {
+    "slot": 1,
+    "ist": "09:30",
+    "field_key": "engineering",
+    "video": "phd/videos/2026-12-18-1-engineering.mp4",
+    "caption": "First closes 31 Dec: 6 funded engineering PhDs in Europe, robotics to power grids.\n\n🔴 CLOSING FIRST: BY 15 JAN\n\n🇳🇱 University of Twente (Power Electronics), Netherlands\n💶 €3,204–4,051/month gross\n⏰ 31 Dec 2026\n🔗 https://www.academictransfer.com/365678/\n\n🇬🇧 UCL (Electronic & Electrical Eng.), United Kingdom\n💶 £26,022 stipend (2026/27)\n⏰ 8 Jan 2027, 12:00 GMT\n🔗 https://www.ucl.ac.uk/engineering/4-year-fully-funded-studentship-biomedical-radar-imaging-localizing-embedded-foreign-bodies\n(UCL covers international fee gap)\n\n🇩🇰 DTU Wind and Energy Systems, Denmark\n💶 see official ad\n⏰ 15 Jan 2027, 23:59 Danish time\n🔗 https://jobbank.dk/job/3173465/\n\n🔵 MORE TIME\n\n🇩🇰 Univ. of Southern Denmark (SDU Robotics), Denmark\n💶 DKK 37,313/mo gross incl. pension\n⏰ 28 Jan 2027, 23:59 CET\n🔗 https://jobbank.dk/en/job/3168578/syddansk-universitet-university-of-southern-denmark-sdu/phd-positions-in-dexterous-manipulation-for-laboratory-automation-at-sdu-robotics\n\n🇳🇱 TU Delft (Mechanical Engineering), Netherlands\n💶 €3,204–4,051/month\n⏰ 31 Jan 2027\n🔗 https://www.academictransfer.com/en/jobs/366266/phd-position-world-models-and-control-for-complex-robot-embodiments/\n\n🇸🇪 KTH Royal Inst. of Technology (EECS), Sweden\n💶 see official ad\n⏰ 11 Feb 2027, midnight CET\n🔗 https://kth.se/lediga-jobb/995041?l=en\n(salary per KTH doctoral salary agreement)\n\n📌 Bonus: the last part of this reel shows how to write the supervisor email, CV and SOP that get replies.\n\n👋 About us: Guruvarta is a group of 50+ researchers working across the world. We post PhD positions, advice and research papers every day.\n\n💬 Comment \"PhD engineering\" and tell us your subfield\n📤 Share this with a friend who's applying\n➕ Follow @guruvarta_phd for daily openings\n\n⚠️ Salaries are approximate and may change. Always check eligibility, fees and pay in the official ad before you apply.\n\n#PhDPositions #FundedPhD #EngineeringPhD #Robotics #EnergySystems #PhDinEurope",
+    "first_comment": "Robotics or power grids: which would you pick? One word.",
+    "posted": true,
+    "media_id": "18353329792270950",
+    "first_comment_id": "18136705987747290",
+    "posted_at": "2026-12-18T09:28:01+05:30"
+  },
+  {
+    "slot": 2,
+    "ist": "13:30",
+    "field_key": "biology",
+    "skip": true,
+    "posted": false,
+    "note": "Build P1 18 Dec: only 5 biology positions (neuro/immuno/micro) passed every rule (official page, deadline >= 21 Dec, not used in 30 days, salary verified); did not pad, so the slot is skipped."
+  },
+  {
+    "slot": 3,
+    "ist": "17:30",
+    "field_key": "chemistry",
+    "video": "phd/videos/2026-12-18-3-chemistry.mp4",
+    "caption": "First closes 28 Dec: 6 funded chemistry PhDs in Europe, from CO2 catalysis to batteries.\n\n🔴 CLOSING FIRST: BY 17 JAN\n\n🇩🇰 DTU Chemistry, Denmark\n💶 see official ad\n⏰ 28 Dec 2026, 23:59 Danish time\n🔗 https://jobbank.dk/job/3176021/\n(salary per Danish collective agreement)\n\n🇧🇪 University of Antwerp (ELCAT), Belgium\n💶 see official ad\n⏰ 5 Jan 2027\n🔗 https://www.uantwerpen.be/en/jobs/vacancies/academic-staff/?q=4607&descr=Doctoral-scholarship-holder-redox-flow-batteries\n(doctoral scholarship on the BAP scale)\n\n🇳🇱 TU/e (Chem. Eng. & Chemistry), Netherlands\n💶 €3,204–4,051/month gross\n⏰ 17 Jan 2027\n🔗 https://www.academictransfer.com/en/jobs/366550/phd-in-photochemical-synthesis-and-recycling-of-sustainable-polymers/\n\n🔵 MORE TIME\n\n🇸🇪 Stockholm University (Chemistry), Sweden\n💶 see official ad\n⏰ 22 Jan 2027\n🔗 https://su.varbi.com/en/what:job/jobID:999967/\n(fixed salary, doctoral employment)\n\n🇸🇪 Stockholm University (Organic Chem.), Sweden\n💶 see official ad\n⏰ 22 Jan 2027\n🔗 https://su.varbi.com/en/what:job/jobID:997081/\n(fixed salary, doctoral employment)\n\n🇬🇧 University of Manchester, United Kingdom\n💶 £21,805/yr stipend (2026/27)\n⏰ 28 Feb 2027\n🔗 https://www.jobs.ac.uk/job/DTO943/\n(UK (Home fee) students only)\n\n📌 Bonus: the last part of this reel shows how to write the supervisor email, CV and SOP that get replies.\n\n👋 About us: Guruvarta is a group of 50+ researchers working across the world. We post PhD positions, advice and research papers every day.\n\n💬 Comment \"PhD chemistry\" and tell us your subfield\n📤 Share this with a friend who's applying\n➕ Follow @guruvarta_phd for daily openings\n\n⚠️ Salaries are approximate and may change. Always check eligibility, fees and pay in the official ad before you apply.\n\n#PhDPositions #FundedPhD #ChemistryPhD #Catalysis #EnergyMaterials #PhDinEurope",
+    "first_comment": "Catalysis or batteries: which would you pick? One word.",
+    "posted": false
+  },
+  {
+    "slot": 4,
+    "ist": "20:30",
+    "field_key": "physics",
+    "video": "phd/videos/2026-12-18-4-physics.mp4",
+    "caption": "First closes 23 Dec: 6 funded physics PhDs in Europe, from photonics to neutrinos.\n\n🔴 CLOSING IN THE NEXT 3 WEEKS\n\n🇩🇪 Univ. Duisburg-Essen (Theor. Physics), Germany\n💶 TV-L E13 · 75% · see ad\n⏰ 23 Dec 2026\n🔗 https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208800958-S\n(apply by email, code 586-26)\n\n🇳🇱 TU/e (Electro-Optical Communication), Netherlands\n💶 €3,204–4,051/month gross\n⏰ 3 Jan 2027\n🔗 https://www.academictransfer.com/en/jobs/363735/phd-in-fast-controlled-photonic-integrated-switches-for-high-performance-artificial-intelligence-compute-clusters\n\n🇩🇰 DTU Electro (Nanophotonics), Denmark\n💶 see official ad\n⏰ 3 Jan 2027, 23:59 Danish time\n🔗 https://jobbank.dk/job/3176990/\n(salary per Danish collective agreement)\n\n🔵 MORE TIME\n\n🇩🇰 Niels Bohr Institute, Copenhagen, Denmark\n💶 see official ad\n⏰ 10 Jan 2027, 23:59 GMT+2\n🔗 https://jobbank.dk/job/3176579/\n(salary per Danish state agreement)\n\n🇬🇧 University of Sussex (Physics), United Kingdom\n💶 £21,805/yr (2026/27)\n⏰ 31 Jan 2027, 23:45\n🔗 https://www.sussex.ac.uk/study/fees-funding/phd-funding/view/2011-STFC-PhD-Studentships-in-Theoretical-Particle-Physics,-Experimental-Particle-Physics-or-Astronomy\n\n🇬🇧 University of Manchester (HEP), United Kingdom\n💶 £21,805/yr tax-free stipend\n⏰ 19 Feb 2027\n🔗 https://www.jobs.ac.uk/job/DTS152/phd-studentship-single-ion-capture-and-imaging-to-determine-the-majorana-nature\n(Home fee students only)\n\n📌 Bonus: the last part of this reel shows how to write the supervisor email, CV and SOP that get replies.\n\n👋 About us: Guruvarta is a group of 50+ researchers working across the world. We post PhD positions, advice and research papers every day.\n\n💬 Comment \"PhD physics\" and tell us your subfield\n📤 Share this with a friend who's applying\n➕ Follow @guruvarta_phd for daily openings\n\n⚠️ Salaries are approximate and may change. Always check eligibility, fees and pay in the official ad before you apply.\n\n#PhDPositions #FundedPhD #PhysicsPhD #Photonics #ParticlePhysics #PhDinEurope",
+    "first_comment": "Photonics or particle physics? One word.",
+    "posted": false
+  }
 ]
