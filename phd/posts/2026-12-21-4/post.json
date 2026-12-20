@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-21",
+ "slot": 4,
+ "field_key": "physics",
+ "open": "positions",
+ "hook_top": "Want a *paid PhD in Europe*? These 6 are open now",
+ "hook": "First closes 24 Dec: 6 funded physics PhDs in Europe, from particle detectors to photonics.",
+ "hashtags": [
+  "#PhDPositions",
+  "#FundedPhD",
+  "#PhysicsPhD",
+  "#ParticlePhysics",
+  "#CondensedMatter",
+  "#PhDinEurope",
+  "#Guruvarta"
+ ],
+ "positions": [
+  {
+   "flag": "SE",
+   "city": "Stockholm",
+   "deadline": "2026-12-24",
+   "deadline_note": "midnight CET",
+   "inst": "KTH Royal Inst. of Technology (SCI)",
+   "topic": "Nuclear and detector physics: drones with radiation detectors that map radioactive material",
+   "salary": "see official ad",
+   "link_short": "kth.varbi.com · 993033",
+   "link_full": "https://kth.varbi.com/en/what:job/jobID:993033/",
+   "note": "salary per KTH doctoral salary agreement"
+  },
+  {
+   "flag": "NL",
+   "city": "Amsterdam",
+   "deadline": "2027-01-09",
+   "inst": "Nikhef (NWO-I)",
+   "topic": "Particle physics: design and simulate next-generation silicon sensors (TI-LGAD) for 4D tracking",
+   "salary": "€3,239–4,149/month gross",
+   "link_short": "jobs.nikhef.nl · TI-LGAD PhD",
+   "link_full": "https://jobs.nikhef.nl/jobs/phd-position-on-the-design-and-simulation-of-the-next-generation-ti-lgad-1367599/"
+  },
+  {
+   "flag": "UK",
+   "city": "Edinburgh",
+   "deadline": "2027-01-22",
+   "inst": "University of Edinburgh (Physics)",
+   "topic": "Particle physics PhDs, theory or experiment, most with time at CERN",
+   "salary": "see official ad",
+   "link_short": "study.ed.ac.uk · particle physics",
+   "link_full": "https://study.ed.ac.uk/programmes/postgraduate-research/193-particle-physics",
+   "note": "STFC studentships for UK and international students"
+  },
+  {
+   "flag": "CH",
+   "city": "Villigen",
+   "deadline": "2027-01-25",
+   "inst": "Paul Scherrer Institute (PSI)",
+   "topic": "Condensed matter: X-ray scattering (RIXS) on altermagnets",
+   "salary": "see official ad",
+   "link_short": "psi.ch · job 75522",
+   "link_full": "https://www.psi.ch/en/hr/job-opportunities/75522-phd-student-in-resonant-inelastic-x-ray-scattering-on-altermagnetic",
+   "note": "PhD registered at EPFL; Index-Nr. 6516-31272"
+  },
+  {
+   "flag": "UK",
+   "city": "London",
+   "deadline": "2027-01-29",
+   "inst": "Queen Mary Univ. of London (Physics)",
+   "topic": "STFC-funded PhDs in experimental particle physics",
+   "salary": "£28,805/yr tax-free (2026/27)",
+   "link_short": "qmul.ac.uk · EPP PhD",
+   "link_full": "https://www.qmul.ac.uk/spcs/epp/phd/how-to-apply/index.html",
+   "note": "fees + tax-free maintenance"
+  },
+  {
+   "flag": "SE",
+   "city": "Uppsala",
+   "deadline": "2027-02-11",
+   "inst": "Uppsala University (Solid State Physics)",
+   "topic": "Photonics: switchable optical materials for active nanophotonics",
+   "salary": "see official ad",
+   "link_short": "uu.varbi.com · 1003007",
+   "link_full": "https://uu.varbi.com/en/what:job/jobID:1003007/",
+   "note": "doctoral salary ladder, 4 years"
+  }
+ ]
+}
