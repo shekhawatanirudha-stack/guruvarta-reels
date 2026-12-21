@@ -110,5 +110,16 @@
   "target_date": "2026-12-25",
   "days_left": 8,
   "needed_per_day": 246
+ },
+ {
+  "date": "2026-12-21",
+  "followers": 8189,
+  "gain_since_last_log": 157,
+  "days_since_last_log": 4,
+  "note": "Windsor followers_count about 23:25 IST (cache; plan has no on-demand refresh). No reviewer log 18-20 Dec (runs hit the usage limit). Instagram 'new followers (1 day)', gross: 17 Dec 79, 18 Dec 49, 19 Dec 44, 20 Dec 40 (final), 21 Dec 0 so far (day incomplete). Account reach: 17 Dec 1,977, 18 Dec 1,236, 19 Dec 1,284, 20 Dec 1,066, 21 Dec 533 so far. Last reel posted 18 Dec 09:28 IST (slot 1 engineering); posting and build runs failed on the usage limit 18-20 Dec, and all four PhD build/posting scheduled tasks were switched off about 05:15 IST on 21 Dec. 21 Dec slots 3-4 were built but not posted. No owner reel in the last 7 days.",
+  "target": 10000,
+  "target_date": "2026-12-25",
+  "days_left": 4,
+  "needed_per_day": 453
  }
 ]

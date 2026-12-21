@@ -189,7 +189,7 @@ def slide5(post, logo):
 def titles(post):
     P = post["positions"]; d0 = datetime.date.fromisoformat(post["date"])
     days = (P[2]["_dl"] - d0).days
-    hl1 = post.get("title1") or ("the next week" if days <= 7 else "the next 2 weeks" if days <= 14 else "the next 3 weeks" if days <= 21 else f"by {dl_short(P[2]['_dl'])}")
+    hl1 = post.get("title1") or ("the next week" if days <= 7 else "the next 2 weeks" if days <= 14 else "the next 3 weeks" if days <= 21 else f"first {dl_short(P[0]['_dl'])}")
     last = P[5]["_dl"]
     hl2 = post.get("title2") or f"till {last.day} {MONL[last.month-1]}"
     return hl1, hl2
@@ -356,7 +356,7 @@ def caption(post):
     def build(with_topic=True):
         bl = lambda p: block(p) if with_topic else "\n".join(l for j, l in enumerate(block(p).split("\n")) if j != 1)
         hl1, hl2 = titles(post)
-        parts = [post["hook"], (f"🔴 CLOSING FIRST: {hl1.upper()}" if hl1.startswith("by ") else f"🔴 CLOSING IN {hl1.upper()}"), *[bl(p) for p in P[:3]], "🔵 MORE TIME", *[bl(p) for p in P[3:]],
+        parts = [post["hook"], (f"🔴 FIRST DEADLINE: {hl1[6:].upper()}" if hl1.startswith("first ") else f"🔴 CLOSING FIRST: {hl1.upper()}" if hl1.startswith("by ") else f"🔴 CLOSING IN {hl1.upper()}"), *[bl(p) for p in P[:3]], "🔵 MORE TIME", *[bl(p) for p in P[3:]],
                  "📌 Bonus: the last part of this reel shows how to write the supervisor email, CV and SOP that get replies.",
                  "👋 About us: Guruvarta is a group of 50+ researchers working across the world. We post PhD positions, advice and research papers every day.",
                  f"💬 Comment \"PhD {f}\" and tell us your subfield\n📤 Share this with a friend who's applying\n➕ Follow @guruvarta_phd for daily openings",
@@ -378,7 +378,7 @@ def main():
     logo = "file://" + LOGO; A = post["accent"]; P = post["positions"]
     hl1, hl2 = titles(post)
     htmls = [page(slide1(post, logo), A),
-             page(positions_slide(2, post, logo, P[:3], "Closing first:" if hl1.startswith("by ") else "Closing in", hl1, CORAL, 0), A),
+             page(positions_slide(2, post, logo, P[:3], "First deadline:" if hl1.startswith("first ") else "Closing first:" if hl1.startswith("by ") else "Closing in", hl1[6:] if hl1.startswith("first ") else hl1, CORAL, 0), A),
              page(positions_slide(3, post, logo, P[3:], "More time:", hl2, A, 3), A),
              page(slide4(post, logo), A), page(slide5(post, logo), A)]
     if post.get("intro") not in (None, "zoom", "spotlight"): fail("intro must be zoom or spotlight")

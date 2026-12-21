@@ -1,68 +1,75 @@
-# guruvarta_phd insights, 17 Dec 2026 (reviewer, 23:15 IST)
+# guruvarta_phd insights, 21 Dec 2026 (reviewer, 23:25 IST)
+
+## Status: automation stopped
+- Last reel posted: **18 Dec 09:28 IST** (slot 1 engineering). Build and posting runs failed on the usage limit from 18 Dec
+  13:30 to 20 Dec; no reviewer ran 18-20 Dec.
+- All four PhD scheduled tasks (build P1, build P2, posting A, posting B) were **switched off about 05:15 IST on 21 Dec**, right
+  after build P2 finished. Nothing posts until the owner switches them back on. This reviewer does not re-enable them.
+- Built but never posted: 18 Dec slot 3 chemistry and slot 4 physics; 21 Dec slot 3 chemistry and slot 4 physics.
+  18 Dec slot 2 biology was skipped by the build (only 5 positions passed). No queue for 19-20 Dec (builds failed).
 
 ## Followers
-- **8,032** today (Windsor followers_count, cached; the plan has no on-demand refresh). 16 Dec log 7,982: **+50**.
-- Gross new followers (Instagram, 1 day): 12 Dec 114, 13 Dec 44, 14 Dec 38, 15 Dec 42, **16 Dec 38** (final), 17 Dec 0 so far (day incomplete).
-- Account reach: 14 Dec 2,301, 15 Dec 1,980, 16 Dec 2,009 (final), 17 Dec 1,133 so far.
-- Target 10,000 by 25 Dec: 1,968 to go in 8 days = **246 a day** (225 yesterday). At the current 40-50 a day the account
-  ends near 8,350-8,450.
+- **8,189** today (Windsor followers_count, cache). 17 Dec log 8,032: **+157 in 4 days (about 39 a day)**.
+- Gross new followers (Instagram, 1 day): 17 Dec 79, 18 Dec 49, 19 Dec 44, 20 Dec 40 (final), 21 Dec 0 so far (incomplete).
+- Account reach: 17 Dec 1,977, 18 Dec 1,236, 19 Dec 1,284, 20 Dec 1,066, 21 Dec 533 so far.
+- Target 10,000 by 25 Dec: 1,811 to go in 4 days = **453 a day**. At the current pace the account ends near 8,350.
+  10K by 25 Dec is not reachable with the automated reels; only a viral owner reel could close a gap this size.
 
-## Today's position reels (all 4 posted, all positions-first, Windsor pull about 23:15 IST, slot 4 about 3 h old)
-| Slot | Field | Views | Reach | Likes | Shares | Saves | Avg watch | Skip <3 s |
-|---|---|---|---|---|---|---|---|---|
-| 1 09:30 | Physics (field test, replaces AI & CS) | 240 | 181 | 0 | 1 | 1 | 2.9 s | 81% |
-| 2 13:30 | Biology (immunology, brain) | 214 | 170 | 0 | 0 | 4 | 3.1 s | 81% |
-| 3 17:30 | Chemistry (catalysis, batteries) | 191 | 162 | 2 | 1 | 4 | 3.2 s | 84% |
-| 4 20:30 | Psych & Neuro (field test, replaces Economics) | 190 | 144 | 0 | 0 | 1 | 3.2 s | 82% |
+## What the pause tells us (natural experiment, small sample)
+- 19 and 20 Dec had **zero** reels and still brought 44 and 40 gross follows. 14-16 Dec with 3-4 reels a day brought 38-42.
+- Reach fell by about 40% without reels (about 2,000 to 1,100-1,300), but follows did not move. The position reels keep reach
+  alive, but almost none of the daily follows come from them; they come from the profile's background traffic and older owner
+  reels. Two days is a small sample, so this is a direction, not proof.
 
-- Comments: 1 per reel = our own first comment; 0 genuine comments (no replies made; replies are off).
-- **Field test result:** slot 1 Physics 2.9 s / 81% vs AI & CS in the same slot on 15-16 Dec 2.2-2.5 s / 87-89%; views 240 vs
-  230-237. Slot 4 Psych & Neuro 3.2 s / 82% vs Economics (10 Dec) 2.1 s / 88%. Hold is better, reach is not. Day average hold
-  3.1 s (16 Dec: 2.5 s), best of the week for automated reels, but still 140-240 views and no visible follow effect.
-- **Fields over 7 days (lifetime views / avg watch / skip):** Psych & Neuro 11 Dec 352 / 3.4 s / 78%; Physics 14 Dec 345 / 3.7 s / 80%;
-  Chemistry 11 Dec 314 / 2.8 s / 84%; Biology 11 Dec 288 / 2.9 s / 88%. Bottom: Maths 15 Dec (trial) 117 / 1.6 s / 93%;
-  AI & CS 230-269 / 2.2-2.5 s / 86-89% (worst hold of the regular fields every day it ran). Engineering 16 Dec 213 / 3.1 s / 84%.
-- Used positions in the last 30 days: biology 60, chemistry 48, AI 48, physics 18, maths/engineering/psychology 12, economics 6.
-  Physics and engineering still have a wide pool.
+## Reels in the last 7 days (lifetime, Windsor cache)
+| Date | Slot | Field | Views | Reach | Likes | Shares | Saves | Avg watch | Skip |
+|---|---|---|---|---|---|---|---|---|---|
+| 15 Dec | 1 | AI & CS | 252 | 196 | 0 | 0 | 0 | 2.5 s | 89% |
+| 15 Dec | 2 | Biology | 243 | 199 | 0 | 0 | 1 | 2.1 s | 89% |
+| 15 Dec | 3 | Chemistry | 290 | 230 | 2 | 0 | 2 | 3.5 s | 80% |
+| 15 Dec | 4 | Maths (trial) | 117 | 107 | 0 | 0 | 1 | 1.6 s | 93% |
+| 16 Dec | 1 | AI & CS | 249 | 182 | 0 | 1 | 0 | 2.2 s | 87% |
+| 16 Dec | 2 | Biology | 250 | 191 | 0 | 0 | 2 | 2.7 s | 83% |
+| 16 Dec | 3 | Chemistry | 295 | 212 | 1 | 3 | 5 | 3.6 s | 82% |
+| 16 Dec | 4 | Engineering | 250 | 196 | 1 | 0 | 1 | 3.1 s | 80% |
+| 17 Dec | 1 | Physics | 290 | 220 | 0 | 1 | 2 | 3.1 s | 81% |
+| 17 Dec | 2 | Biology | 279 | 226 | 0 | 1 | 4 | 3.2 s | 78% |
+| 17 Dec | 3 | Chemistry | 261 | 215 | 2 | 1 | 5 | 3.3 s | 84% |
+| 17 Dec | 4 | Psych & Neuro | 259 | 205 | 0 | 0 | 1 | 3.2 s | 82% |
+| 18 Dec | 1 | Engineering | 243 | 184 | 0 | 0 | 0 | 2.8 s | 83% |
+- Comments on every reel = our own first comment only (0 genuine comments; no replies made).
+- Best: chemistry 16 Dec (295 views, 3 shares, 5 saves, 3.6 s). Chemistry is the only field that saves and shares every day.
+- Worst: maths trial 15 Dec (117 views, 1.6 s, 93% skip); trial reels are not worth repeating.
+- Ranking by average hold: chemistry 3.4 s > physics / psych / engineering 3.0-3.2 s > biology 2.7 s > AI & CS 2.3 s > maths 1.6 s.
 
-## Owner reels (lifetime) for comparison
-- "Paid 2027 Summer Internships: Portals & Info" (12 Dec): 16,377 views, 13,004 reach, 246 comments, 271 shares, 538 saves, 10.3 s, 54% skip.
-- "Best university scholarship portals..." (13 Dec): 2,567 views, 4.9 s, 66%. "Application and scholarship portal..." (12 Dec): 2,039 views, 5.5 s, 63%.
-- No owner reel since 13 Dec. Every follow spike this month (8 Dec 356, 9 Dec 139, 11 Dec 88, 12 Dec 114) followed an owner reel.
+## Video check (21 Dec slots 3 and 4, frames at 1, 5, 10, 22 s)
+- 24.8 s with AAC audio, positions-first, banner readable on a phone, flags, salary chips and links clean, nothing cut off,
+  safe zones fine. 1 s and 5 s frames are identical (static first slide, known since 17 Dec).
+- Bug seen again: physics slide 2 title read "Closing first: by 22 Jan" while the first card closes 24 Dec. The engine titled
+  the slide by the third deadline whenever it was more than 3 weeks away.
 
-## Video check (frames at 1, 5, 10, 22 s of all 4 videos)
-- All 24.8 s with AAC audio. Banner "Want a paid PhD in Europe? These 6 are open now" readable on a phone; flags, deadline tags,
-  salary chips and links clean; nothing cut off; captions and CTA inside the safe zone.
-- The 1 s and 5 s frames are identical: the first position slide is static for about 7 s while the average viewer leaves at 3 s.
-  The zoom intro (11 Dec) and spotlight (15-16 Dec) already tested motion and a single big position in that window: no gain.
-- Small wording mismatch: physics caption led with "First closes 7 Jan" while slide 2 title said "Closing first: by 15 Jan"
-  (the engine titles by the last date on the slide). Harmless, but readers may find it confusing.
+## Engine change tonight
+- `titles()` in `phd/engine/build.py`: when the third deadline is more than 21 days away, slide 2 now reads
+  **"First deadline: <first date>"** (e.g. "First deadline: 24 Dec") and the caption line reads "FIRST DEADLINE: 24 DEC",
+  matching the caption's first line. Shorter windows keep "Closing in the next week/2 weeks/3 weeks"; `title1` overrides still work.
+- Tested: rebuilt the 21 Dec physics post (copy) and `phd/examples/2026-12-05-chemistry/post.json`; both build, stills checked.
 
-## Engine
-- No engine change tonight. Seven opening variants since 6 Dec all sit in the 77-93% skip band; the field is the only variable
-  that moved hold (+0.5-1 s), and none moved reach. Another visual tweak is not justified by the data.
+## Positions that should not be posted any more
+- 21 Dec slot 4 physics (first deadline KTH 24 Dec) and 18 Dec slot 4 physics (first deadline 23 Dec) now fall inside the 3-day
+  rule. 18 Dec slot 3 chemistry first closes 28 Dec, close to the limit. None of these were posted, so nothing wrong is live.
 
-## Conclusion
-- 246 a day is needed; the automated reels bring roughly 40 gross follows a day together with the account's background. The
-  target can only come within reach through the owner's own resource-list reels (portals, internships, papers), which reach 10-60x
-  more accounts. The automation keeps the better-holding fields and drops AI & CS for now.
-
-## Do next (builds P1 and P2 for 18 Dec apply this)
-- **Fields:** slot 1 (09:30) builds **Engineering** (field_key `engineering`) instead of AI & CS (AI & CS: worst hold every day;
-  engineering 3.1 s on 16 Dec). Slot 4 (Friday) builds **Physics** (field_key `physics`) instead of Psychology (Psych & Neuro was
-  posted today and has a small pool; physics had the best hold of the week). Slots 2 (Biology) and 3 (Chemistry) unchanged.
-  Normal file names (`<date>-<slot>-<field_key>`); the 30-day no-repeat rule applies per position as usual.
-  If physics cannot reach 6 positions that pass every rule, build Psychology & Neuroscience instead; if that fails too, skip.
-- **Subfields:** Engineering: robotics, energy systems, biomedical devices. Physics: condensed matter, photonics, particle physics
-  (quantum and astrophysics were used on 14 and 17 Dec). Biology: neuroscience / immunology / microbiology. Chemistry: catalysis,
-  energy materials, medicinal.
-- **Opening:** all 4 slots `"open": "positions"`, no `intro`.
-- **No trial reels, no carousels, no collaborators** (Instagram rejected collaborator "guruvarta" on 8 Dec).
-- **Banner:** keep `"hook_top": "Want a *paid PhD in Europe*? These 6 are open now"`.
-- **Positions:** prefer ads that state an amount and accept international applicants; at most 1 of 6 restricted to nationals /
-  Home fees / local language; never citizenship-only. No programme-wide calls already used in 30 days.
-- **Caption first line:** under 90 characters, lead with the first deadline.
-- **First comment:** one short question, no promises (comment replies are off), e.g. "Robotics or energy: which would you pick? One word."
-  / "Condensed matter or photonics? One word."
-- **If a build fails with "slide N overflows":** shorten `link_short` first, then the topic (2 lines max).
-- Posting times unchanged (09:30, 13:30, 17:30, 20:30 IST).
+## Do next (only if the owner switches the PhD scheduled tasks back on; builds P1 and P2 apply this)
+- **Fewer, better reels: 2 a day.** Slot 1 (09:30): skip (add `"skip": true`, note "reviewer 21 Dec: 2 reels a day").
+  Slot 2 (13:30): **Physics** (field_key `physics`; subfields photonics, condensed matter, nuclear; not particle-detector
+  positions already used). Slot 3 (17:30): **Chemistry** (catalysis, energy materials, medicinal). Slot 4 (20:30): skip.
+- **22 Dec only:** if build P2 cannot find 6 new chemistry positions, re-post the unposted 21 Dec slot 3 chemistry video
+  (`phd/videos/2026-12-21-3-chemistry.mp4`, first deadline 6 Jan) after re-opening all 6 official links; note it in the entry.
+  Never re-post the 18 Dec or 21 Dec physics videos (first deadlines 23-24 Dec).
+- **Opening:** `"open": "positions"`, no `intro`. Banner unchanged: `"hook_top": "Want a *paid PhD in Europe*? These 6 are open now"`.
+- **No trial reels, no carousels, no collaborators.**
+- **Positions:** deadlines from 6 January onward preferred (holiday week); prefer ads with a stated amount and open to
+  international applicants; at most 1 of 6 restricted to nationals.
+- **Caption first line:** under 90 characters, lead with the first deadline, e.g. "Apply over the holidays: 6 funded chemistry
+  PhDs, first closes 8 Jan."
+- **First comment:** one short question, no promises (replies are off), e.g. "Applying this winter or next year? One word."
+- Posting times unchanged.
