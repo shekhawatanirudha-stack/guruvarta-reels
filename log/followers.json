@@ -69,5 +69,14 @@
   "days_left_to_25_dec": 8,
   "needed_per_day": 1237.6,
   "note": "Windsor followers_count, fresh pull (no cache), about 22:55 IST. Account still on hold (no posts since 10 Dec). Media count 37. Profile reach 16 Dec 18, 17 Dec 21 (partial)."
+ },
+ {
+  "date": "2026-12-21",
+  "followers": 125,
+  "gain": 26,
+  "gain_note": "+26 over 4 days since 17 Dec (no reviewer log 18-20 Dec), about 6.5 a day",
+  "days_left_to_25_dec": 4,
+  "needed_per_day": 2468.8,
+  "note": "Windsor followers_count, cache, read about 22:55 IST. Account still on hold (no automated posts since 10 Dec; API returns no media dated after 10 Dec, though media_count rose 37 -> 38). Profile reach 15-21 Dec: 27, 18, 30, 26, 17, 17, 13 (partial)."
  }
 ]
