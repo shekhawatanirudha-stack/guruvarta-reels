@@ -132,5 +132,16 @@
   "target_date": "2026-12-25",
   "days_left": 3,
   "needed_per_day": 597
+ },
+ {
+  "date": "2026-12-23",
+  "followers": 8273,
+  "gain_since_last_log": 64,
+  "days_since_last_log": 1,
+  "note": "Windsor followers_count about 23:15 IST (cache; plan has no on-demand refresh; the 22 Dec log of 8,209 was also a cached value, so part of +64 may be cache timing). Instagram 'new followers (1 day)', gross: 21 Dec 32, 22 Dec 27 (final), 23 Dec 0 so far (day incomplete). Account reach: 22 Dec 838 (final), 23 Dec 646 so far. media_count 48. No reel posted since 18 Dec 09:28 IST; all four PhD build/posting scheduled tasks still off; no queue for 22 or 23 Dec. No new comments on position reels; 6-7 'Internship'/'Pdf' keyword comments a day still arrive on the owner's 12-13 Dec resource reels (not replied: keyword requests on owner reels).",
+  "target": 10000,
+  "target_date": "2026-12-25",
+  "days_left": 2,
+  "needed_per_day": 864
  }
 ]
