@@ -1,27 +1,27 @@
-# guruvarta_phd insights, 26 Dec 2026 (reviewer, 23:15 IST)
+# guruvarta_phd insights, 27 Dec 2026 (reviewer, 23:15 IST)
 
-## Status: target date passed, automation still off (8th day without an automated reel)
+## Status: target date passed, automation still off (9th day without an automated reel)
 - No automated reel since **18 Dec 09:28 IST** (slot 1 engineering). Build P1, build P2, posting A and posting B are still
-  switched off (since about 05:15 IST on 21 Dec). No queue file for 22-26 Dec. Switching them back on is the owner's call.
+  switched off (since about 05:15 IST on 21 Dec). No queue file for 22-27 Dec. Switching them back on is the owner's call.
 - Built but never posted: 18 Dec slots 3 (chemistry) and 4 (physics); 21 Dec slots 3 (chemistry) and 4 (physics).
 - No engine change tonight: no new reels to judge, nothing broken.
 
 ## Followers
-- **8,380** today (Windsor followers_count, fetched 23:14 IST). 25 Dec log 8,365: **+15 net in 1 day**.
-- **10,000 by 25 Dec was missed; 1,620 still to go.**
-- Gross new followers (1 day): 20 Dec 40, 21 Dec 32, 22 Dec 27, 23 Dec 96, 24 Dec 53, **25 Dec 31** (final), 26 Dec 0 so far.
-- Account reach: 22 Dec 838, 23 Dec 1,193, 24 Dec 931, **25 Dec 834** (final), 26 Dec 390 so far.
-- media_count **50**, unchanged since last night: no new item today. The days with a new owner item (23 and 24 Dec) had
-  gross gains of 96 and 53; the days without (20-22 and 25 Dec) had 27-40. Same pattern as before, still only a few days.
-- Net pace 22-26 Dec: 8,209 to 8,380 = 171 in 4 days, about 43 a day. At that pace 10,000 is roughly 38 days away
+- **8,406** today (Windsor followers_count, fetched about 23:15 IST). 26 Dec log 8,380: **+26 net in 1 day**.
+- **10,000 by 25 Dec was missed; 1,594 still to go.**
+- Gross new followers (1 day): 21 Dec 32, 22 Dec 27, 23 Dec 96, 24 Dec 53, 25 Dec 31, **26 Dec 30** (final), 27 Dec 0 so far.
+- Account reach: 23 Dec 1,193, 24 Dec 931, 25 Dec 835, **26 Dec 738** (final), 27 Dec 303 so far. Reach has fallen
+  three days in a row since the last new owner item (24 Dec).
+- media_count **50**, unchanged for the second day: no new item.
+- Net pace 22-27 Dec: 8,209 to 8,406 = 197 in 5 days, about 39 a day. At that pace 10,000 is roughly 41 days away
   (early February). Arithmetic only; the owner has not set a new target.
 
 ## What the data says (Windsor lifetime numbers per post, 13-18 Dec; no post after 18 Dec is returned)
-- Automated position reels: 117-449 views, reach 107-315, 0-3 likes, 0-4 shares, 0-9 saves, avg watch 1.6-4.5 s.
-  Best: 14 Dec physics (449 views, reach 315, 4.2 s). Best engagement: 16 Dec chemistry (370 views, 9 saves, 4 shares,
-  4.5 s). Worst: 15 Dec maths trial (117 views, 1.6 s).
-- Owner's resource reels: 12 Dec internship portals 18,121 views (last measured 25 Dec); 13 Dec scholarship portals
-  2,837 views, 23 saves, 22 shares, 4.9 s avg watch.
+- Automated position reels: 117-452 views, reach 107-319, 0-3 likes, 0-4 shares, 0-9 saves, avg watch 1.6-4.5 s.
+  Best: 14 Dec physics (452 views, reach 319, 4.2 s). Best engagement: 16 Dec chemistry (378 views, 9 saves, 4 shares,
+  4.4 s). Worst: 15 Dec maths trial (117 views, 1.6 s).
+- Owner's resource reels: 12 Dec internship portals; 13 Dec scholarship portals
+  2,846 views, 23 saves, 22 shares, 4.8 s avg watch. Internship portals reel now 18,298 views (27 Dec).
 - Conclusion unchanged: growth comes from broad resource reels ("portals / how to find funded places"), not from
   6-position list reels, which hold a steady 250-450 views.
 
