@@ -120,5 +120,14 @@
   "needed_per_day": null,
   "short_of_target": 9755,
   "note": "Windsor followers_count, fresh (no cache), read about 22:55 IST. Target date (25 Dec) has passed: 9,755 short. Account still on hold (no posts since 10 Dec; no media in the last 7 days; media_count 40, unchanged). follower_count_1d 20-25 Dec: 8, 9, 9, 71, 30, 7 (26 Dec not yet counted). Profile reach 20-26 Dec: 17, 23, 13, 54, 34, 14, 4 (partial)."
+ },
+ {
+  "date": "2026-12-27",
+  "followers": 251,
+  "gain": 6,
+  "days_left_to_25_dec": -2,
+  "needed_per_day": null,
+  "short_of_target": 9749,
+  "note": "Windsor followers_count, cache (plan has no forced refresh), read about 22:55 IST. Target date (25 Dec) has passed: 9,749 short. Owner posted one reel himself on 27 Dec (12th boards chemistry revision, 'comment chemistry for sheets in DM'); media_count 40 -> 41. Automation still on hold. follower_count_1d 21-26 Dec: 9, 9, 71, 30, 7, 9 (27 Dec not yet counted). Profile reach 21-27 Dec: 23, 13, 54, 34, 14, 5, 381 (partial)."
  }
 ]
