@@ -156,5 +156,14 @@
   "needed_per_day": null,
   "short_of_target": 9739,
   "note": "Windsor followers_count, cache (plan has no forced refresh), read about 22:55 IST. Target date (25 Dec) has passed: 9,739 short. No new post on 28, 29 or 30 Dec; media_count 41. Owner's 27 Dec chemistry reel at 1,288 views, 1,058 reach, 14 likes, 22 comments incl. own, 5 shares, 16 saves, skip rate 76.5%, avg watch 3.7 s. follower_count_1d 24-29 Dec: 30, 7, 9, 9, 5, 5 (30 Dec not yet counted). Profile reach 24-30 Dec: 34, 14, 5, 1003, 56, 6, 5 (partial)."
+ },
+ {
+  "date": "2026-12-31",
+  "followers": 269,
+  "gain": 8,
+  "days_left_to_25_dec": -6,
+  "needed_per_day": null,
+  "short_of_target": 9731,
+  "note": "Windsor followers_count, fresh (no cache), read about 22:55 IST. Target date (25 Dec) has passed: 9,731 short. media_count 41 -> 44 (3 new items since 30 Dec) but Windsor's media list still shows only the 27 Dec reel for 25-31 Dec, so the new items are not yet readable (likely posted today, or not owned feed media). Owner's 27 Dec chemistry reel at 1,300 views, 1,064 reach, 14 likes, 23 comments incl. own, 5 shares, 16 saves, skip rate 76.4%, avg watch 3.7 s. follower_count_1d 25-30 Dec: 7, 9, 9, 5, 5, 7 (31 Dec not yet counted). Profile reach 25-31 Dec: 14, 5, 1003, 56, 6, 10, 38 (partial)."
  }
 ]
