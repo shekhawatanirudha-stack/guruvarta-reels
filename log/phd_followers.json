@@ -238,5 +238,17 @@
   "days_left": 0,
   "needed_per_day": null,
   "remaining_to_target": 1370
+ },
+ {
+  "date": "2027-01-01",
+  "followers": 8648,
+  "gain_since_last_log": 18,
+  "days_since_last_log": 1,
+  "note": "Windsor followers_count fetched about 23:15 IST (cache_age empty). Target date passed: 1,352 short of 10,000. Instagram 'new followers (1 day)', gross: 29 Dec 97, 30 Dec 89, 31 Dec 29 (final), 1 Jan 0 so far (day incomplete). Account reach: 30 Dec 847, 31 Dec 678 (final), 1 Jan 306 so far. media_count 59 (57 last night), but Windsor still returns no item after the 28 Dec postdoc reel, so the new items could not be measured. Postdoc reel day 5: 2,150 views, reach 1,227, 89 likes, 23 comments, 15 saves, 10 shares, 10.5 s avg watch. No automated reel since 18 Dec; PhD build/posting scheduled tasks still off; no queue for 22 Dec-1 Jan. Comments last 3 days: 1 new POSTDOC request (chandru_21.1), replied with the follow-and-check-DM note (no claim the PDF was sent). Net 22 Dec-1 Jan: 8,209 to 8,648 = 439 in 10 days (about 44/day).",
+  "target": 10000,
+  "target_date": "2026-12-25",
+  "days_left": 0,
+  "needed_per_day": null,
+  "remaining_to_target": 1352
  }
 ]
